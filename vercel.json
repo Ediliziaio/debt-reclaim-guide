@@ -125,6 +125,7 @@
     }
   ],
   "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/studio-legale-milano", "destination": "/", "permanent": true },
     {
       "source": "/services",
