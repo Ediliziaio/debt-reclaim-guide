@@ -125,8 +125,51 @@
     }
   ],
   "redirects": [
-    { "source": "/home", "destination": "/", "permanent": true },
-    { "source": "/studio-legale-milano", "destination": "/", "permanent": true },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/studio-legale-milano/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/servizi",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/chi-siamo",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contatti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/risorse",
+      "permanent": true
+    },
+    {
+      "source": "/feed/",
+      "destination": "/risorse",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/studio-legale-milano",
+      "destination": "/",
+      "permanent": true
+    },
     {
       "source": "/services",
       "destination": "/servizi",
