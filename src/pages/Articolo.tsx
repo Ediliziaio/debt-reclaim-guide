@@ -1,6 +1,7 @@
 import { useState, useEffect, Fragment } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
+import GooglePreferiti from "@/components/GooglePreferiti";
 import TDHeader from "@/components/TDHeader";
 import TDFooter from "@/components/TDFooter";
 import TDContactModal from "@/components/TDContactModal";
@@ -868,6 +869,7 @@ const Articolo = () => {
                 <p className="text-xl text-foreground/75 leading-relaxed">
                   {article.intro}
                 </p>
+                <GooglePreferiti />
               </div>
             </div>
           </section>
