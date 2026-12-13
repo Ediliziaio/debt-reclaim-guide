@@ -5,6 +5,42 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "elenco-debiti-documenti-colloquio",
+    "title": "Come ricostruire l’elenco dei debiti prima di un colloquio",
+    "excerpt": "Un metodo per ordinare contratti, avvisi, saldi, rate e pagamenti prima di un colloquio sui debiti, senza contare due volte gli importi.",
+    "category": "Privati",
+    "date": "2026-12-13",
+    "updatedISO": "2026-12-13",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/elenco-debiti-documenti-colloquio.webp",
+    "intro": "Per preparare un primo colloquio sui debiti, crea una riga per ciascun rapporto. Scrivi chi chiede il pagamento, a quale contratto o atto si riferisce, quale importo è documentato e a quale data. Tieni separati il saldo residuo, le rate arretrate e le prossime scadenze. Aggiungi un secondo foglio con le entrate e le uscite effettive della famiglia. Dove non riesci a riconciliare due cifre, scrivi «da verificare»: un dubbio esplicito è più utile di un totale preciso ma sbagliato.",
+    "keywords": [
+      "elenco debiti",
+      "documenti colloquio debiti",
+      "saldo residuo e rate",
+      "prospetto debiti"
+    ],
+    "answer": "Per fare l’elenco dei debiti prima di un colloquio, usa una riga per rapporto e indica il riferimento, il mittente, l’importo con la sua data, gli arretrati e la prossima rata. Collega ogni cifra al documento e separa il calendario dal totale. Segna le differenze da verificare; non sommare come debiti distinti due richieste relative allo stesso contratto.",
+    "takeaways": [
+      "Conserva saldo, arretrati, rata e data di aggiornamento in colonne separate.",
+      "Non trattare due solleciti come due debiti se potrebbero riferirsi allo stesso rapporto.",
+      "Distingui i saldi confrontabili dalle posizioni ancora da chiarire.",
+      "Usa un prospetto dei debiti e un calendario delle uscite separati."
+    ],
+    "entities": [
+      "Saldo residuo",
+      "Rate arretrate",
+      "Centrale dei rischi",
+      "Bilancio familiare"
+    ],
+    "related": [
+      "debiti-banche-finanziarie",
+      "debiti-agenzia-entrate"
+    ]
+  },
+  {
     slug: "sovraindebitamento-cos-e",
     title: "Sovraindebitamento: cos'è e quali sono tutte le procedure previste dal Codice della Crisi",
     excerpt: "Il sovraindebitamento è lo stato di crisi del debitore non assoggettabile alle procedure maggiori. Panoramica completa delle quattro procedure previste dal CCII: ristrutturazione consumatore, concordato minore, liquidazione controllata, esdebitazione incapiente.",

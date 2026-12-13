@@ -15,6 +15,10 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "elenco-debiti-documenti-colloquio": {
+    "seoTitle": "Elenco dei debiti: come prepararlo per un colloquio",
+    "metaDescription": "Come ricostruire l’elenco dei debiti prima di un colloquio: organizza contratti e avvisi, separa saldi e rate ed evita di contare due volte gli importi."
+  },
   "avviso-accertamento-opposizione": {
     seoTitle: "Avviso di accertamento: come opporsi nei termini",
     metaDescription:
