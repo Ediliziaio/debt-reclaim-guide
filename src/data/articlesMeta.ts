@@ -5,6 +5,40 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "centrale-rischi-sic-confrontare-report",
+    "title": "Centrale dei rischi e SIC: come confrontare due report sullo stesso finanziamento",
+    "excerpt": "Centrale dei rischi e SIC privati: una guida per confrontare fonte, mese, rapporto e importo senza leggere una differenza come un nuovo debito.",
+    "category": "Privati",
+    "date": "2026-12-14",
+    "updatedISO": "2026-12-14",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/centrale-rischi-sic-confrontare-report.webp",
+    "intro": "Centrale dei rischi e SIC privati raccolgono dati in archivi distinti. Se un finanziamento sembra comparire due volte, confronta il periodo di riferimento e la definizione della voce prima di fare calcoli. La guida mostra come distinguere una differenza spiegabile da una riga da chiarire.",
+    "keywords": [
+      "Centrale dei rischi e SIC",
+      "confrontare report creditizi",
+      "leggere segnalazione Centrale dei rischi"
+    ],
+    "answer": "La Centrale dei rischi è gestita dalla Banca d’Italia; i SIC sono archivi distinti, gestiti da soggetti privati. Per confrontare due report sullo stesso finanziamento, accerta il riferimento del rapporto, il ruolo dell’interessato, il mese e il significato della voce. Due importi diversi non dimostrano un errore se le date o le grandezze non coincidono.",
+    "takeaways": [
+      "Identifica il gestore prima di chiedere accesso o chiarimenti.",
+      "Confronta il mese della singola voce, non solo il giorno in cui hai scaricato il file.",
+      "Un rapporto assente da un report non è per questo estinto."
+    ],
+    "entities": [
+      "Centrale dei rischi",
+      "Banca d’Italia",
+      "Sistemi di informazioni creditizie",
+      "Garante per la protezione dei dati personali"
+    ],
+    "related": [
+      "elenco-debiti-documenti-colloquio",
+      "debiti-banche-finanziarie"
+    ]
+  },
+  {
     "slug": "elenco-debiti-documenti-colloquio",
     "title": "Come ricostruire l’elenco dei debiti prima di un colloquio",
     "excerpt": "Un metodo per ordinare contratti, avvisi, saldi, rate e pagamenti prima di un colloquio sui debiti, senza contare due volte gli importi.",
