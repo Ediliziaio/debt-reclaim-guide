@@ -5,6 +5,39 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "nuovo-iban-sollecito-verifica-beneficiario",
+    "title": "Nuovo IBAN in un sollecito di pagamento: cosa verificare prima del bonifico",
+    "excerpt": "Un IBAN corrispondente al nome non prova il diritto a incassare. Come confrontare sollecito, contratto e dati del beneficiario prima del bonifico.",
+    "category": "Privati",
+    "date": "2026-12-15",
+    "updatedISO": "2026-12-15",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/nuovo-iban-sollecito-verifica-beneficiario.webp",
+    "intro": "Una lettera ti chiede di pagare un debito su un conto diverso da quello precedente. Verifica prima il rapporto, chi può riscuotere e le coordinate bancarie: tre informazioni che non si possono confermare l’una con l’altra.",
+    "keywords": [
+      "nuovo IBAN sollecito pagamento",
+      "verifica beneficiario bonifico debito",
+      "IBAN recupero crediti"
+    ],
+    "answer": "Un IBAN nuovo in un sollecito non va verificato solo nell’app bancaria. Usa un canale indipendente per confermare il rapporto, l’identità di chi può incassare e l’importo alla data indicata. La verifica del beneficiario controlla la corrispondenza fra nome e IBAN, ma non prova che il mittente sia autorizzato a riscuotere.",
+    "takeaways": [
+      "Riconcilia riferimento, importo e data del rapporto.",
+      "Conferma attraverso un recapito indipendente il ruolo di chi incassa.",
+      "Un esito positivo sulla corrispondenza del conto non prova il credito."
+    ],
+    "entities": [
+      "Verifica del beneficiario",
+      "Banca d’Italia",
+      "Codice civile articolo 1264"
+    ],
+    "related": [
+      "debiti-banche-finanziarie",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "centrale-rischi-sic-confrontare-report",
     "title": "Centrale dei rischi e SIC: come confrontare due report sullo stesso finanziamento",
     "excerpt": "Centrale dei rischi e SIC privati: una guida per confrontare fonte, mese, rapporto e importo senza leggere una differenza come un nuovo debito.",
