@@ -1,64 +1,34 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { loadArticle } from "./data/articlesContent";
 import { Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import type { RouteRecord } from "vite-react-ssg";
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
 
 import Index from "./pages/Index";
-import ChiSiamo from "./pages/ChiSiamo";
-import Metodo from "./pages/Metodo";
-import Servizi from "./pages/Servizi";
-import CasiRisolti from "./pages/CasiRisolti";
-import Risorse from "./pages/Risorse";
-// Articolo NON è importato staticamente: il suo modulo tira dentro il testo
-// integrale di tutti gli articoli (serve sincrono al prerender), e con un
-// import statico quel megabyte finisce nel bundle di ogni pagina, home
-// compresa. Caricato con `lazy` resta nel chunk della sola rotta articolo.
-import Contatti from "./pages/Contatti";
-import Quiz from "./pages/Quiz";
-import PostConsulenza from "./pages/PostConsulenza";
-import PreDiagnosi from "./pages/PreDiagnosi";
-import Privacy from "./pages/Privacy";
-import CookiePolicy from "./pages/CookiePolicy";
-import NoteLegali from "./pages/NoteLegali";
-import StudioLegaleCitta from "./pages/StudioLegaleCitta";
 import NotFound from "./pages/NotFound";
-import CategoriaRisorse from "./pages/CategoriaRisorse";
-import Glossario from "./pages/Glossario";
 import { articlesMeta } from "./data/articlesMeta";
 import { CATEGORY_HUBS } from "./data/categories";
-
-const queryClient = new QueryClient({
-  defaultOptions: {
-    queries: {
-      staleTime: 5 * 60 * 1000,
-      refetchOnWindowFocus: false,
-    },
-  },
-});
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "auto" });
+    const fragment = window.location.hash.slice(1);
+    const target = fragment && document.getElementById(fragment);
+    if (target) target.scrollIntoView({ behavior: "instant" });
+    else window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname]);
   return null;
 };
 
 function RootLayout() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <ScrollToTop />
-        <Toaster />
-        <Sonner />
-        <Outlet />
-      </TooltipProvider>
-    </QueryClientProvider>
+    <>
+      <ScrollToTop />
+      <Outlet />
+    </>
   );
 }
+
+const loadTerritori = async () => ({ Component: (await import("./pages/Territori")).default });
 
 export const routes: RouteRecord[] = [
   {
@@ -66,35 +36,47 @@ export const routes: RouteRecord[] = [
     element: <RootLayout />,
     children: [
       { index: true, element: <Index /> },
-      { path: "chi-siamo", element: <ChiSiamo /> },
-      { path: "metodo", element: <Metodo /> },
-      { path: "servizi", element: <Servizi /> },
-      { path: "casi-risolti", element: <CasiRisolti /> },
-      { path: "risorse", element: <Risorse /> },
+      { path: "territori", lazy: loadTerritori },
+      {
+        path: "territori/:regione",
+        lazy: loadTerritori,
+        getStaticPaths: async () => (await import("./data/territori.json")).default.map(r => r.path),
+      },
+      {
+        path: "territori/:regione/:citta",
+        lazy: loadTerritori,
+        getStaticPaths: async () => (await import("./data/territori.json")).default
+          .flatMap(r => r.cities.map(c => c.path)).filter(path => path.startsWith("/territori/")),
+      },
+      { path: "chi-siamo", lazy: async () => ({ Component: (await import("./pages/ChiSiamo")).default }) },
+      { path: "metodo", lazy: async () => ({ Component: (await import("./pages/Metodo")).default }) },
+      { path: "servizi", lazy: async () => ({ Component: (await import("./pages/Servizi")).default }) },
+      { path: "casi-risolti", lazy: async () => ({ Component: (await import("./pages/CasiRisolti")).default }) },
+      { path: "risorse", lazy: async () => ({ Component: (await import("./pages/Risorse")).default }) },
       {
         // Hub tematici: la pagina che compete sulle query di categoria e
         // raccoglie il cluster di articoli sotto di sé.
         path: "risorse/categoria/:slug",
-        element: <CategoriaRisorse />,
+        lazy: async () => ({ Component: (await import("./pages/CategoriaRisorse")).default }),
         getStaticPaths: () => CATEGORY_HUBS.map((c) => `/risorse/categoria/${c.slug}`),
       },
       {
         path: "risorse/:slug",
+        loader: loadArticle,
         lazy: async () => ({ Component: (await import("./pages/Articolo")).default }),
-        entry: "src/pages/Articolo.tsx",
         getStaticPaths: () => articlesMeta.map((a) => `/risorse/${a.slug}`),
       },
-      { path: "glossario", element: <Glossario /> },
-      { path: "contatti", element: <Contatti /> },
-      { path: "quiz", element: <Quiz /> },
-      { path: "post-consulenza", element: <PostConsulenza /> },
-      { path: "pre-diagnosi", element: <PreDiagnosi /> },
-      { path: "privacy", element: <Privacy /> },
-      { path: "cookie", element: <CookiePolicy /> },
-      { path: "note-legali", element: <NoteLegali /> },
+      { path: "glossario", lazy: async () => ({ Component: (await import("./pages/Glossario")).default }) },
+      { path: "contatti", lazy: async () => ({ Component: (await import("./pages/Contatti")).default }) },
+      { path: "quiz", lazy: async () => ({ Component: (await import("./pages/Quiz")).default }) },
+      { path: "post-consulenza", lazy: async () => ({ Component: (await import("./pages/PostConsulenza")).default }) },
+      { path: "pre-diagnosi", lazy: async () => ({ Component: (await import("./pages/PreDiagnosi")).default }) },
+      { path: "privacy", lazy: async () => ({ Component: (await import("./pages/Privacy")).default }) },
+      { path: "cookie", lazy: async () => ({ Component: (await import("./pages/CookiePolicy")).default }) },
+      { path: "note-legali", lazy: async () => ({ Component: (await import("./pages/NoteLegali")).default }) },
       // Local SEO landing pages — one prerendered page per office city.
-      { path: "studio-legale-napoli", element: <StudioLegaleCitta /> },
-      { path: "studio-legale-torino", element: <StudioLegaleCitta /> },
+      { path: "studio-legale-napoli", lazy: async () => ({ Component: (await import("./pages/StudioLegaleCitta")).default }) },
+      { path: "studio-legale-torino", lazy: async () => ({ Component: (await import("./pages/StudioLegaleCitta")).default }) },
       // Rotta esplicita: serve solo a far generare dist/404.html, che Vercel
       // usa come pagina di errore del sito. Senza, un URL inesistente mostra
       // la schermata di default della piattaforma — visitatore perso e

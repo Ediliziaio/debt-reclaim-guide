@@ -1,6 +1,300 @@
 # Tutela Debito — corpus completo delle guide
 > Testo integrale delle guide pubblicate su https://www.tuteladebito.it, in diritto italiano, a cura dello Studio Legale Avv. Armando Rossi (Napoli, Torino). Ogni guida riporta URL, autore, data di revisione e norme citate. Contenuto informativo: non sostituisce una consulenza sul caso concreto.
-Guide incluse: 34. Ultimo aggiornamento del corpus: 2026-08-21.
+Guide incluse: 37. Ultimo aggiornamento del corpus: 2026-12-15.
+
+
+---
+
+# Nuovo IBAN in un sollecito di pagamento: cosa verificare prima del bonifico
+URL: https://www.tuteladebito.it/risorse/nuovo-iban-sollecito-verifica-beneficiario
+Categoria: Privati · Autore: Studio Legale · Pubblicato: 2026-12-15 · Aggiornato: 2026-12-15
+RISPOSTA RAPIDA: Un IBAN nuovo in un sollecito non va verificato solo nell’app bancaria. Usa un canale indipendente per confermare il rapporto, l’identità di chi può incassare e l’importo alla data indicata. La verifica del beneficiario controlla la corrispondenza fra nome e IBAN, ma non prova che il mittente sia autorizzato a riscuotere.
+
+IN SINTESI:
+- Riconcilia riferimento, importo e data del rapporto.
+- Conferma attraverso un recapito indipendente il ruolo di chi incassa.
+- Un esito positivo sulla corrispondenza del conto non prova il credito.
+Una lettera ti chiede di pagare un debito su un conto diverso da quello precedente. Verifica prima il rapporto, chi può riscuotere e le coordinate bancarie: tre informazioni che non si possono confermare l’una con l’altra.
+
+## Quando il sollecito contiene un IBAN nuovo
+
+Un nuovo IBAN in una richiesta di pagamento non prova né che il debito sia cambiato né che chi scrive possa riscuoterlo. Prima di disporre un bonifico, verifica attraverso canali già noti tre elementi separati: a quale rapporto si riferisce la richiesta, chi è autorizzato a incassare e se il conto corrisponde al beneficiario indicato. La conferma che compare nell’app bancaria risponde soltanto all’ultima domanda. Anche quando il risultato è positivo, non sostituisce le prime due verifiche.
+
+Questa distinzione conta quando la richiesta nomina una società diversa dalla banca o dalla finanziaria con cui hai sottoscritto il contratto. Potrebbe trattarsi di un soggetto che gestisce gli incassi per conto del creditore oppure di un nuovo titolare. Potrebbe anche trattarsi di una comunicazione che non proviene da nessuno dei due. Per leggere bene il documento non serve classificare subito il caso. Serve sapere quale informazione manca e a chi puoi chiederla senza usare la stessa comunicazione dubbia come unica fonte.
+
+Comincia conservando il messaggio intero e la data di ricezione, senza usare i pulsanti in esso contenuti. Poi recupera un riferimento che possedevi prima di riceverlo: contratto, rendiconto, area clienti o l’ultima comunicazione autentica. L’obiettivo non è trovare una frase che suoni convincente, ma un collegamento verificabile tra il rapporto precedente e le istruzioni attuali. Se il messaggio menziona un termine imminente o accompagna un atto formale, gestisci quella scadenza separatamente e non aspettare in silenzio che il dubbio sul bonifico si risolva.
+
+
+## Primo controllo: il rapporto e la data del saldo
+
+Il riferimento più utile è di solito quello che identifica senza ambiguità il finanziamento, non la cifra più grande stampata sul foglio. Due rate di importo uguale possono appartenere a contratti differenti. Nella stessa lettera possono inoltre comparire un numero di pratica interno al mittente, un codice del vecchio contratto e un costo di una voce specifica. Trascrivi ciascun elemento con la sua etichetta. Una sigla inventata per il tuo prospetto va tenuta distinta da un identificativo che compare nei documenti.
+
+Al riferimento affianca la data cui l’importo si riferisce. Non dare per scontato che coincida con il giorno di spedizione della lettera. Se la richiesta somma capitale, interessi o altre voci, non ricostruire quelle componenti indovinandole. Registra le descrizioni che risultano dal prospetto e segnala ciò che non è scomposto. Un movimento che compare sul tuo estratto conto è una prova utile dell’operazione, ma non basta da solo a sapere come la controparte lo abbia imputato.
+
+Se il codice usato dal mittente è diverso da quello precedente, chiedi che venga esplicitata la corrispondenza. Non basta che il nome visualizzato e il mese siano plausibili. La risposta utile deve consentire di riconoscere quel contratto, non solamente confermare che esiste una pratica a tuo nome. Per raccogliere i materiali senza mescolare rapporti diversi, puoi usare la [guida all’elenco dei debiti e dei documenti](/risorse/elenco-debiti-documenti-colloquio). Qui il passo è più ristretto: capire se la richiesta attuale riguarda proprio la stessa posizione.
+
+
+## Secondo controllo: chi scrive, chi è creditore e chi incassa
+
+Su una comunicazione possono comparire tre nomi diversi. Il mittente è chi scrive; il creditore è il soggetto a cui si riferisce la pretesa; il beneficiario è il destinatario indicato per il versamento. La coincidenza dei tre nomi è possibile ma non necessaria. Se non coincidono, la distinzione non si risolve scegliendo il nome più familiare o quello in caratteri più grandi. Bisogna poter capire per quale ruolo il singolo soggetto compare e perché il conto indicato è collegato a quella posizione.
+
+L’[articolo 1264 del Codice civile](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=042U0262&art.dataPubblicazioneGazzetta=1942-04-04&art.flagTipoArticolo=2&art.idArticolo=1264&art.idGruppo=157&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1) disciplina, in generale, l’efficacia della cessione nei confronti del debitore ceduto, collegandola ad accettazione o notificazione. Prevede inoltre un’ipotesi in cui anche un pagamento al cedente prima della notificazione può non liberare il debitore: il cessionario prova che questi conosceva già la cessione. Non è quindi prudente assumere che basti ripetere il bonifico alla vecchia destinazione. Regole particolari e fatti del singolo caso richiedono un inquadramento a parte.
+
+Non è necessario trasformare il primo controllo in una discussione sulla validità formale della comunicazione. Usa invece un recapito indipendente: il numero già noto, l’area riservata raggiunta direttamente o i riferimenti pubblicati sul sito istituzionale verificato del soggetto. Non usare il numero contenuto nell’avviso dubbio per confermare il numero contenuto nello stesso avviso. Chiedi che il riscontro indichi il rapporto, il soggetto a cui si riferisce la richiesta e il ruolo di chi dovrebbe ricevere il pagamento.
+
+Una risposta che conferma la cessione ma non chiarisce chi può ricevere la somma non chiude questo passaggio. Lo stesso vale per una risposta che conferma il nome di una società senza collegarla al finanziamento. La [guida ai debiti verso banche e finanziarie](/risorse/debiti-banche-finanziarie) distingue in modo più ampio titolarità e incarico di recupero. Qui conta l’effetto pratico: la correttezza dei dati bancari non si controlla prima di avere una spiegazione sufficiente del beneficiario indicato.
+
+
+## Terzo controllo: cosa verifica il servizio della banca
+
+La [Banca d’Italia spiega la verifica del beneficiario](https://www.bancaditalia.it/media/notizia/la-banca-d-italia-fornisce-informazioni-sulla-verifica-del-beneficiario-vop-per-i-bonifici-ordinari-e-istantanei/?com.dotmarketing.htmlpage.language=102), nota come VoP. Per i bonifici ordinari e istantanei il servizio controlla la corrispondenza tra IBAN e nome o identificativo del beneficiario. L’esito può indicare corrispondenza, corrispondenza parziale, mancata corrispondenza o impossibilità di verifica. Il risultato è un controllo sui dati del destinatario, non una conferma che quel soggetto possa chiederti denaro.
+
+Quando appare una corrispondenza piena, resisti alla tentazione di leggerla come un semaforo verde per tutta la pratica. Significa che le coordinate e l’identificazione indicate corrispondono secondo il controllo bancario; non significa che l’incarico di incasso sia valido, che la lettera sia autentica o che l’importo sia corretto. Anche il conto intestato alla società menzionata nella richiesta va collegato alla pratica con una conferma indipendente. Questo resta vero se la società esiste ed è facile trovarne il sito.
+
+Quando l’app segnala una differenza o non riesce a effettuare la verifica, non provare a cambiare il nome alla cieca per ottenere un esito positivo. Conserva la natura dell’esito e controlla che i dati digitati corrispondano alle istruzioni che hai verificato. Se il problema resta, chiedi al destinatario tramite il canale confermato e alla tua banca per la parte tecnica. Non leggere un esito parziale come prova di frode, ma non trattarlo neppure come una corrispondenza completa.
+
+La [guida della Banca d’Italia sulle truffe nei pagamenti](https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/) spiega come mittenti e telefonate possano apparire familiari pur non essendolo. Un messaggio insistente che dà poche ore o chiede codici di sicurezza è un motivo per cambiare canale, non per accelerare la procedura suggerita. Chiedere documenti per risolvere la discrepanza non significa fornire password, codici temporanei o accesso al telefono. Tieni il controllo dell’app bancaria sul tuo dispositivo.
+
+
+## Se pagavi già con addebito o bonifico periodico
+
+Il fatto che il messaggio menzioni una rata che conosci non significa che indichi come sarà gestito il tuo metodo abituale. Un bonifico disposto da te e un addebito diretto già attivo sono operazioni diverse. Prima di aggiungere un bonifico a una posizione che pagavi con addebito, controlla cosa risulta per la prossima rata nell’area ufficiale e nei movimenti del conto. Non basarti su un semplice promemoria: una rata indicata come prossima e un addebito già eseguito non sono la stessa evidenza.
+
+Un riscontro utile distingue almeno tre situazioni: mandato o ordine ricorrente ancora presente, movimento già eseguito e indicazioni per i pagamenti successivi. Non ciascuna di queste cose dice se le altre siano cambiate. Per esempio, un ordine periodico salvato nella banca mostra un’istruzione registrata da te: non spiega a quale soggetto vada ora attribuita la rata. Una richiesta che afferma genericamente «cambiano le coordinate» non dice da quale data o come gestire una rata già in lavorazione.
+
+Se il canale confermato chiarisce che le due istruzioni non vanno eseguite entrambe, registra da quale rata vale la modifica e quale operazione è stata già contabilizzata. Se invece non lo chiarisce, la domanda va posta sul singolo versamento e non soltanto sull’esistenza del nuovo conto. Per una verifica amministrativa conserva il riferimento nell’estratto e il documento che spiega la destinazione; non considerare una registrazione nell’app come prova che la controparte abbia ricevuto o imputato la somma.
+
+Il prospetto che ne risulta è utile anche quando distingui un arretrato dalle rate future. Un nuovo IBAN potrebbe essere indicato per un solo pagamento oppure come nuova coordinata della stessa relazione. Senza una risposta non estendere una disposizione da un importo all’altro. Nella stessa richiesta puoi chiedere quale rata è interessata, se vi siano pagamenti già ricevuti e in che modo recuperare la situazione aggiornata sul portale ufficiale. L’obiettivo è evitare di pagare due volte la stessa rata o di perdere di vista una pendenza diversa, non di valutare da solo gli effetti giuridici della pratica.
+
+
+## Esempio ipotetico: la cifra torna, il destinatario non ancora
+
+Immagina che il finanziamento fittizio R17 compaia nell’ultimo prospetto con un residuo di 1.480 euro al 30 novembre. Il 4 dicembre hai già disposto un versamento di 230 euro e ne conservi la ricevuta. Il 9 dicembre arriva una richiesta di 1.250 euro da un soggetto che non conosci. La sottrazione è corretta: 1.480 meno 230 fa 1.250. Per costruzione, però, non sai ancora se il mittente ha effettivamente imputato il versamento a R17 o se la coincidenza è fortuita.
+
+Nella richiesta viene indicato come beneficiario un soggetto C che non coincide con la finanziaria originaria A. Il nome C corrisponde all’IBAN nel servizio della banca. Nella prima versione del caso, l’area clienti di A mostra un aggiornamento della posizione R17 ma non indica il nome di chi è incaricato dell’incasso. La situazione da registrare è: importo compatibile con le evidenze disponibili, conto coerente con C, ruolo di C non confermato. Nessuna di queste tre descrizioni si può sostituire a un’altra.
+
+Nella seconda versione, un riscontro ottenuto attraverso il canale già noto collega espressamente R17 a un nuovo titolare B, chiarisce che C opera nell’incasso per B e consente di ricontrollare le istruzioni bancarie pertinenti. Il prospetto datato mostra anche come è stato registrato il pagamento di 230 euro. Ora hai risposte specifiche alle tre domande. L’esempio mostra una riconciliazione documentale, non dichiara che in ogni pratica basti un determinato tipo di lettera e non è un invito a eseguire il pagamento del caso immaginario.
+
+Una terza variante aiuta a capire il limite del calcolo. Se la richiesta fosse di 1.290 euro, la differenza di 40 euro non dimostrerebbe di per sé un errore, una commissione legittima o l’esistenza di un secondo debito. Manca una spiegazione con data e voce. Una domanda specifica su quei 40 euro risolve più di una contestazione generica del totale. Nel tuo prospetto tieni separate le somme richieste, quelle riscontrate nei documenti e quelle di cui non conosci ancora la causa.
+
+
+## Un prospetto breve per non ricominciare a ogni contatto
+
+Organizza la verifica in cinque righe: riferimento del contratto, data e importo richiesti, soggetto che si dichiara titolare, soggetto indicato per l’incasso, riscontro sul beneficiario. Per ciascuna riga aggiungi la fonte che la sostiene e un’etichetta semplice: confermato, da chiarire o discordante. Quando hai usato una telefonata, annota data e canale senza presentare il tuo appunto come se fosse una conferma scritta della controparte. Conserva documenti e versione della richiesta separatamente.
+
+Al momento di chiedere chiarimenti, puoi indicare quali punti sono rimasti aperti: quale rapporto corrisponde alla nuova pratica, quale soggetto reclama il pagamento, a che titolo è indicato il beneficiario e come si arriva all’importo alla data dichiarata. Se la risposta modifica le coordinate, rifai il controllo su quelle nuove invece di riutilizzare l’esito legato al conto precedente. Trasmetti solo i dati necessari e usa i recapiti verificati. Non pubblicare ricevute o lettere complete in gruppi e canali aperti.
+
+Anche dopo un pagamento, distinguere questi elementi è utile. Conservare una ricevuta con data, importo e riferimento aiuta a chiedere come il movimento sia stato imputato. Non permette da solo di concludere che la posizione sia chiusa o che tutti gli archivi siano aggiornati. Per una somma già trasferita verso coordinate che ora sospetti errate, contatta tempestivamente la tua banca attraverso il canale ufficiale e fatti dire quali passaggi sono ancora possibili; non dare per scontato che il recupero del denaro sia garantito.
+
+Se non riesci a collegare i documenti o ricevi un atto con termini da rispettare, la verifica delle coordinate non sostituisce una valutazione del caso concreto. Puoi però consegnare a chi ti assiste qualcosa di più utile di una schermata con una spunta: quali informazioni coincidono, quali dipendono solo dalla lettera e quali richiedono ancora un riscontro. Il punto finale è semplice: un IBAN corretto per un beneficiario non risponde da solo alla domanda se quel beneficiario sia quello giusto per il tuo debito.
+
+NOTA: Copertina: immagine editoriale originale generata con intelligenza artificiale. Non riproduce documenti reali.
+
+
+---
+
+# Centrale dei rischi e SIC: come confrontare due report sullo stesso finanziamento
+URL: https://www.tuteladebito.it/risorse/centrale-rischi-sic-confrontare-report
+Categoria: Privati · Autore: Studio Legale · Pubblicato: 2026-12-14 · Aggiornato: 2026-12-14
+RISPOSTA RAPIDA: La Centrale dei rischi è gestita dalla Banca d’Italia; i SIC sono archivi distinti, gestiti da soggetti privati. Per confrontare due report sullo stesso finanziamento, accerta il riferimento del rapporto, il ruolo dell’interessato, il mese e il significato della voce. Due importi diversi non dimostrano un errore se le date o le grandezze non coincidono.
+
+IN SINTESI:
+- Identifica il gestore prima di chiedere accesso o chiarimenti.
+- Confronta il mese della singola voce, non solo il giorno in cui hai scaricato il file.
+- Un rapporto assente da un report non è per questo estinto.
+Centrale dei rischi e SIC privati raccolgono dati in archivi distinti. Se un finanziamento sembra comparire due volte, confronta il periodo di riferimento e la definizione della voce prima di fare calcoli. La guida mostra come distinguere una differenza spiegabile da una riga da chiarire.
+La Centrale dei rischi (CR) della Banca d’Italia e i Sistemi di informazioni creditizie (SIC) privati non sono due copie dello stesso elenco. Se un finanziamento compare in entrambi, controlla il gestore, il periodo di riferimento e la definizione della voce prima di mettere a confronto le cifre. Se qualcosa non torna, formula una domanda su una riga e su un mese preciso. Una differenza tra report non dimostra da sola un errore, un mancato pagamento o un nuovo debito.
+
+Questa guida spiega come leggere documenti e chiedere un chiarimento senza confondere i canali. Non stabilisce se una segnalazione sia legittima, se un importo sia dovuto o come reagire a un atto con scadenza. La presenza di una registrazione, anche quando si tratta della medesima persona, non permette di prevedere l’esito di una richiesta di credito. Gli esempi sono inventati: i numeri, le sigle e i riferimenti non provengono da alcun archivio reale.
+
+
+## Prima domanda: chi ha prodotto il report?
+
+La CR è un archivio gestito dalla Banca d’Italia e alimentato dagli intermediari partecipanti. Raccoglie informazioni sui crediti e sulle garanzie nei confronti del sistema bancario e finanziario secondo le regole proprie dell’archivio. I SIC privati sono invece gestiti da soggetti privati, con condizioni di trattamento specifiche. Se nella conversazione qualcuno usa la parola «CRIF», sta nominando un gestore privato, non la Centrale dei rischi della Banca d’Italia. Prima di procedere, conviene scrivere il nome che compare nel documento.
+
+Dare un nome alla fonte evita un errore frequente: rispondere al primo mittente disponibile per un dato che non si trova nel suo archivio. Un documento scaricato dalla Banca d’Italia risponde su ciò che risulta nella CR, non su tutti i SIC. Un documento di un SIC descrive quel sistema, non necessariamente ogni altro gestore. La domanda «che cosa risulta a mio nome?» diventa utile quando specifichi in quale archivio e per quale periodo vuoi vedere le informazioni.
+
+Una registrazione può contenere informazioni che non hanno il significato di un arretrato. Per esempio, un rapporto può essere registrato anche mentre i pagamenti procedono regolarmente; a seconda del sistema, nel documento possono esserci anche informazioni relative a una richiesta di credito. La parola «segnalazione» da sola non descrive il contenuto della riga. Prendi nota dell’etichetta effettiva, del ruolo con cui compari e del riferimento temporale, senza sostituire le diciture con interpretazioni più allarmanti.
+
+
+## Da dove recuperare i due documenti
+
+La Banca d’Italia spiega nella [pagina istituzionale per l’accesso alla Centrale dei rischi](https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html) che l’accesso del diretto interessato ai propri dati è gratuito. Dal 13 aprile 2026 il Portale dei servizi online per il cittadino è l’unico canale telematico previsto per questo accesso. La stessa pagina distingue i percorsi per chi ha un’identità digitale, per chi ne è privo e per chi si rivolge alle filiali con le modalità ivi descritte. Usa il collegamento istituzionale, non un modulo trovato in una pubblicità.
+
+Se vuoi invece consultare i dati di un SIC, parti dal gestore identificato nella documentazione del rapporto o nell’informativa che hai ricevuto. Le [FAQ del Garante sui sistemi di informazioni creditizie](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10310041) spiegano il ruolo dei gestori privati e dei soggetti che partecipano al sistema. Tieni distinti i recapiti: una richiesta di accesso spedita al canale della Banca d’Italia non è una richiesta di accesso a un archivio privato e non sostituisce la procedura del gestore.
+
+Conserva la risposta originale e la ricevuta della richiesta in uno spazio privato. Se devi mostrare una singola voce durante un colloquio, prepara una copia con i dati non pertinenti oscurati, lasciando intatto l’originale. I documenti possono contenere dati di altre persone o riferimenti che consentono di ricostruire più rapporti. Non caricarli integralmente in strumenti aperti, non inoltrarli a indirizzi non verificati e non trasformare un esempio educativo in una schermata con informazioni personali.
+
+
+## Le tre date che cambiano la lettura
+
+La prima data è il periodo di riferimento della voce. È il punto al quale il report riferisce un’informazione, anche se hai ottenuto il file settimane dopo. La seconda è la data del documento o della risposta: serve a riconoscere quale copia stai leggendo, ma non trasforma tutte le righe in una fotografia della stessa giornata. La terza è la data del fatto che stai controllando, ad esempio un versamento o la comunicazione di un aggiornamento. Tieni queste date in campi separati.
+
+Immagina che un file sia stato scaricato il 12 dicembre e che una riga riporti settembre. Un documento prodotto dall’intermediario il 5 dicembre può invece esporre un dato relativo a novembre. Due documenti ottenuti nella stessa settimana non sono automaticamente confrontabili. Prima di ipotizzare un errore, vai al periodo più vicino che puoi controllare in entrambi o dichiara che il confronto non ha una base temporale comune. Non spostare un importo da un mese all’altro per far combaciare la tabella.
+
+Anche la data di addebito e quella in cui un pagamento viene attribuito al rapporto possono indicare passaggi diversi. Per una verifica documentale, non rinominare la ricevuta bancaria «prova che il dato era già aggiornato» se non sai quale valore riporta e a quale fase si riferisce. Indica soltanto ciò che è certo: la data che vedi, l’operazione descritta e il rapporto a cui sembra collegata. L’eventuale relazione con la riga del report rimane una domanda.
+
+
+## Che cosa mettere a confronto
+
+Crea una riga provvisoria con sei campi: fonte, periodo, intermediario, riferimento del rapporto, termine usato nel documento e valore. Se uno dei file maschera in parte il riferimento, usa un’etichetta domestica come «rapporto A» senza compilare per somiglianza i caratteri mancanti. L’obiettivo non è unificare tutti i tuoi contratti. È capire se due righe descrivono davvero lo stesso rapporto e, in caso affermativo, quale aspetto di quel rapporto descrivano.
+
+Abbina prima l’identità della posizione e poi l’unità di confronto. Un importo concesso non è per definizione un importo utilizzato; un importo utilizzato non è necessariamente ciò che oggi servirebbe a chiudere il contratto. Una rata è un flusso periodico, non il totale della posizione. Una garanzia ha un ruolo informativo diverso da quello di una rata da pagare. Se l’etichetta è oscura, consulta la legenda del report prima di attribuirle un significato.
+
+Non dare per certo neppure che due denominazioni simili identifichino il medesimo soggetto. Il marchio commerciale che ricordi può non essere ciò che appare nel documento. Viceversa, la presenza di un intermediario uguale in entrambi non prova che la riga riguardi il medesimo contratto: con lo stesso soggetto potresti avere rapporti distinti. Se non trovi un riferimento utile oppure il dettaglio è aggregato, lascia scritto «abbinamento non confermato» e conserva entrambi i documenti senza combinarli.
+
+
+## Un esempio: stesso rapporto, tre letture possibili
+
+Supponiamo che due report descrivano, con un riferimento compatibile, il finanziamento inventato F17. Nel documento A compare una voce di 9.400 euro riferita a settembre; il documento B indica 8.900 euro nel mese di novembre. Il lettore vede anche un addebito di 500 euro a ottobre. È possibile che questi dati abbiano una relazione, ma il fatto che la differenza sia esattamente di 500 euro non prova che l’addebito abbia aggiornato quella specifica voce.
+
+Prima lettura: gli importi potrebbero avere la medesima definizione ma riferirsi a mesi diversi. In quel caso serve un riscontro sullo stesso mese o un documento che descriva il passaggio da un valore all’altro. Seconda lettura: potrebbero riguardare lo stesso finanziamento ma rappresentare grandezze diverse. Serve allora la legenda, non una sottrazione. Terza lettura: l’abbinamento iniziale potrebbe essere sbagliato, perché i riferimenti condividono solo le ultime cifre o non coprono il medesimo soggetto.
+
+Ora immagina che due righe siano davvero riferite a novembre, alla stessa persona, allo stesso rapporto e allo stesso tipo di importo, e che rimangano valori diversi. A questo punto non hai ancora dimostrato quale valore sia corretto, ma hai fatto un progresso: la domanda riguarda una differenza delimitata. Puoi indicare il nome esatto della voce, i due valori, i documenti di provenienza e quale dettaglio chiedi di verificare. Non devi presentare la differenza come un debito aggiuntivo.
+
+Se il file B contiene anche una riga che assomiglia a una richiesta di credito e non al rapporto attivo, valuta quella riga separatamente. Non trattarla come duplicato del finanziamento senza verificarne l’etichetta. Lo stesso vale per una posizione che appare con un ruolo diverso, ad esempio quando si sta cercando di capire se il documento distingue chi ha ricevuto il credito da chi presta una garanzia. Nelle note usa le parole del report e fai chiarire il ruolo se il significato resta incerto.
+
+
+## Se una riga non compare in uno dei due
+
+Il fatto che un rapporto sia presente in un archivio e non nell’altro può dipendere dal perimetro dei dati, dal periodo scelto o dal significato delle voci che stai leggendo. Un report senza la riga attesa non è una prova che il rapporto sia estinto; indica soltanto che non la vedi in quel documento. Controlla intestazione, periodo e fonte. Se manca ancora, formula un quesito sulla copertura del singolo report anziché richiedere genericamente perché una posizione sia sparita.
+
+Vale anche il ragionamento inverso: una riga presente non equivale a una richiesta di pagamento attuale. Se per un colloquio ti serve la fotografia del debito e delle rate, tieni distinto questo lavoro di confronto dalla [ricostruzione dell’elenco dei debiti](/risorse/elenco-debiti-documenti-colloquio). Un documento informativo può essere un elemento utile, ma non sostituisce contratto, comunicazioni e riscontri pertinenti quando occorre capire una richiesta concreta. Riprendi da quella guida solo dopo aver identificato il significato della voce che vuoi riportare.
+
+
+## Come preparare una domanda precisa
+
+Costruisci la domanda come una piccola scheda: «Nel documento di [archivio], per il periodo [mese], vedo la voce [dicitura] con [valore] associata al riferimento [identificativo nel canale riservato]. Nel documento [seconda fonte] compare [seconda dicitura]. Vorrei capire se le due voci descrivono la stessa grandezza e se risultano riferite alla stessa data». Il modello serve a fare ordine, non è un reclamo formale e non contiene richieste da inviare indiscriminatamente a più soggetti.
+
+Per la CR, le [FAQ della Banca d’Italia](https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/faq-cr/faq-cr.html) spiegano la responsabilità degli intermediari sulle informazioni trasmesse e come orientarsi per eventuali correzioni. Per un dato di SIC controlla le modalità di esercizio dei diritti previste dal gestore interessato e indicate dal Garante. Non dare per scontato che una richiesta riferita a un archivio produca automaticamente cambiamenti negli altri. Se in una comunicazione ti indicano un canale, verifica che sia quello ufficiale prima di allegare documenti.
+
+Aggiungi alla scheda solo il documento necessario per il punto che chiedi di verificare. Se la questione è il mese di riferimento, può bastare identificare la riga e spiegare perché ti aspetti un periodo diverso. Se la questione è l’assegnazione di un versamento, può servire la prova pertinente e non l’intera cronologia del conto. Identificati con la modalità prevista e non inviare codici di accesso agli archivi o credenziali a chi si propone di controllare il dato al posto tuo.
+
+Registra il riscontro separatamente dal quesito. Se la risposta chiarisce che le due voci hanno definizioni diverse, annota questa distinzione accanto ai valori, senza riscrivere il documento originale. Se riferisce invece di un aggiornamento, non trasformare la risposta in una promessa che la nuova situazione sia già visibile ovunque. Quando avrai un nuovo documento, confronta anzitutto il periodo, la fonte e la riga rilevante. Le risposte vaghe vanno conservate come tali, senza attribuire loro una certezza che non esprimono.
+
+
+## Quando fermarsi al confronto documentale
+
+Una comparazione ben costruita consegna tre risultati diversi: corrispondenze confermate, differenze spiegate e domande aperte. Non tutte le domande devono chiudersi nella stessa seduta. Se la parte riconciliata è chiara, puoi staccarla dal materiale ancora incerto e riportarla in un prospetto con la sua provenienza. Se un riferimento manca, esplicita ciò che serve: non «trovare il saldo vero» in generale, ma ad esempio «chiarire che cosa misura la riga di novembre nel documento B».
+
+Se la situazione riguarda un rifiuto di credito, un presunto errore che non riesci a inquadrare o una comunicazione con scadenze, la lettura dei report resta un’attività distinta dalla valutazione del caso concreto. Non sospendere i controlli su una comunicazione urgente per aspettare un nuovo prospetto dei dati. La [guida ai debiti verso banche e finanziarie](/risorse/debiti-banche-finanziarie) offre il contesto informativo per orientare un colloquio più ampio, senza sostituire una valutazione professionale della vicenda o dell’atto.
+
+La prova finale è semplice: un’altra persona dovrebbe poter aprire i due file e ritrovare in poco tempo le righe che hai indicato, senza conoscere tutto quello che è successo prima. Se non riesce, manca probabilmente una data, una fonte o un riferimento. Se ci riesce ma la sostanza resta dubbia, il documento è comunque utile: separa un disallineamento dimostrabile da una deduzione. È il risultato più concreto di questo esercizio, anche quando nessun valore deve essere corretto.
+
+NOTA: Copertina: illustrazione editoriale generata con intelligenza artificiale. Non riproduce report o documenti reali.
+
+
+---
+
+# Come ricostruire l’elenco dei debiti prima di un colloquio
+URL: https://www.tuteladebito.it/risorse/elenco-debiti-documenti-colloquio
+Categoria: Privati · Autore: Studio Legale · Pubblicato: 2026-12-13 · Aggiornato: 2026-12-13
+RISPOSTA RAPIDA: Per fare l’elenco dei debiti prima di un colloquio, usa una riga per rapporto e indica il riferimento, il mittente, l’importo con la sua data, gli arretrati e la prossima rata. Collega ogni cifra al documento e separa il calendario dal totale. Segna le differenze da verificare; non sommare come debiti distinti due richieste relative allo stesso contratto.
+
+IN SINTESI:
+- Conserva saldo, arretrati, rata e data di aggiornamento in colonne separate.
+- Non trattare due solleciti come due debiti se potrebbero riferirsi allo stesso rapporto.
+- Distingui i saldi confrontabili dalle posizioni ancora da chiarire.
+- Usa un prospetto dei debiti e un calendario delle uscite separati.
+Per preparare un primo colloquio sui debiti, crea una riga per ciascun rapporto. Scrivi chi chiede il pagamento, a quale contratto o atto si riferisce, quale importo è documentato e a quale data. Tieni separati il saldo residuo, le rate arretrate e le prossime scadenze. Aggiungi un secondo foglio con le entrate e le uscite effettive della famiglia. Dove non riesci a riconciliare due cifre, scrivi «da verificare»: un dubbio esplicito è più utile di un totale preciso ma sbagliato.
+Questa guida riguarda la preparazione del colloquio per una persona o una famiglia. Non serve a stabilire quali somme siano giuridicamente dovute, a scegliere una procedura o a decidere chi pagare per primo. Se hai ricevuto un atto che sembra richiedere un intervento urgente o cita una scadenza, fai valutare subito l’atto e la prova di ricezione. Non aspettare di avere finito il prospetto.
+
+
+## Il totale dei debiti e quello delle rate rispondono a domande diverse
+
+ Immagina un finanziamento con un saldo residuo documentato di 4.800 euro, una rata ordinaria di 180 euro e 360 euro di rate arretrate già compresi in quel saldo. La cifra di 4.800 euro descrive la fotografia della posizione a una data; 180 euro è un impegno periodico; 360 euro identifica la parte non pagata nei tempi indicati dal documento.
+
+Scrivere 5.340 euro sommando tutti e tre i numeri sarebbe un errore: alcuni importi misurano il debito, altri ne descrivono il calendario e altri ancora sono già dentro il saldo. L’informazione decisiva è se l’arretrato è incluso, escluso o non chiarito.
+
+Anche parole simili possono indicare grandezze diverse. Il capitale residuo non coincide necessariamente con quanto viene richiesto alla chiusura del rapporto. Un totale indicato in un sollecito non è automaticamente il saldo aggiornato, soprattutto se dopo la lettera ci sono stati versamenti. Se il
+
+documento chiama una cifra «importo richiesto», riportala così. Non rinominarla «capitale» o «saldo» senza il dettaglio. Copiare l’etichetta esatta e la data del documento rende visibile il passaggio che manca.
+
+Prepara quindi due viste. La prima, per posizione, contiene gli importi e la loro provenienza. La seconda, per data, mette in ordine gli addebiti, le rate e gli eventuali atti da far vedere. Un debito di grande importo con una rata documentata tra due mesi e una richiesta ricevuta oggi sono informazioni entrambe importanti, ma non per lo stesso motivo. Il colloquio sarà più utile se chi legge trova subito sia la dimensione economica sia quello che è successo di recente.
+
+
+## Parti dai rapporti riconoscibili, non dal numero di lettere
+
+ Prendi innanzitutto le comunicazioni già disponibili: contratti e piani di rimborso, rendiconti, avvisi, ricevute, piani di rateizzazione e lettere che identificano il rapporto. Una comunicazione di dicembre non sostituisce necessariamente il contratto originario: può chiarire una richiesta attuale senza spiegare tutta la storia. Appunta separatamente la data scritta sull’atto, quella in cui lo hai ricevuto e la data del saldo indicata dal mittente. Se coincidono, lasciale coincidere; se sono diverse, non scegliere quella che ti sembra più plausibile come data unica.
+
+Assegna un identificativo semplice come D01, D02 o D03. Per riconoscere una possibile ripetizione confronta il numero di contratto o pratica, il debitore indicato e il periodo a cui si riferisce la richiesta. L’omonimia del mittente non basta: la stessa finanziaria può avere due contratti distinti. Neppure una cifra identica è una prova: due rapporti diversi possono avere rate dello stesso importo. Fino a quando manca un riferimento comune, conserva entrambe le comunicazioni e marca il possibile collegamento, senza sommarle automaticamente e senza eliminarne una.
+
+La distinzione tra soggetti aiuta più del nome del file. Una banca che compare sul contratto, un altro soggetto indicato come titolare del credito e una società che scrive per gestire la pratica non sono ruoli intercambiabili. Nel prospetto annota i ruoli come documentati o dichiarati, non come conclusione giuridica.
+
+Se hai solo la lettera del nuovo mittente, scrivi «da collegare al contratto» e porta la comunicazione per la verifica. Non usare l’IBAN ricevuto in un nuovo messaggio come prova dell’identità di chi scrive; per verificare il mittente usa un recapito ufficiale ottenuto separatamente.
+
+
+## Compila una scheda con data, fonte e grado di certezza
+
+ Una scheda minima può stare in poche colonne: codice interno, persona o società indicata, creditore riportato, mittente, riferimento, tipo di cifra, data a cui si riferisce, arretrato e indicazione se incluso, prossima rata, ricevute disponibili e dubbio aperto. Non serve scrivere tutti i numeri del contratto in ogni copia di lavoro: puoi usare un riferimento abbreviato e tenere l’originale separato. Inserisci un rimando al documento che consenta a chi è autorizzato di risalire al dettaglio.
+
+Usa tre etichette comprensibili: «documentato», «dichiarato nel sollecito» e «non verificato». Un importo può essere documentato come richiesta del mittente ma non ancora riconciliato con i pagamenti; in quel caso scrivi entrambe le cose. Una voce senza importo non è uguale a zero. Nel riepilogo puoi avere un subtotale delle posizioni comparabili e, accanto, un conteggio delle voci che restano fuori per dato mancante o possibile duplicazione. Non presentare quel subtotale come totale completo.
+
+Quando hai prova di un pagamento, annota data, somma, destinatario effettivo e riferimento riportato sulla ricevuta. Metti a confronto le date: se il saldo fornito alla data del 3 dicembre non comprende un bonifico del 5, il bonifico è un dato da riconciliare, non la prova che il nuovo saldo sia esattamente il vecchio meno il bonifico. Potrebbero esserci voci o imputazioni da chiarire. Se invece il rendiconto successivo riporta già il movimento, sottrarlo di nuovo conta lo stesso versamento due volte.
+
+Quando entrano atti o comunicazioni per un’altra persona, non incorporarli per abitudine perché arrivano allo stesso indirizzo. Per debiti personali e d’impresa prepara prospetti distinti. Se un rapporto societario richiama una garanzia personale, registrala come collegamento da esaminare, senza attribuire automaticamente l’intera cifra due volte. Un’impresa ha inoltre flussi, scadenze e registri diversi dal budget familiare: la scheda può aiutare a ordinare i documenti, ma non sostituisce i prospetti aziendali.
+
+
+## I documenti pubblici sono punti di controllo, non un elenco completo
+
+ Per i rapporti bancari e finanziari, la [Centrale dei rischi della Banca d’Italia](https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html) può aggiungere un controllo. La Banca d’Italia descrive quali tipi di esposizione e di garanzie raccoglie dagli intermediari partecipanti, le soglie di rilevazione e la possibilità di accedere gratuitamente ai dati registrati a proprio nome.
+
+Il dato non sostituisce il contratto o il rendiconto del singolo rapporto. Se un prestito non compare, non dedurne che non esista; se compare, confronta periodo della segnalazione e cifra riportata con i documenti del rapporto, senza pretendere che due fotografie scattate in date diverse coincidano.
+
+Per le posizioni gestite dalla riscossione, nel [servizio Situazione debitoria di Agenzia delle entrate-Riscossione](https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-documenti-o-informazioni-su-pagamenti-e-procedure/index.html) è indicata la consultazione della situazione debitoria, delle rateizzazioni e delle procedure in corso. Tieni nel prospetto il riferimento dell’atto e la data della consultazione. Non usare l’area riservata come inventario dei debiti verso banche, locatori o altri creditori. Quando il documento riguarda una scadenza, conserva anche la comunicazione ricevuta, con la documentazione di consegna disponibile. Una schermata del portale aiuta a fare il punto, ma non attribuirle un significato che non riporta.
+
+In entrambi i casi conviene preservare l’originale e usare una copia di lavoro. Per esempio, una schermata ritagliata per leggere la cifra sul telefono può servire a te, ma non mostrare data, titolo o riferimento. Mantieni separato il file intero. Se le informazioni sono parziali, porta una domanda formulata in modo concreto: «Le due richieste citano lo stesso contratto?», oppure «Il rendiconto include il pagamento del 5 dicembre?». Un professionista può così capire quale collegamento verificare senza dover interpretare una somma già aggregata.
+
+
+## Fai un budget con ciò che entra davvero e un calendario con ciò che scade
+
+ Il foglio delle entrate e uscite serve a mostrare le risorse della famiglia, non a scegliere l’importo di un’offerta ai creditori. La Banca d’Italia, nella [guida alla pianificazione](https://economiapertutti.bancaditalia.it/aree-tematiche/risparmio-e-investimenti/la-pianificazione/index.html), distingue spese ricorrenti e spese poco frequenti. Parti dalle entrate nette effettivamente disponibili. Se mesi diversi danno importi diversi, indica un mese ordinario, uno più debole e la ragione della differenza. Evita di trattare un rimborso ricevuto una volta o un bonus non ancora accreditato come entrata mensile stabile.
+
+Elenca le spese necessarie, le altre uscite ricorrenti e gli impegni periodici che emergono meno spesso. Un’assicurazione di 600 euro una volta all’anno pesa mediamente 50 euro al mese nel prospetto; nel calendario, però, in quel mese servono tutti i 600 euro.
+
+I due fogli rispondono a domande diverse: una spesa media aiuta a capire se il bilancio si regge nel tempo; una scadenza precisa aiuta a vedere se il denaro sarà disponibile proprio quel giorno. Non aggiungere nel conto mensile sia la quota di 50 euro sia tutti i 600 euro come se fossero due spese distinte.
+
+Inserisci le rate documentate in una sezione separata. In un mese in cui lo stipendio arriva dopo l’addebito, una media positiva non esclude un problema di liquidità. Allo stesso modo, se un vecchio sollecito non indica una rata periodica, non inventarne una dividendo l’importo per dodici. Scrivi «nessuna rata confermata» e annota l’eventuale data riportata nel documento. Non trasformare il risultato del foglio in una cifra da promettere, soprattutto quando più posizioni sono incomplete o ci sono atti urgenti da esaminare.
+
+
+## Un caso illustrativo: tre rapporti, quattro comunicazioni
+
+ Una famiglia fittizia ha un prestito D01. L’ultimo rendiconto indica 4.800 euro residui, inclusi 360 di arretrati, con rata ordinaria di 180 euro. Arriva una seconda lettera per 4.920 euro che cita lo stesso numero di contratto, ma non allega il calcolo.
+
+Nel foglio D01 restano due fonti: saldo del rendiconto alla sua data e importo richiesto alla data della lettera. La differenza di 120 euro è un dubbio, non una seconda posizione e neppure una maggiorazione già verificata. La rata di 180 euro sta nel calendario; non entra di nuovo nel totale del debito.
+
+Per D02 il documento aggiornato indica 2.100 euro residui, rata ordinaria di 95 euro e nessun arretrato riportato. C’è poi un avviso D03 da 740 euro, tenuto separato perché ancora da confrontare con i pagamenti e la posizione consultabile. Il subtotale aritmetico dei due saldi comparabili del rendiconto è 6.900 euro: corrisponde a 4.800 e 2.100 alle rispettive date, non a un saldo complessivo aggiornato.
+
+| Riga | Saldo del rendiconto | Calendario o punto aperto |
+| --- | --- | --- |
+| D01 | 4.800 € (360 € di arretrati inclusi) | 180 € di rata ordinaria; 120 € di differenza da chiarire |
+| D02 | 2.100 € | 95 € di rata ordinaria |
+| D03 | Non confermato | 740 € richiesti, da verificare |
+
+In un riquadro a parte compaiono 120 euro di differenza interna a D01 da spiegare e 740 euro richiesti per D03 da verificare. In questo modo chi apre il prospetto vede perché non trova un unico totale definitivo.
+
+Nello stesso esempio entrano 1.850 euro netti in un mese tipico. Le spese correnti della famiglia prima dei debiti sono 1.420 euro, senza l’assicurazione annuale; aggiunti i 50 euro medi, la differenza prima delle rate è 380 euro. Tolte le due rate ordinarie documentate, 180 e 95 euro, il margine teorico scende a 105 euro.
+
+Non include il recupero dei 360 euro di arretrati, effetti di D03 o imprevisti. Con entrate inferiori di 150 euro, a uscite identiche, il margine teorico diventa negativo di 45 euro. È un confronto tra scenari, non una diagnosi di solvibilità.
+
+Supponiamo infine che i 600 euro dell’assicurazione cadano nel mese successivo. Sostituire in quel mese i 50 euro medi con la spesa effettiva di 600 riduce la cassa di altri 550 euro rispetto al mese medio. In assenza di una riserva o di altre entrate, l’esempio passa da 105 euro positivi a 445 euro negativi.
+
+Se esiste già un accantonamento, lo si indica a parte come denaro già disponibile per quella spesa. Ciò evita di scambiare un problema di calendario per una variazione del costo annuo, o viceversa. Tutte le cifre dell’esempio sono inventate e non definiscono soglie consigliate.
+
+
+## Cosa portare al colloquio senza sovraccaricarlo
+
+ Una cartella ordinata inizia con una pagina di sintesi, non con una pila di contratti aperti a caso. Metti in testa ciò che richiede attenzione per data, le principali posizioni riconciliate, quelle incomplete e due o tre domande. Fai seguire il prospetto e solo i documenti a cui quel prospetto rimanda, mantenendo gli originali completi disponibili. Se una parte è ancora da reperire, indica il nome del documento e l’ultimo dato disponibile. Non aspettare una cartella perfetta per far esaminare una possibile urgenza.
+
+Per condividerla usa il canale concordato con il professionista e verifica il destinatario prima di inviare allegati. Non consegnare password, codici temporanei o credenziali di accesso; quando serve una copia di lavoro, ometti i dati di terzi non necessari, preservando gli originali perché possano essere esaminati in modo appropriato.
+
+Un archivio preparato per sé e una copia destinata a una persona autorizzata non devono contenere per forza la stessa quantità di dati. Se non sai cosa occorre, chiedi quali documenti servono al primo colloquio e con quale modalità inviarli.
+
+Prima di chiudere il foglio, prova a ricostruire una sola riga dall’inizio alla fine senza guardare le tue annotazioni a memoria: etichetta dell’importo, data, riferimento, eventuale prova di pagamento, prossimo evento e domanda aperta. Se non trovi subito il documento che giustifica uno di questi campi, correggi il rimando o lascia il campo in verifica. Alla fine il risultato utile non è un numero unico, ma una fotografia che un’altra persona può controllare e aggiornare senza perdere le differenze fra importi, scadenze e ipotesi.
+
+Per un quadro separato delle posizioni con un intermediario, consulta la guida ai [debiti con banche e finanziarie](/risorse/debiti-banche-finanziarie). Se invece una scheda è nata da un documento di riscossione, la guida ai [debiti con l’Agenzia delle Entrate](/risorse/debiti-agenzia-entrate) approfondisce quella categoria. Tieni comunque la riga del tuo prospetto ancorata ai documenti effettivamente ricevuti.
+
+NOTA: Contenuto informativo della redazione, non consulenza personale. Copertina illustrativa generata con IA: una persona ordina documenti non leggibili in un vassoio accanto a una calcolatrice.
 
 
 ---

@@ -1,5 +1,5 @@
 import { PriorityPaths } from "@/components/PriorityPaths";
-import { useState, lazy, Suspense } from "react";
+import { useState } from "react";
 import SEO from "@/components/SEO";
 import TDHeader from "@/components/TDHeader";
 import TDHero from "@/components/TDHero";
@@ -10,8 +10,7 @@ import TDProblemSolution from "@/components/TDProblemSolution";
 import TDProcessFlow from "@/components/TDProcessFlow";
 import TDServicesCards from "@/components/TDServicesCards";
 import TDCases from "@/components/TDCases";
-// Lazy-loaded: recharts (~500 kB) stays out of the homepage's initial bundle.
-const TDStatsChart = lazy(() => import("@/components/TDStatsChart"));
+import TDStatsChart from "@/components/TDStatsChart";
 import TDTestimonials from "@/components/TDTestimonials";
 import TDWhyUs from "@/components/TDWhyUs";
 import TDFAQ, { faqs } from "@/components/TDFAQ";
@@ -30,12 +29,12 @@ const Index = () => {
     <>
       <SEO
         title="Esdebitazione, cartelle e crisi d'impresa | Tutela Debito"
-        description="Studio legale per esdebitazione, sovraindebitamento, cartelle e crisi d'impresa. Prima diagnosi riservata. Sedi a Napoli e Torino."
+        description="Studio legale per esdebitazione, sovraindebitamento, cartelle e crisi d'impresa. Prima diagnosi riservata. Assistenza in tutta Italia."
         keywords="esdebitazione, sovraindebitamento, crisi d'impresa, cartella esattoriale, pignoramento, studio legale debiti, avvocato debiti, composizione negoziata, piano del consumatore, rottamazione"
         robots="index, follow, max-image-preview:large, max-snippet:-1"
         canonical="https://www.tuteladebito.it/"
         ogTitle="Tutela Debito | Esdebitazione e Crisi d'Impresa"
-        ogDescription="Studio legale specializzato in esdebitazione, sovraindebitamento e crisi d'impresa. Sedi a Napoli e Torino."
+        ogDescription="Studio legale specializzato in esdebitazione, sovraindebitamento e crisi d'impresa. Assistenza in tutta Italia."
         jsonLd={[
           // Le stesse domande visibili in pagina, così come le legge l'utente:
           // è la sezione che i motori di risposta citano per le query "cos'è
@@ -74,7 +73,7 @@ const Index = () => {
 
         <main className="flex-1">
           <TDHero onOpenContact={openContact} />
-        <PriorityPaths />
+          <PriorityPaths />
           <TDTrustStrip />
           <TDDebtTypes />
           <TDNumbers />
@@ -82,9 +81,7 @@ const Index = () => {
           <TDServicesCards />
           <TDProcessFlow />
           <TDCases />
-          <Suspense fallback={<div className="min-h-[400px]" aria-hidden="true" />}>
-            <TDStatsChart />
-          </Suspense>
+          <TDStatsChart />
           <TDTestimonials />
           <TDWhyUs />
           <TDFAQ />

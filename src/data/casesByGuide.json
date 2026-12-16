@@ -1,0 +1,522 @@
+{
+  "pignoramento-stipendio-limiti": [
+    {
+      "name": "Torino",
+      "path": "/studio-legale-torino",
+      "title": "Più prestiti e una trattenuta in busta paga"
+    },
+    {
+      "name": "Aversa",
+      "path": "/territori/campania/aversa",
+      "title": "Trattenute dopo un cambio di lavoro"
+    },
+    {
+      "name": "Pomigliano d'Arco",
+      "path": "/territori/campania/pomigliano-darco",
+      "title": "Cambio di turno e trattenute in fabbrica"
+    },
+    {
+      "name": "Pioltello",
+      "path": "/territori/lombardia/pioltello",
+      "title": "Straordinari e trattenute nel settore logistico"
+    }
+  ],
+  "mutuo-non-pagato-cosa-fare": [
+    {
+      "name": "Novara",
+      "path": "/territori/piemonte/novara",
+      "title": "Mutuo e rate arretrate"
+    },
+    {
+      "name": "Chivasso",
+      "path": "/territori/piemonte/chivasso",
+      "title": "Mutuo e spese dopo il trasferimento"
+    },
+    {
+      "name": "Pozzuoli",
+      "path": "/territori/campania/pozzuoli",
+      "title": "Rate del mutuo dopo una sospensione"
+    },
+    {
+      "name": "Quarto",
+      "path": "/territori/campania/quarto",
+      "title": "Rate del mutuo e lavori imprevisti in casa"
+    },
+    {
+      "name": "Cernusco sul Naviglio",
+      "path": "/territori/lombardia/cernusco-sul-naviglio",
+      "title": "Acconti per la prima casa e mutuo arretrato"
+    }
+  ],
+  "fideiussione-come-liberarsi": [
+    {
+      "name": "Alessandria",
+      "path": "/territori/piemonte/alessandria",
+      "title": "Garanzia per un prestito aziendale"
+    },
+    {
+      "name": "Giaveno",
+      "path": "/territori/piemonte/giaveno",
+      "title": "Garanzie per una piccola attività in Val Sangone"
+    },
+    {
+      "name": "Giugliano in Campania",
+      "path": "/territori/campania/giugliano-in-campania",
+      "title": "Prestito garantito da un familiare"
+    },
+    {
+      "name": "Marano di Napoli",
+      "path": "/territori/campania/marano-di-napoli",
+      "title": "Garanzia sul prestito di un familiare"
+    },
+    {
+      "name": "Lecco",
+      "path": "/territori/lombardia/lecco",
+      "title": "Garanzie dei soci"
+    },
+    {
+      "name": "Legnano",
+      "path": "/territori/lombardia/legnano",
+      "title": "Garanzie dei soci di una piccola impresa"
+    }
+  ],
+  "debiti-fornitori": [
+    {
+      "name": "Cuneo",
+      "path": "/territori/piemonte/cuneo",
+      "title": "Fornitori e incassi stagionali"
+    },
+    {
+      "name": "Venaria Reale",
+      "path": "/territori/piemonte/venaria-reale",
+      "title": "Acconti per eventi e fatture dei fornitori"
+    },
+    {
+      "name": "Carmagnola",
+      "path": "/territori/piemonte/carmagnola",
+      "title": "Acquisti agricoli e incassi differiti"
+    },
+    {
+      "name": "Castellammare di Stabia",
+      "path": "/territori/campania/castellammare-di-stabia",
+      "title": "Scadenze con i fornitori"
+    },
+    {
+      "name": "Acerra",
+      "path": "/territori/campania/acerra",
+      "title": "Forniture agricole pagate solo in parte"
+    },
+    {
+      "name": "Ercolano",
+      "path": "/territori/campania/ercolano",
+      "title": "Prenotazioni cancellate e anticipo delle escursioni"
+    },
+    {
+      "name": "Nola",
+      "path": "/territori/campania/nola",
+      "title": "Resi e fatture del commercio all’ingrosso"
+    },
+    {
+      "name": "Rho",
+      "path": "/territori/lombardia/rho",
+      "title": "Allestimenti fieristici e crediti da incassare"
+    }
+  ],
+  "debiti-banche-finanziarie": [
+    {
+      "name": "Asti",
+      "path": "/territori/piemonte/asti",
+      "title": "Richieste di pagamento da più finanziarie"
+    },
+    {
+      "name": "Beinasco",
+      "path": "/territori/piemonte/beinasco",
+      "title": "Finanziamento di un acquisto annullato"
+    },
+    {
+      "name": "Avigliana",
+      "path": "/territori/piemonte/avigliana",
+      "title": "Rate per attrezzature e ricavi stagionali"
+    },
+    {
+      "name": "Casoria",
+      "path": "/territori/campania/casoria",
+      "title": "Rate del furgone dopo la chiusura del deposito"
+    },
+    {
+      "name": "Bergamo",
+      "path": "/territori/lombardia/bergamo",
+      "title": "Esposizione verso le banche"
+    },
+    {
+      "name": "Cinisello Balsamo",
+      "path": "/territori/lombardia/cinisello-balsamo",
+      "title": "Due prestiti dopo l’acquisto dell’auto"
+    },
+    {
+      "name": "Abbiategrasso",
+      "path": "/territori/lombardia/abbiategrasso",
+      "title": "Canoni dei macchinari e incassi agricoli"
+    }
+  ],
+  "debiti-inps": [
+    {
+      "name": "Biella",
+      "path": "/territori/piemonte/biella",
+      "title": "Contributi di un’attività cessata"
+    },
+    {
+      "name": "Ciriè",
+      "path": "/territori/piemonte/cirie",
+      "title": "Contributi dopo la chiusura di un negozio"
+    },
+    {
+      "name": "Frattamaggiore",
+      "path": "/territori/campania/frattamaggiore",
+      "title": "Contributi del negozio dopo il passaggio di gestione"
+    },
+    {
+      "name": "Mantova",
+      "path": "/territori/lombardia/mantova",
+      "title": "Contributi e avvisi di addebito"
+    }
+  ],
+  "cartella-esattoriale-cosa-fare": [
+    {
+      "name": "Vercelli",
+      "path": "/territori/piemonte/vercelli",
+      "title": "Cartelle con più voci"
+    },
+    {
+      "name": "Susa",
+      "path": "/territori/piemonte/susa",
+      "title": "Avvisi di pagamento dopo un cambio di residenza"
+    }
+  ],
+  "ipoteca-esattoriale": [
+    {
+      "name": "Verbania",
+      "path": "/territori/piemonte/verbania",
+      "title": "Debito garantito da un immobile"
+    }
+  ],
+  "pignoramento-conto-corrente": [
+    {
+      "name": "Moncalieri",
+      "path": "/territori/piemonte/moncalieri",
+      "title": "Somme bloccate sul conto"
+    },
+    {
+      "name": "Cuorgnè",
+      "path": "/territori/piemonte/cuorgne",
+      "title": "Pensione accreditata su un conto condiviso"
+    },
+    {
+      "name": "Torre del Greco",
+      "path": "/territori/campania/torre-del-greco",
+      "title": "Conto condiviso e accrediti"
+    },
+    {
+      "name": "San Donato Milanese",
+      "path": "/territori/lombardia/san-donato-milanese",
+      "title": "Trasferte e accrediti sul conto bloccato"
+    }
+  ],
+  "cessione-del-quinto-problemi": [
+    {
+      "name": "Rivoli",
+      "path": "/territori/piemonte/rivoli",
+      "title": "Cessione del quinto e rinnovi"
+    },
+    {
+      "name": "Grugliasco",
+      "path": "/territori/piemonte/grugliasco",
+      "title": "Cambio di turno e cessione del quinto"
+    },
+    {
+      "name": "Sesto San Giovanni",
+      "path": "/territori/lombardia/sesto-san-giovanni",
+      "title": "Prestiti e trattenute sulla pensione"
+    }
+  ],
+  "piano-consumatore": [
+    {
+      "name": "Collegno",
+      "path": "/territori/piemonte/collegno",
+      "title": "Rate familiari e spese essenziali"
+    },
+    {
+      "name": "Piossasco",
+      "path": "/territori/piemonte/piossasco",
+      "title": "Prestito per lavori e mutuo sulla stessa casa"
+    },
+    {
+      "name": "Ischia",
+      "path": "/territori/campania/ischia",
+      "title": "Entrate stagionali e prestiti personali"
+    },
+    {
+      "name": "Como",
+      "path": "/territori/lombardia/como",
+      "title": "Finanziamenti con entrate variabili"
+    },
+    {
+      "name": "Cologno Monzese",
+      "path": "/territori/lombardia/cologno-monzese",
+      "title": "Compensi a progetto e rate personali"
+    }
+  ],
+  "fermo-amministrativo": [
+    {
+      "name": "Nichelino",
+      "path": "/territori/piemonte/nichelino",
+      "title": "Avviso di fermo del veicolo"
+    },
+    {
+      "name": "Orbassano",
+      "path": "/territori/piemonte/orbassano",
+      "title": "Autotrasporto e preavviso di fermo"
+    },
+    {
+      "name": "Varese",
+      "path": "/territori/lombardia/varese",
+      "title": "Fermo su un mezzo di lavoro"
+    },
+    {
+      "name": "San Giuliano Milanese",
+      "path": "/territori/lombardia/san-giuliano-milanese",
+      "title": "Fermo di un mezzo per consegne refrigerate"
+    }
+  ],
+  "concordato-minore": [
+    {
+      "name": "Settimo Torinese",
+      "path": "/territori/piemonte/settimo-torinese",
+      "title": "Debiti di una piccola attività"
+    }
+  ],
+  "debiti-condominiali": [
+    {
+      "name": "Chieri",
+      "path": "/territori/piemonte/chieri",
+      "title": "Spese condominiali arretrate"
+    },
+    {
+      "name": "San Mauro Torinese",
+      "path": "/territori/piemonte/san-mauro-torinese",
+      "title": "Spese arretrate di due condomìni"
+    },
+    {
+      "name": "Bardonecchia",
+      "path": "/territori/piemonte/bardonecchia",
+      "title": "Spese straordinarie di una seconda casa"
+    },
+    {
+      "name": "Portici",
+      "path": "/territori/campania/portici",
+      "title": "Quote del fabbricato e conguagli dell’acqua"
+    },
+    {
+      "name": "Monza",
+      "path": "/territori/lombardia/monza",
+      "title": "Debiti condominiali e lavori straordinari"
+    },
+    {
+      "name": "Rozzano",
+      "path": "/territori/lombardia/rozzano",
+      "title": "Riscaldamento e rate del condominio"
+    }
+  ],
+  "pignoramento-immobiliare": [
+    {
+      "name": "Pinerolo",
+      "path": "/territori/piemonte/pinerolo",
+      "title": "Casa e atto di pignoramento"
+    }
+  ],
+  "decreto-ingiuntivo-opposizione": [
+    {
+      "name": "Ivrea",
+      "path": "/territori/piemonte/ivrea",
+      "title": "Decreto ingiuntivo ricevuto"
+    },
+    {
+      "name": "Borgaro Torinese",
+      "path": "/territori/piemonte/borgaro-torinese",
+      "title": "Fatture contestate per resi di magazzino"
+    },
+    {
+      "name": "Torre Annunziata",
+      "path": "/territori/campania/torre-annunziata",
+      "title": "Attrezzature del laboratorio e ingiunzione"
+    },
+    {
+      "name": "Busto Arsizio",
+      "path": "/territori/lombardia/busto-arsizio",
+      "title": "Fatture oggetto di ingiunzione"
+    },
+    {
+      "name": "Corsico",
+      "path": "/territori/lombardia/corsico",
+      "title": "Merce resa e somme richieste con decreto"
+    }
+  ],
+  "saldo-e-stralcio-debiti": [
+    {
+      "name": "Alba",
+      "path": "/territori/piemonte/alba",
+      "title": "Rinegoziare un debito commerciale"
+    },
+    {
+      "name": "Somma Vesuviana",
+      "path": "/territori/campania/somma-vesuviana",
+      "title": "Acconti sul raccolto e debiti con i confezionatori"
+    },
+    {
+      "name": "Lodi",
+      "path": "/territori/lombardia/lodi",
+      "title": "Accordo con un creditore"
+    }
+  ],
+  "prescrizione-debiti": [
+    {
+      "name": "Casale Monferrato",
+      "path": "/territori/piemonte/casale-monferrato",
+      "title": "Solleciti su vecchie posizioni"
+    }
+  ],
+  "centrale-rischi-sic-confrontare-report": [
+    {
+      "name": "Rivarolo Canavese",
+      "path": "/territori/piemonte/rivarolo-canavese",
+      "title": "Forniture meccaniche e anticipo delle fatture"
+    },
+    {
+      "name": "Caivano",
+      "path": "/territori/campania/caivano",
+      "title": "Anticipi bancari sulle commesse industriali"
+    }
+  ],
+  "composizione-negoziata": [
+    {
+      "name": "Volpiano",
+      "path": "/territori/piemonte/volpiano",
+      "title": "Scadenze di una ditta di manutenzione"
+    },
+    {
+      "name": "Sorrento",
+      "path": "/territori/campania/sorrento",
+      "title": "Canoni dell’albergo nei mesi di chiusura"
+    },
+    {
+      "name": "Milano",
+      "path": "/territori/lombardia/milano",
+      "title": "Crisi di liquidità dell’impresa"
+    },
+    {
+      "name": "Segrate",
+      "path": "/territori/lombardia/segrate",
+      "title": "Anticipi sulle spedizioni e ritardi dei clienti"
+    }
+  ],
+  "elenco-debiti-documenti-colloquio": [
+    {
+      "name": "Caselle Torinese",
+      "path": "/territori/piemonte/caselle-torinese",
+      "title": "Reddito variabile per chi lavora su turni"
+    },
+    {
+      "name": "Afragola",
+      "path": "/territori/campania/afragola",
+      "title": "Spese di viaggio e rate dopo un cambio di lavoro"
+    },
+    {
+      "name": "Bollate",
+      "path": "/territori/lombardia/bollate",
+      "title": "Spese per la casa e prestiti cointestati"
+    }
+  ],
+  "nuovo-iban-sollecito-verifica-beneficiario": [
+    {
+      "name": "Leini",
+      "path": "/territori/piemonte/leini",
+      "title": "Nuove coordinate per il saldo di una fornitura"
+    }
+  ],
+  "rateizzazione-cartelle-esattoriali": [
+    {
+      "name": "Trofarello",
+      "path": "/territori/piemonte/trofarello",
+      "title": "Rate di cartelle dopo il cambio di banca"
+    },
+    {
+      "name": "Napoli",
+      "path": "/studio-legale-napoli",
+      "title": "Più cartelle e un piano in corso"
+    },
+    {
+      "name": "Cremona",
+      "path": "/territori/lombardia/cremona",
+      "title": "Rate di cartelle già pagate"
+    },
+    {
+      "name": "Magenta",
+      "path": "/territori/lombardia/magenta",
+      "title": "Chiusura della partita IVA e piano di rientro"
+    }
+  ],
+  "atto-di-precetto": [
+    {
+      "name": "Salerno",
+      "path": "/territori/campania/salerno",
+      "title": "Atto di precetto"
+    }
+  ],
+  "avviso-accertamento-opposizione": [
+    {
+      "name": "Caserta",
+      "path": "/territori/campania/caserta",
+      "title": "Accertamento e versamenti fiscali"
+    },
+    {
+      "name": "Paderno Dugnano",
+      "path": "/territori/lombardia/paderno-dugnano",
+      "title": "Tributi e cambio della sede del laboratorio"
+    }
+  ],
+  "sovraindebitamento-cos-e": [
+    {
+      "name": "Avellino",
+      "path": "/territori/campania/avellino",
+      "title": "Rate e perdita di reddito"
+    }
+  ],
+  "debiti-agenzia-entrate": [
+    {
+      "name": "Benevento",
+      "path": "/territori/campania/benevento",
+      "title": "Debiti verso più enti"
+    }
+  ],
+  "concordato-preventivo": [
+    {
+      "name": "Brescia",
+      "path": "/territori/lombardia/brescia",
+      "title": "Continuità e impegni aziendali"
+    }
+  ],
+  "prima-casa-pignoramento": [
+    {
+      "name": "Pavia",
+      "path": "/territori/lombardia/pavia",
+      "title": "Prima casa e creditori diversi"
+    }
+  ],
+  "liquidazione-controllata-sovraindebitato": [
+    {
+      "name": "Sondrio",
+      "path": "/territori/lombardia/sondrio",
+      "title": "Più debiti e beni condivisi"
+    }
+  ]
+}

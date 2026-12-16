@@ -1,0 +1,87 @@
+.city-stage {
+  background-image: radial-gradient(ellipse at 86% 30%, #ffffff14, transparent 55%);
+}
+.city-layout {
+  display: grid;
+  align-items: center;
+  gap: 2rem;
+}
+.city-layout h1 {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.city-frame {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(185px, 49vw, 320px);
+  border-radius: 1rem;
+  box-shadow: 0 20px 45px #0003;
+}
+.city-frame::before {
+  content: "";
+  position: absolute;
+  inset: -8px 8px 8px -8px;
+  border: 1px solid hsl(var(--gold) / 0.8);
+  border-radius: inherit;
+  z-index: -1;
+}
+.city-frame img,
+.city-frame span {
+  border-radius: inherit;
+}
+.city-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.city-frame:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+@media (min-width: 900px) {
+  .city-layout {
+    grid-template-columns: 1.08fr 1fr;
+    gap: 3rem;
+  }
+  .city-frame {
+    height: clamp(370px, 34vw, 460px);
+    border-radius: 50% 50% 1rem 1rem / 32% 32% 1rem 1rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .city-frame::before {
+    animation: city-outline 1s ease-out both;
+  }
+  .city-frame img {
+    animation: city-reveal 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .city-frame,
+  .city-tile img,
+  .city-tile svg {
+    transition: transform 0.42s ease;
+  }
+  .city-frame:hover {
+    transform: translateY(-4px);
+  }
+  .city-tile:is(:hover, :focus-visible) img {
+    transform: scale(1.065);
+  }
+  .city-tile:is(:hover, :focus-visible) svg {
+    transform: translate(3px, -3px);
+  }
+  @keyframes city-outline {
+    from {
+      transform: translate(8px, 8px);
+      opacity: 0;
+    }
+  }
+  @keyframes city-reveal {
+    from {
+      clip-path: inset(0 18% 0 0 round 1rem);
+    }
+    to {
+      clip-path: inset(0 round 1rem);
+    }
+  }
+}

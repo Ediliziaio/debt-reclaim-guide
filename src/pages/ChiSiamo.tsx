@@ -159,7 +159,7 @@ const ChiSiamo = () => {
                     alt="Il team dello studio Tutela Debito"
                     loading="eager"
                     decoding="async"
-                    fetchPriority="high"
+                    {...{ fetchpriority: "high" }}
                     className="rounded-2xl w-full aspect-[4/5] object-cover shadow-soft border-2 border-white/10"
                   />
                   <div className="absolute -bottom-4 -left-4 bg-white text-navy p-4 rounded-xl shadow-card max-w-[220px] hidden md:block">

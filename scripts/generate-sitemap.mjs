@@ -10,7 +10,7 @@
 // - ogni URL di articolo porta con sé la sua cover via image:image, così le
 //   immagini entrano nell'indice con il contesto della pagina.
 
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -83,7 +83,19 @@ const PAGE_SOURCES = {
 };
 
 // path, changefreq, priority, lastmod di riserva
+const regions = JSON.parse(readFileSync(join(root, "src/data/territori.json"), "utf8"));
+const cityImages = new Map();
+for (const region of regions) {
+  for (const city of region.cities) {
+    cityImages.set(city.path, { loc: BASE + "/citta/" + city.photo.slug + ".webp", title: city.name });
+  }
+  cityImages.set(region.path, cityImages.get(region.cities[0].path));
+}
+const territories = ["/territori", ...regions.flatMap(r => [r.path, ...r.cities.map(c => c.path)])]
+  .filter(path => path.startsWith("/territori"));
+const localDate = gitDate("src/pages/Territori.tsx", "src/data/territori.json");
 const staticPages = [
+  ...territories.map(path => [path, "monthly", "0.7", "2026-12-16"]),
   ["/", "weekly", "1.0", "2026-08-03"],
   ["/studio-legale-napoli", "monthly", "0.9", "2026-07-20"],
   ["/studio-legale-torino", "monthly", "0.9", "2026-07-20"],
@@ -127,7 +139,10 @@ const hubLastmod = (hub) =>
 const urls = [
   ...staticPages.map(([path, changefreq, priority, fallback]) => ({
     loc: `${BASE}${path}`,
-    lastmod: gitDate(...(PAGE_SOURCES[path] ?? [])) ?? fallback,
+    image: cityImages.get(path),
+    lastmod: territories.includes(path) || cityImages.has(path)
+      ? [localDate, gitDate(...(PAGE_SOURCES[path] ?? [])), "2026-12-16"].filter(Boolean).sort().pop()
+      : gitDate(...(PAGE_SOURCES[path] ?? [])) ?? fallback,
     changefreq,
     priority,
   })),

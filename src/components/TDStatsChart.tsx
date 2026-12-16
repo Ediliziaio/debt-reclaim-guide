@@ -1,21 +1,8 @@
-import {
-  ResponsiveContainer,
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  Cell,
-  ReferenceLine,
-  LabelList,
-} from "recharts";
 import { BarChart3, TrendingDown, Target, Sparkles } from "lucide-react";
 import Reveal from "./Reveal";
 
 type Datum = {
   name: string;
-  short: string;
   value: number;
   desc: string;
   highlight?: boolean;
@@ -24,38 +11,32 @@ type Datum = {
 const data: Datum[] = [
   {
     name: "Concordato minore",
-    short: "Concordato minore",
     value: 70,
     desc: "Per ex-imprenditori e professionisti. Ristrutturazione del debito con omologa del Tribunale.",
   },
   {
     name: "Piano del consumatore",
-    short: "Piano consumatore",
     value: 75,
     desc: "Privati con reddito stabile. Proposta di pagamento parziale omologata senza voto dei creditori.",
   },
   {
     name: "Liquidazione controllata",
-    short: "Liquidazione contr.",
     value: 80,
     desc: "Cessione del patrimonio in cambio della cancellazione del debito residuo.",
   },
   {
     name: "Esdebitazione dell'incapiente",
-    short: "Esdebitaz. incapiente",
     value: 100,
     desc: "Per chi non ha né patrimonio né reddito sufficiente. Cancellazione integrale dei debiti.",
     highlight: true,
   },
   {
     name: "Composizione negoziata",
-    short: "Comp. negoziata",
     value: 55,
     desc: "Strumento riservato per imprese in difficoltà. Trattativa assistita con un esperto indipendente.",
   },
   {
     name: "Rottamazione quater",
-    short: "Rottamazione",
     value: 35,
     desc: "Definizione agevolata delle cartelle: niente sanzioni né interessi di mora.",
   },
@@ -63,41 +44,6 @@ const data: Datum[] = [
 
 const average = Math.round(data.reduce((s, d) => s + d.value, 0) / data.length);
 const top = data.reduce((acc, d) => (d.value > acc.value ? d : acc), data[0]);
-
-interface CustomTooltipProps {
-  active?: boolean;
-  payload?: Array<{ value: number; payload: Datum }>;
-}
-
-const CustomTooltip = ({ active, payload }: CustomTooltipProps) => {
-  if (!active || !payload?.length) return null;
-  const d = payload[0].payload;
-  return (
-    <div className="bg-white border border-border rounded-xl shadow-primary p-4 text-sm max-w-[260px]">
-      <div className="flex items-baseline justify-between gap-3 mb-2">
-        <span className="font-bold text-navy text-base">{d.name}</span>
-        <span className="font-black text-2xl text-gold-dark">{d.value}%</span>
-      </div>
-      <div className="text-xs text-foreground/60 uppercase tracking-wider font-semibold mb-2">Riduzione media</div>
-      <p className="text-foreground/75 leading-relaxed text-xs">{d.desc}</p>
-    </div>
-  );
-};
-
-const ValueLabel = (props: { x?: number; y?: number; width?: number; value?: number; payload?: Datum }) => {
-  const { x = 0, y = 0, width = 0, value = 0, payload } = props;
-  if (!value) return null;
-  return (
-    <text
-      x={x + width / 2}
-      y={y - 8}
-      textAnchor="middle"
-      className={`text-sm font-bold ${payload?.highlight ? "fill-gold-dark" : "fill-navy"}`}
-    >
-      {value}%
-    </text>
-  );
-};
 
 const TDStatsChart = () => {
   return (
@@ -183,62 +129,19 @@ const TDStatsChart = () => {
               </div>
             </div>
 
-            <div className="h-[380px] w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={data} margin={{ top: 30, right: 10, left: 0, bottom: 70 }}>
-                  <defs>
-                    <linearGradient id="barNavy" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="hsl(217 38% 32%)" />
-                      <stop offset="100%" stopColor="hsl(217 38% 22%)" />
-                    </linearGradient>
-                    <linearGradient id="barGold" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="hsl(45 90% 65%)" />
-                      <stop offset="100%" stopColor="hsl(45 90% 51%)" />
-                    </linearGradient>
-                  </defs>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#E5E7EB" vertical={false} />
-                  <XAxis
-                    dataKey="short"
-                    tick={{ fill: "#475569", fontSize: 12, fontWeight: 500 }}
-                    axisLine={{ stroke: "#CBD5E1" }}
-                    tickLine={false}
-                    angle={-22}
-                    textAnchor="end"
-                    height={80}
-                    interval={0}
-                  />
-                  <YAxis
-                    tick={{ fill: "#6B7280", fontSize: 12 }}
-                    axisLine={false}
-                    tickLine={false}
-                    tickFormatter={(v) => `${v}%`}
-                    domain={[0, 110]}
-                    ticks={[0, 25, 50, 75, 100]}
-                  />
-                  <Tooltip content={<CustomTooltip />} cursor={{ fill: "rgba(245, 184, 0, 0.06)" }} />
-                  <ReferenceLine
-                    y={average}
-                    stroke="#64748B"
-                    strokeDasharray="6 4"
-                    strokeWidth={1.5}
-                    label={{
-                      value: `Media ${average}%`,
-                      position: "insideTopRight",
-                      fill: "#475569",
-                      fontSize: 11,
-                      fontWeight: 600,
-                    }}
-                  />
-                  <Bar dataKey="value" radius={[10, 10, 0, 0]} animationDuration={1200} animationEasing="ease-out">
-                    <LabelList dataKey="value" content={<ValueLabel />} />
-                    {data.map((entry, i) => (
-                      <Cell key={i} fill={entry.highlight ? "url(#barGold)" : "url(#barNavy)"} />
-                    ))}
-                  </Bar>
-                </BarChart>
-              </ResponsiveContainer>
-            </div>
-
+            <ul className="space-y-5">
+              {data.map(({ name, value, highlight }) => (
+                <li key={name}>
+                  <div className="flex justify-between gap-3 font-semibold text-navy">
+                    <span>{name}</span><span>{value}%</span>
+                  </div>
+                  <div aria-hidden className="relative mt-2 h-3 bg-navy/10 rounded-full">
+                    <div className={highlight ? "h-full rounded-full bg-gold" : "h-full rounded-full bg-navy"} style={{ width: `${value}%` }} />
+                    <span className="absolute -inset-y-1 border-l-2 border-dashed border-foreground ring-1 ring-white" style={{ left: `${average}%` }} />
+                  </div>
+                </li>
+              ))}
+            </ul>
             <p className="text-xs text-foreground/50 mt-5 italic leading-relaxed">
               <strong className="text-foreground/70 not-italic">Fonte:</strong> elaborazione interna su pratiche seguite dallo studio. I valori riflettono le riduzioni medie ottenute e variano in base a entità del debito, patrimonio, reddito, natura dei creditori e tempistica di intervento.
             </p>

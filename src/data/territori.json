@@ -1,0 +1,3221 @@
+[
+  {
+    "name": "Piemonte",
+    "path": "/territori/piemonte",
+    "title": "Debiti personali e creditori diversi",
+    "body": "La sede di Torino segue anche chi vive fuori città. Se hai ricevuto richieste da più soggetti, prepara una riga per contratto con il creditore originario, il mittente attuale e la rata che stai pagando.",
+    "question": "Due solleciti si riferiscono allo stesso finanziamento?",
+    "guide": "elenco-debiti-documenti-colloquio",
+    "second": "pignoramento-stipendio-limiti",
+    "cities": [
+      {
+        "name": "Torino",
+        "path": "/studio-legale-torino",
+        "title": "Più prestiti e una trattenuta in busta paga",
+        "guide": "pignoramento-stipendio-limiti",
+        "body": "Se in busta paga compaiono sia una cessione sia un pignoramento, evidenzia ogni voce su tre cedolini consecutivi. Abbina la prima trattenuta all’atto che hai ricevuto e segnala eventuali cambi di datore di lavoro.",
+        "photo": {
+          "slug": "torino",
+          "by": "Hpnx9420",
+          "license": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Turin_monte_cappuccini.jpg",
+          "title": "Turin monte cappuccini.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/venaria-reale",
+          "/territori/piemonte/san-mauro-torinese",
+          "/territori/piemonte/grugliasco"
+        ],
+        "scenario": "Lavori a Mirafiori e sul cedolino compaiono sia una cessione sia un pignoramento?",
+        "documents": [
+          "Tre cedolini consecutivi",
+          "Contratto di cessione",
+          "Atto relativo alla trattenuta"
+        ],
+        "cadastre": "L219",
+        "istat": "001272",
+        "province": "Torino",
+        "capital": true,
+        "office": "Tributi e Catasto"
+      },
+      {
+        "name": "Novara",
+        "path": "/territori/piemonte/novara",
+        "title": "Mutuo e rate arretrate",
+        "guide": "mutuo-non-pagato-cosa-fare",
+        "body": "Dal piano di ammortamento individua la prima rata saltata. Confronta gli addebiti degli ultimi mesi con i solleciti della banca e annota se il mutuo è cointestato.",
+        "photo": {
+          "slug": "novara",
+          "by": "Alessandro Vecchi",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Novara_panorama11.jpg",
+          "title": "Novara panorama11.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/magenta",
+          "/territori/piemonte/vercelli",
+          "/territori/lombardia/abbiategrasso"
+        ],
+        "scenario": "Dopo il trasferimento a Novara quali rate della vecchia casa risultano ancora scoperte?",
+        "documents": [
+          "Piano del mutuo",
+          "Ultimo estratto del finanziamento",
+          "Bonifici delle rate arretrate"
+        ],
+        "cadastre": "F952",
+        "istat": "003106",
+        "province": "Novara",
+        "capital": true,
+        "office": "Gestione risorse tributarie, sponsorizzazioni - IEQ"
+      },
+      {
+        "name": "Alessandria",
+        "path": "/territori/piemonte/alessandria",
+        "title": "Garanzia per un prestito aziendale",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Recupera il testo della garanzia e le successive modifiche. Distingui la richiesta indirizzata alla società da quella arrivata al garante e segnala gli importi indicati in ciascuna.",
+        "photo": {
+          "slug": "alessandria",
+          "by": "Lampofinale",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alessandria_panorama_landscape_pontemeier_mandrogni_lisondria_tanaro.jpg",
+          "title": "Alessandria panorama landscape pontemeier mandrogni lisondria tanaro.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/casale-monferrato",
+          "/territori/piemonte/asti",
+          "/territori/piemonte/vercelli"
+        ],
+        "scenario": "Hai firmato una garanzia per un’impresa dell’Alessandrino e la banca ora scrive a te?",
+        "documents": [
+          "Garanzia sottoscritta",
+          "Richiesta indirizzata al garante",
+          "Estratto del prestito aziendale"
+        ],
+        "cadastre": "A182",
+        "istat": "006003",
+        "province": "Alessandria",
+        "capital": true,
+        "office": "Risorse finanziarie e Tributi"
+      },
+      {
+        "name": "Cuneo",
+        "path": "/territori/piemonte/cuneo",
+        "title": "Fornitori e incassi stagionali",
+        "guide": "debiti-fornitori",
+        "body": "Se gli incassi si concentrano in pochi mesi, prepara un calendario che accosti scadenze dei fornitori e date previste di incasso. Segna a parte le fatture contestate.",
+        "photo": {
+          "slug": "cuneo",
+          "by": "Fabio Carassio",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_Galimberti_a_Cuneo.jpg",
+          "title": "Piazza Galimberti a Cuneo.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/alba",
+          "/territori/piemonte/carmagnola",
+          "/territori/piemonte/pinerolo"
+        ],
+        "scenario": "Gli incassi della campagna di raccolta coprono le fatture dei fornitori in scadenza?",
+        "documents": [
+          "Calendario degli incassi agricoli",
+          "Fatture per fornitore",
+          "Scadenze dopo la raccolta"
+        ],
+        "cadastre": "D205",
+        "istat": "004078",
+        "province": "Cuneo",
+        "capital": true,
+        "office": "Settore Ragioneria e tributi"
+      },
+      {
+        "name": "Asti",
+        "path": "/territori/piemonte/asti",
+        "title": "Richieste di pagamento da più finanziarie",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Per ogni contratto annota importo iniziale, ultima rata pagata e capitale richiesto. Se il mittente è cambiato, conserva anche la comunicazione che spiega il passaggio.",
+        "photo": {
+          "slug": "asti",
+          "by": "Faberh at Italian Wikipedia",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Asti_Panoramica_3_1.jpg",
+          "title": "Asti Panoramica 3 1.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/alba",
+          "/territori/piemonte/alessandria",
+          "/territori/piemonte/casale-monferrato"
+        ],
+        "scenario": "Due finanziarie ti scrivono per l’acquisto della stessa auto ad Asti?",
+        "documents": [
+          "Contratto di acquisto",
+          "Numeri dei finanziamenti",
+          "Ultimi solleciti ricevuti"
+        ],
+        "cadastre": "A479",
+        "istat": "005005",
+        "province": "Asti",
+        "capital": true,
+        "office": "Servizio gestione tributi"
+      },
+      {
+        "name": "Biella",
+        "path": "/territori/piemonte/biella",
+        "title": "Contributi di un’attività cessata",
+        "guide": "debiti-inps",
+        "body": "Affianca alla comunicazione di cessazione gli avvisi ricevuti. Per ogni periodo indica quali contributi risultano già versati e se hai presentato richieste di chiarimento.",
+        "photo": {
+          "slug": "biella",
+          "by": "Alessandro Vecchi",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Biella_Piano_panorama.jpg",
+          "title": "Biella Piano panorama.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/ivrea",
+          "/territori/piemonte/rivarolo-canavese",
+          "/territori/piemonte/cuorgne"
+        ],
+        "scenario": "Dopo la chiusura del laboratorio tessile continuano ad arrivare richieste di contributi?",
+        "documents": [
+          "Data di cessazione",
+          "Prospetti contributivi",
+          "Avvisi successivi alla chiusura"
+        ],
+        "cadastre": "A859",
+        "istat": "096004",
+        "province": "Biella",
+        "capital": true,
+        "office": "Tributi"
+      },
+      {
+        "name": "Vercelli",
+        "path": "/territori/piemonte/vercelli",
+        "title": "Cartelle con più voci",
+        "guide": "cartella-esattoriale-cosa-fare",
+        "body": "Trascrivi per ogni riga ente, annualità e importo. Un totale unico può raggruppare richieste diverse. Allega la pagina che riporta i riferimenti della notifica.",
+        "photo": {
+          "slug": "vercelli",
+          "by": "Alessandro Vecchi",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vercelli_PiazzaCavour.jpg",
+          "title": "Vercelli PiazzaCavour.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/novara",
+          "/territori/piemonte/casale-monferrato",
+          "/territori/lombardia/magenta"
+        ],
+        "scenario": "La cartella riunisce tributi del Comune di Vercelli e richieste di altri enti?",
+        "documents": [
+          "Dettaglio delle singole voci",
+          "Elenco degli enti indicati",
+          "Ricevute per annualità"
+        ],
+        "cadastre": "L750",
+        "istat": "002158",
+        "province": "Vercelli",
+        "capital": true
+      },
+      {
+        "name": "Verbania",
+        "path": "/territori/piemonte/verbania",
+        "title": "Debito garantito da un immobile",
+        "guide": "ipoteca-esattoriale",
+        "body": "Annota i dati dell’immobile indicato nella comunicazione e distingui il preavviso da eventuali atti successivi. Porta la documentazione sulla proprietà e sulle quote.",
+        "photo": {
+          "slug": "verbania",
+          "by": "Carsten Steger",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Verbania_(view_from_the_south).jpg",
+          "title": "Aerial image of Verbania (view from the south).jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/varese",
+          "/territori/lombardia/busto-arsizio",
+          "/territori/lombardia/como"
+        ],
+        "scenario": "Il finanziamento dell’attività è garantito anche dalla casa sul Lago Maggiore?",
+        "documents": [
+          "Contratto dell’attività",
+          "Atto di garanzia sull’immobile",
+          "Ultimo riepilogo del debito"
+        ],
+        "cadastre": "L746",
+        "istat": "103072",
+        "province": "Verbano-Cusio-Ossola",
+        "capital": true,
+        "office": "Tributi"
+      },
+      {
+        "name": "Moncalieri",
+        "path": "/territori/piemonte/moncalieri",
+        "title": "Somme bloccate sul conto",
+        "guide": "pignoramento-conto-corrente",
+        "body": "Confronta l’estratto conto prima e dopo il blocco. Indica quali accrediti riguardano stipendio o pensione e se il rapporto bancario è cointestato.",
+        "photo": {
+          "slug": "moncalieri",
+          "by": "K.Weise",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Moncalieri-Veduta.JPG",
+          "title": "Moncalieri-Veduta.JPG"
+        },
+        "nearby": [
+          "/territori/piemonte/nichelino",
+          "/territori/piemonte/trofarello",
+          "/territori/piemonte/beinasco"
+        ],
+        "scenario": "Sul conto dove ricevi lo stipendio compare una somma indisponibile?",
+        "documents": [
+          "Avviso della banca",
+          "Movimenti dei giorni interessati",
+          "Cedolino dell’ultimo accredito"
+        ],
+        "cadastre": "F335",
+        "istat": "001156",
+        "province": "Torino",
+        "capital": false,
+        "office": "Servizio Tributi"
+      },
+      {
+        "name": "Rivoli",
+        "path": "/territori/piemonte/rivoli",
+        "title": "Cessione del quinto e rinnovi",
+        "guide": "cessione-del-quinto-problemi",
+        "body": "Ordina i contratti per data di rinnovo e affianca i conteggi estintivi. Verifica quali trattenute compaiono nel cedolino prima e dopo il rinnovo.",
+        "photo": {
+          "slug": "rivoli",
+          "by": "adirricor",
+          "license": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rivoli_05-2011_-_panoramio.jpg",
+          "title": "Rivoli 05-2011 - panoramio.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/collegno",
+          "/territori/piemonte/grugliasco",
+          "/territori/piemonte/orbassano"
+        ],
+        "scenario": "Dopo il rinnovo della cessione ritrovi ancora il vecchio riferimento in busta paga?",
+        "documents": [
+          "Contratto precedente",
+          "Conteggio di estinzione",
+          "Cedolino successivo al rinnovo"
+        ],
+        "cadastre": "H355",
+        "istat": "001219",
+        "province": "Torino",
+        "capital": false,
+        "office": "Servizio tributi e catasto"
+      },
+      {
+        "name": "Collegno",
+        "path": "/territori/piemonte/collegno",
+        "title": "Rate familiari e spese essenziali",
+        "guide": "piano-consumatore",
+        "body": "Crea due colonne per spese indispensabili e rate. Per ciascun impegno indica chi ha firmato e se il pagamento esce da un conto personale o condiviso.",
+        "photo": {
+          "slug": "collegno",
+          "by": "Pmk58",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lavanderia_a_Vapore.JPG",
+          "title": "Lavanderia a Vapore.JPG"
+        },
+        "nearby": [
+          "/territori/piemonte/grugliasco",
+          "/territori/piemonte/rivoli",
+          "/territori/piemonte/beinasco"
+        ],
+        "scenario": "Quanto resta ogni mese dopo le rate e il costo degli spostamenti verso Torino?",
+        "documents": [
+          "Entrate del nucleo",
+          "Addebiti delle rate",
+          "Spese di casa e trasporto"
+        ],
+        "cadastre": "C860",
+        "istat": "001090",
+        "province": "Torino",
+        "capital": false
+      },
+      {
+        "name": "Nichelino",
+        "path": "/territori/piemonte/nichelino",
+        "title": "Avviso di fermo del veicolo",
+        "guide": "fermo-amministrativo",
+        "body": "Trascrivi la targa e i riferimenti delle cartelle richiamate. Se usi il veicolo per lavorare, raccogli i documenti che descrivono l’attività e l’impiego del mezzo.",
+        "photo": {
+          "slug": "nichelino",
+          "by": "Paris Orlando",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Palazzina_di_caccia_of_Stupinigi.jpg",
+          "title": "Exterior of the Palazzina di caccia of Stupinigi.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/moncalieri",
+          "/territori/piemonte/beinasco",
+          "/territori/piemonte/trofarello"
+        ],
+        "scenario": "Il preavviso riguarda il mezzo che usi per le consegne tra Nichelino e Torino?",
+        "documents": [
+          "Preavviso completo",
+          "Targa del veicolo",
+          "Documenti delle consegne"
+        ],
+        "cadastre": "F889",
+        "istat": "001164",
+        "province": "Torino",
+        "capital": false
+      },
+      {
+        "name": "Settimo Torinese",
+        "path": "/territori/piemonte/settimo-torinese",
+        "title": "Debiti di una piccola attività",
+        "guide": "concordato-minore",
+        "body": "Tieni separate le fatture dell’attività e le spese di casa. Prepara una fotografia delle attrezzature, dei crediti da incassare e dei contratti ancora in corso.",
+        "photo": {
+          "slug": "settimo-torinese",
+          "by": "Pmk58",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_Campidoglio_Settimo.jpg",
+          "title": "Piazza Campidoglio Settimo.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/san-mauro-torinese",
+          "/territori/piemonte/leini",
+          "/territori/piemonte/volpiano"
+        ],
+        "scenario": "Il negozio ha debiti per il locale e finanziamenti intestati al titolare?",
+        "documents": [
+          "Contratto del locale",
+          "Prestiti intestati al titolare",
+          "Scadenzario del negozio"
+        ],
+        "cadastre": "I703",
+        "istat": "001265",
+        "province": "Torino",
+        "capital": false,
+        "office": "Ufficio tributi"
+      },
+      {
+        "name": "Chieri",
+        "path": "/territori/piemonte/chieri",
+        "title": "Spese condominiali arretrate",
+        "guide": "debiti-condominiali",
+        "body": "Confronta il riparto dell’amministratore con le ricevute dei versamenti. Dividi le quote ordinarie dai lavori straordinari e indica l’esercizio a cui si riferiscono.",
+        "photo": {
+          "slug": "chieri",
+          "by": "Fabio Carassio",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_Mazzini_a_Chieri.jpg",
+          "title": "Piazza Mazzini a Chieri.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/trofarello",
+          "/territori/piemonte/moncalieri",
+          "/territori/piemonte/san-mauro-torinese"
+        ],
+        "scenario": "Il saldo del condominio comprende ancora quote del precedente proprietario?",
+        "documents": [
+          "Data di acquisto",
+          "Riparto per esercizio",
+          "Pagamenti all’amministratore"
+        ],
+        "cadastre": "C627",
+        "istat": "001078",
+        "province": "Torino",
+        "capital": false,
+        "office": "Ufficio Tributi"
+      },
+      {
+        "name": "Pinerolo",
+        "path": "/territori/piemonte/pinerolo",
+        "title": "Casa e atto di pignoramento",
+        "guide": "pignoramento-immobiliare",
+        "body": "Ordina gli atti ricevuti usando le date di consegna. Evidenzia eventuali appuntamenti già fissati e unisci la documentazione del mutuo e degli altri intestatari.",
+        "photo": {
+          "slug": "pinerolo",
+          "by": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pinerolo_Basilica_di_San_Maurizio_Terrazza_4.jpg",
+          "title": "Pinerolo Basilica di San Maurizio Terrazza 4.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/piossasco",
+          "/territori/piemonte/giaveno",
+          "/territori/piemonte/orbassano"
+        ],
+        "scenario": "L’atto cita anche il box o il terreno accanto alla casa nel Pinerolese?",
+        "documents": [
+          "Atto completo di allegati",
+          "Elenco delle pertinenze",
+          "Comunicazioni ricevute in seguito"
+        ],
+        "cadastre": "G674",
+        "istat": "001191",
+        "province": "Torino",
+        "capital": false,
+        "office": "Sezione Tributi"
+      },
+      {
+        "name": "Ivrea",
+        "path": "/territori/piemonte/ivrea",
+        "title": "Decreto ingiuntivo ricevuto",
+        "guide": "decreto-ingiuntivo-opposizione",
+        "body": "Conserva tutte le pagine e la prova della consegna. Tieni a portata di mano il contratto originario e i pagamenti che potrebbero non comparire nel conteggio.",
+        "photo": {
+          "slug": "ivrea",
+          "by": "Valerio Bozzolan",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Linux_Day_Ivrea_2021_-_visione_d%27insieme_da_Piazza_Rondolino_direzione_Ovest_naviglio.jpg",
+          "title": "Linux Day Ivrea 2021 - visione d'insieme da Piazza Rondolino direzione Ovest naviglio.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/biella",
+          "/territori/piemonte/rivarolo-canavese",
+          "/territori/piemonte/cuorgne"
+        ],
+        "scenario": "Quali fatture del fornitore compaiono nel decreto ricevuto a Ivrea?",
+        "documents": [
+          "Copia del decreto",
+          "Consegna o ricevuta digitale",
+          "Fatture e pagamenti abbinati"
+        ],
+        "cadastre": "E379",
+        "istat": "001125",
+        "province": "Torino",
+        "capital": false
+      },
+      {
+        "name": "Alba",
+        "path": "/territori/piemonte/alba",
+        "title": "Rinegoziare un debito commerciale",
+        "guide": "saldo-e-stralcio-debiti",
+        "body": "Distingui la somma effettivamente disponibile dalle entrate ancora incerte. Ricostruisci le offerte già scambiate e indica chi le ha sottoscritte.",
+        "photo": {
+          "slug": "alba",
+          "by": "Cloud7",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Alba_italy.jpg",
+          "title": "Alba italy.jpg"
+        },
+        "nearby": [
+          "/territori/piemonte/asti",
+          "/territori/piemonte/carmagnola",
+          "/territori/piemonte/trofarello"
+        ],
+        "scenario": "Un fornitore della cantina chiede il saldo prima degli incassi della vendemmia?",
+        "documents": [
+          "Ordini della cantina",
+          "Proposta del fornitore",
+          "Previsione degli incassi"
+        ],
+        "cadastre": "A124",
+        "istat": "004003",
+        "province": "Cuneo",
+        "capital": false
+      },
+      {
+        "name": "Casale Monferrato",
+        "path": "/territori/piemonte/casale-monferrato",
+        "title": "Solleciti su vecchie posizioni",
+        "guide": "prescrizione-debiti",
+        "body": "Costruisci una cronologia senza saltare i periodi di silenzio. Inserisci pagamenti parziali, lettere e ricevute di consegna con la data che puoi documentare.",
+        "photo": {
+          "slug": "casale-monferrato",
+          "by": "Georgius LXXXIX",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Scorciodicasalemonferrato.JPG",
+          "title": "Scorciodicasalemonferrato.JPG"
+        },
+        "nearby": [
+          "/territori/piemonte/vercelli",
+          "/territori/piemonte/alessandria",
+          "/territori/piemonte/asti"
+        ],
+        "scenario": "Un nuovo mittente chiede il pagamento di un vecchio prestito contratto nel Monferrato?",
+        "documents": [
+          "Contratto originario",
+          "Corrispondenza tra i due mittenti",
+          "Prova dell’ultimo versamento"
+        ],
+        "cadastre": "B885",
+        "istat": "006039",
+        "province": "Alessandria",
+        "capital": false
+      },
+      {
+        "name": "Venaria Reale",
+        "title": "Acconti per eventi e fatture dei fornitori",
+        "path": "/territori/piemonte/venaria-reale",
+        "guide": "debiti-fornitori",
+        "body": "Prepara una riga per ogni prenotazione. Indica quali anticipi dei clienti sono stati restituiti e quali forniture erano già state pagate. Se una fattura copre due eventi, segna la quota di ciascuno.",
+        "photo": {
+          "slug": "venaria-reale",
+          "by": "Geobia",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2948VenariaRealeViaMensa.jpg",
+          "title": "2948VenariaRealeViaMensa.jpg"
+        },
+        "scenario": "Gestisci un servizio di catering vicino alla Reggia e alcuni eventi sono stati rinviati?",
+        "documents": [
+          "Calendario degli eventi spostati",
+          "Rimborsi degli acconti",
+          "Fatture delle forniture già ritirate"
+        ],
+        "cadastre": "L727",
+        "istat": "001292",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/borgaro-torinese",
+          "/studio-legale-torino",
+          "/territori/piemonte/collegno"
+        ],
+        "office": "Servizio Tributi"
+      },
+      {
+        "name": "Grugliasco",
+        "title": "Cambio di turno e cessione del quinto",
+        "path": "/territori/piemonte/grugliasco",
+        "guide": "cessione-del-quinto-problemi",
+        "body": "Confronta due buste paga a parità di giorni lavorati. Evidenzia l’indennità di turno, il netto e la voce relativa alla cessione. Tieni separati i conguagli che compaiono solo in un mese.",
+        "photo": {
+          "slug": "grugliasco",
+          "by": "Touriste",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:GruliascoCentre.jpg",
+          "title": "GruliascoCentre.jpg"
+        },
+        "scenario": "Dopo il passaggio dal turno di notte a quello diurno a Grugliasco, quanto pesa la trattenuta?",
+        "documents": [
+          "Cedolino precedente al cambio turno",
+          "Prima paga diurna completa",
+          "Piano della cessione"
+        ],
+        "cadastre": "E216",
+        "istat": "001120",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/collegno",
+          "/territori/piemonte/rivoli",
+          "/territori/piemonte/beinasco"
+        ],
+        "office": "Servizio Tributi"
+      },
+      {
+        "name": "Orbassano",
+        "title": "Autotrasporto e preavviso di fermo",
+        "path": "/territori/piemonte/orbassano",
+        "guide": "fermo-amministrativo",
+        "body": "Confronta la targa dell’avviso con i documenti dei mezzi, poi associa i viaggi della settimana a ciascuna targa. Segnala se un veicolo è a noleggio o se è stato sostituito.",
+        "photo": {
+          "slug": "orbassano",
+          "by": "adirricor",
+          "license": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_Umberto_I,_Orbassano,_Italia,_ottobre_2011.jpg",
+          "title": "Piazza Umberto I, Orbassano, Italia, ottobre 2011.jpg"
+        },
+        "scenario": "Il veicolo indicato nel preavviso è la motrice o il rimorchio usato all’interporto di Orbassano?",
+        "documents": [
+          "Preavviso con targa leggibile",
+          "Documenti di motrice e rimorchio",
+          "Registro dei viaggi all’interporto"
+        ],
+        "cadastre": "G087",
+        "istat": "001171",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/beinasco",
+          "/territori/piemonte/piossasco",
+          "/territori/piemonte/rivoli"
+        ]
+      },
+      {
+        "name": "Carmagnola",
+        "title": "Acquisti agricoli e incassi differiti",
+        "path": "/territori/piemonte/carmagnola",
+        "guide": "debiti-fornitori",
+        "body": "Ricostruisci i conferimenti per settimana. Per ogni consegna annota il peso accettato, gli anticipi e la data di incasso prevista. Tieni separati i debiti della campagna precedente.",
+        "photo": {
+          "slug": "carmagnola",
+          "by": "Angelo Miele",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Il_castello_di_Carmagnola,_municipio.jpg",
+          "title": "Il castello di Carmagnola, municipio.jpg"
+        },
+        "scenario": "Hai acquistato piantine e imballaggi per la stagione del peperone a Carmagnola prima del saldo del grossista?",
+        "documents": [
+          "Distinte dei conferimenti",
+          "Fatture per piantine e imballaggi",
+          "Prospetti del grossista"
+        ],
+        "cadastre": "B791",
+        "istat": "001059",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/trofarello",
+          "/territori/piemonte/moncalieri",
+          "/territori/piemonte/nichelino"
+        ]
+      },
+      {
+        "name": "Chivasso",
+        "title": "Mutuo e spese dopo il trasferimento",
+        "path": "/territori/piemonte/chivasso",
+        "guide": "mutuo-non-pagato-cosa-fare",
+        "body": "Allinea su un calendario l’ultimo canone, la prima rata e gli addebiti respinti. Se il conto di appoggio è cambiato, cerca le ricevute su entrambi i conti.",
+        "photo": {
+          "slug": "chivasso",
+          "by": "Ambra75",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Duomo_di_Chivasso_Italia_5.jpg",
+          "title": "Duomo di Chivasso Italia 5.jpg"
+        },
+        "scenario": "Ti sei trasferito a Chivasso e per alcuni mesi hai pagato sia l’affitto a Torino sia il mutuo?",
+        "documents": [
+          "Chiusura della vecchia locazione",
+          "Piano delle prime rate",
+          "Estratti dei conti di appoggio"
+        ],
+        "cadastre": "C665",
+        "istat": "001082",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/volpiano",
+          "/territori/piemonte/settimo-torinese",
+          "/territori/piemonte/leini"
+        ]
+      },
+      {
+        "name": "San Mauro Torinese",
+        "title": "Spese arretrate di due condomìni",
+        "path": "/territori/piemonte/san-mauro-torinese",
+        "guide": "debiti-condominiali",
+        "body": "Parti dall’indirizzo e dall’interno riportati in ciascun riparto. Per ogni bonifico confronta la causale con l’esercizio indicato e ricostruisci quando hai lasciato il primo alloggio.",
+        "photo": {
+          "slug": "san-mauro-torinese",
+          "by": "Sasha74 at Italian Wikipedia",
+          "license": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ponte_Vittorio_Emanuele_II_e_centro_storico.JPG",
+          "title": "Ponte Vittorio Emanuele II e centro storico.JPG"
+        },
+        "scenario": "Dopo il trasloco da Torino a San Mauro hai ricevuto due richieste dallo stesso amministratore?",
+        "documents": [
+          "Verbali di consegna degli alloggi",
+          "Riparti per indirizzo",
+          "Bonifici delle quote ordinarie"
+        ],
+        "cadastre": "I030",
+        "istat": "001249",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/settimo-torinese",
+          "/studio-legale-torino",
+          "/territori/piemonte/borgaro-torinese"
+        ],
+        "office": "Servizi Tributari"
+      },
+      {
+        "name": "Borgaro Torinese",
+        "title": "Fatture contestate per resi di magazzino",
+        "path": "/territori/piemonte/borgaro-torinese",
+        "guide": "decreto-ingiuntivo-opposizione",
+        "body": "Abbina il codice articolo di ogni fattura alla bolla di rientro. Per i resi parziali segna quantità e prezzo, poi cerca la nota di credito corrispondente. Riporta a parte la data di ricezione dell’atto.",
+        "photo": {
+          "slug": "borgaro-torinese",
+          "by": "Vespafede08",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Palazzo_civico_borgaro_torinese_14-05-2026.jpg",
+          "title": "Palazzo civico borgaro torinese 14-05-2026.jpg"
+        },
+        "scenario": "L’ingiunzione ricevuta a Borgaro comprende merce che il magazzino aveva restituito?",
+        "documents": [
+          "Atto e ricevuta di consegna",
+          "Bolle di rientro firmate",
+          "Note di credito per articolo"
+        ],
+        "cadastre": "A990",
+        "istat": "001028",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/caselle-torinese",
+          "/territori/piemonte/venaria-reale",
+          "/territori/piemonte/leini"
+        ]
+      },
+      {
+        "name": "Beinasco",
+        "title": "Finanziamento di un acquisto annullato",
+        "path": "/territori/piemonte/beinasco",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Metti in ordine la conferma dell’ordine, l’annullamento e le risposte della finanziaria. Distingui il rimborso dell’anticipo versato al negozio dagli addebiti legati al prestito.",
+        "photo": {
+          "slug": "beinasco",
+          "by": "Betty&Giò",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Beinasco_il_castello.jpg",
+          "title": "Beinasco il castello.jpg"
+        },
+        "scenario": "Il negozio di Beinasco ha annullato la consegna ma sul conto compaiono ancora rate?",
+        "documents": [
+          "Conferma di annullamento",
+          "Contratto di credito",
+          "Movimenti dopo l’annullamento"
+        ],
+        "cadastre": "A734",
+        "istat": "001024",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/orbassano",
+          "/territori/piemonte/grugliasco",
+          "/territori/piemonte/nichelino"
+        ],
+        "office": "Tributi"
+      },
+      {
+        "name": "Giaveno",
+        "title": "Garanzie per una piccola attività in Val Sangone",
+        "path": "/territori/piemonte/giaveno",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Ricostruisci la data della firma, quella dell’uscita dall’attività e gli eventuali rinnovi del fido. Evidenzia in quali documenti compare la tua firma personale e in quali firmavi per l’impresa.",
+        "photo": {
+          "slug": "giaveno",
+          "by": "Elio Pallard",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Giaveno_-_Comune_di_Giaveno.jpg",
+          "title": "Giaveno - Comune di Giaveno.jpg"
+        },
+        "scenario": "Hai lasciato l’attività di famiglia a Giaveno e la banca ti scrive ancora come garante?",
+        "documents": [
+          "Garanzia originaria",
+          "Documento di uscita dall’attività",
+          "Rinnovi del fido bancario"
+        ],
+        "cadastre": "E020",
+        "istat": "001115",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/avigliana",
+          "/territori/piemonte/piossasco",
+          "/territori/piemonte/rivoli"
+        ]
+      },
+      {
+        "name": "Avigliana",
+        "title": "Rate per attrezzature e ricavi stagionali",
+        "path": "/territori/piemonte/avigliana",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Confronta i canoni dei mesi di apertura con quelli del periodo di inattività. Se hai riconsegnato parte dell’attrezzatura, collega ciascun bene al numero di contratto e al verbale di ritiro.",
+        "photo": {
+          "slug": "avigliana",
+          "by": "Alessandro Vecchi",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Avigliana_panorama.jpg",
+          "title": "Avigliana panorama.jpg"
+        },
+        "scenario": "Hai finanziato attrezzature per il noleggio sui laghi di Avigliana con rate costanti tutto l’anno?",
+        "documents": [
+          "Piani per attrezzatura",
+          "Incassi mensili del noleggio",
+          "Verbali di riconsegna dei beni"
+        ],
+        "cadastre": "A518",
+        "istat": "001013",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/giaveno",
+          "/territori/piemonte/rivoli",
+          "/territori/piemonte/piossasco"
+        ],
+        "office": "Area Economico - Finanziaria Settore Tasse e Tributi"
+      },
+      {
+        "name": "Susa",
+        "title": "Avvisi di pagamento dopo un cambio di residenza",
+        "path": "/territori/piemonte/susa",
+        "guide": "cartella-esattoriale-cosa-fare",
+        "body": "Distingui l’indirizzo a cui è arrivata la lettera dal Comune riportato nella singola voce. Segna il periodo richiesto e cerca le ricevute dei versamenti fatti prima del trasloco.",
+        "photo": {
+          "slug": "susa",
+          "by": "Marco Siano",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Susa_dalcampanile1.jpg",
+          "title": "Susa dalcampanile1.jpg"
+        },
+        "scenario": "Hai ricevuto a Susa un avviso riferito agli anni in cui abitavi in un altro Comune della valle?",
+        "documents": [
+          "Avviso con dettaglio per anno",
+          "Date dei cambi di residenza",
+          "Versamenti al Comune precedente"
+        ],
+        "cadastre": "L013",
+        "istat": "001270",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/giaveno",
+          "/territori/piemonte/avigliana",
+          "/territori/piemonte/bardonecchia"
+        ]
+      },
+      {
+        "name": "Cuorgnè",
+        "title": "Pensione accreditata su un conto condiviso",
+        "path": "/territori/piemonte/cuorgne",
+        "guide": "pignoramento-conto-corrente",
+        "body": "Per ciascun accredito annota il beneficiario e il mese a cui si riferisce. Distingui le mensilità ordinarie dagli arretrati e riporta il saldo disponibile indicato dalla banca prima e dopo l’avviso.",
+        "photo": {
+          "slug": "cuorgne",
+          "by": "F Ceragioli",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cuorgn%C3%A8_municipio.jpg",
+          "title": "Cuorgnè municipio.jpg"
+        },
+        "scenario": "Sul conto a Cuorgnè confluiscono due pensioni e la banca ha segnalato un blocco?",
+        "documents": [
+          "Prospetti delle due pensioni",
+          "Movimenti con date di accredito",
+          "Comunicazione del blocco"
+        ],
+        "cadastre": "D208",
+        "istat": "001098",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/rivarolo-canavese",
+          "/territori/piemonte/cirie",
+          "/territori/piemonte/ivrea"
+        ]
+      },
+      {
+        "name": "Rivarolo Canavese",
+        "title": "Forniture meccaniche e anticipo delle fatture",
+        "path": "/territori/piemonte/rivarolo-canavese",
+        "guide": "centrale-rischi-sic-confrontare-report",
+        "body": "Segui la commessa dal documento di consegna fino alla chiusura dell’anticipo. Confronta la data del pagamento del cliente con il mese a cui si riferisce il prospetto bancario.",
+        "photo": {
+          "slug": "rivarolo-canavese",
+          "by": "Franko24",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rivarolo_Canavese,_Piedmont,_Italy.jpg",
+          "title": "Rivarolo Canavese, Piedmont, Italy.jpg"
+        },
+        "scenario": "Una fattura dell’officina di Rivarolo risulta incassata dal cliente ma ancora aperta in banca?",
+        "documents": [
+          "Fattura della commessa",
+          "Distinta dell’anticipo",
+          "Prospetto bancario del mese interessato"
+        ],
+        "cadastre": "H340",
+        "istat": "001217",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/cuorgne",
+          "/territori/piemonte/cirie",
+          "/territori/piemonte/volpiano"
+        ]
+      },
+      {
+        "name": "Ciriè",
+        "title": "Contributi dopo la chiusura di un negozio",
+        "path": "/territori/piemonte/cirie",
+        "guide": "debiti-inps",
+        "body": "Su una linea del tempo segna l’ultimo giorno di apertura, la cessione e le comunicazioni inviate agli enti. Per ogni periodo richiesto cerca la ricevuta con lo stesso riferimento.",
+        "photo": {
+          "slug": "cirie",
+          "by": "Ambra75",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Martino_2_(Ciri%C3%A8).jpg",
+          "title": "Chiesa di San Martino 2 (Ciriè).jpg"
+        },
+        "scenario": "Hai ceduto il negozio a Ciriè ma ricevi richieste riferite anche ai mesi successivi?",
+        "documents": [
+          "Atto di cessione del negozio",
+          "Comunicazioni di cessazione",
+          "Prospetto dei periodi contributivi"
+        ],
+        "cadastre": "C722",
+        "istat": "001086",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/caselle-torinese",
+          "/territori/piemonte/borgaro-torinese",
+          "/territori/piemonte/leini"
+        ]
+      },
+      {
+        "name": "Volpiano",
+        "title": "Scadenze di una ditta di manutenzione",
+        "path": "/territori/piemonte/volpiano",
+        "guide": "composizione-negoziata",
+        "body": "Ordina gli interventi per data di collaudo. Separa le ore già approvate da quelle ancora da verificare e confronta gli incassi confermati con le scadenze di stipendi e ricambi.",
+        "photo": {
+          "slug": "volpiano",
+          "by": "Pmk58",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Municipio_di_Volpiano.JPG",
+          "title": "Municipio di Volpiano.JPG"
+        },
+        "scenario": "La tua squadra lavora nella zona industriale di Volpiano e i committenti pagano dopo il collaudo?",
+        "documents": [
+          "Rapportini approvati",
+          "Calendario dei collaudi",
+          "Pagamenti previsti nelle prossime settimane"
+        ],
+        "cadastre": "M122",
+        "istat": "001314",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/leini",
+          "/territori/piemonte/settimo-torinese",
+          "/territori/piemonte/chivasso"
+        ]
+      },
+      {
+        "name": "Caselle Torinese",
+        "title": "Reddito variabile per chi lavora su turni",
+        "path": "/territori/piemonte/caselle-torinese",
+        "guide": "elenco-debiti-documenti-colloquio",
+        "body": "Confronta i mesi con e senza maggiorazioni festive. Inserisci nel riepilogo anche il costo degli spostamenti per i turni in cui non usi i mezzi pubblici e indica le rate già rinviate.",
+        "photo": {
+          "slug": "caselle-torinese",
+          "by": "Pmk58",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nuova_stazione_di_Caselle.jpg",
+          "title": "Nuova stazione di Caselle.jpg"
+        },
+        "scenario": "Lavori in aeroporto a Caselle e le rate sono rimaste uguali dopo la riduzione dei turni?",
+        "documents": [
+          "Prospetti dei turni aeroportuali",
+          "Spese di viaggio mensili",
+          "Conferme dei rinvii delle rate"
+        ],
+        "cadastre": "B960",
+        "istat": "001063",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/borgaro-torinese",
+          "/territori/piemonte/leini",
+          "/territori/piemonte/venaria-reale"
+        ],
+        "office": "Settore tributi"
+      },
+      {
+        "name": "Piossasco",
+        "title": "Prestito per lavori e mutuo sulla stessa casa",
+        "path": "/territori/piemonte/piossasco",
+        "guide": "piano-consumatore",
+        "body": "Prepara due colonne con gli intestatari, il capitale residuo e il giorno di addebito. Segna a parte le fatture dell’impresa ancora da saldare, così gli importi già finanziati restano riconoscibili.",
+        "photo": {
+          "slug": "piossasco",
+          "by": "F Ceragioli",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Piossasco_san_vito.jpg",
+          "title": "Piossasco san vito.jpg"
+        },
+        "scenario": "Per la casa a Piossasco stai pagando sia il mutuo sia un prestito per la ristrutturazione?",
+        "documents": [
+          "Piano residuo del mutuo",
+          "Finanziamento dei lavori",
+          "Conto finale dell’impresa"
+        ],
+        "cadastre": "G691",
+        "istat": "001194",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/orbassano",
+          "/territori/piemonte/beinasco",
+          "/territori/piemonte/rivoli"
+        ],
+        "office": "Settore finanziario ed entrate"
+      },
+      {
+        "name": "Leini",
+        "title": "Nuove coordinate per il saldo di una fornitura",
+        "path": "/territori/piemonte/leini",
+        "guide": "nuovo-iban-sollecito-verifica-beneficiario",
+        "body": "Confronta la ragione sociale nell’ordine con quella riportata sul sollecito. Conserva la richiesta originale e la cronologia dei contatti, distinguendo le fatture già pagate da quelle ancora aperte.",
+        "photo": {
+          "slug": "leini",
+          "by": "F Ceragioli",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lein%C3%AC_municipio.jpg",
+          "title": "Leinì municipio.jpg"
+        },
+        "scenario": "Il fornitore del deposito di Leini chiede di saldare una vecchia fattura su un conto diverso?",
+        "documents": [
+          "Ordine con intestazione",
+          "Richiesta di cambio delle coordinate",
+          "Ricevuta dell’ultimo saldo"
+        ],
+        "cadastre": "E518",
+        "istat": "001130",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/caselle-torinese",
+          "/territori/piemonte/borgaro-torinese",
+          "/territori/piemonte/volpiano"
+        ],
+        "office": "Settore Finanze e Tributi"
+      },
+      {
+        "name": "Bardonecchia",
+        "title": "Spese straordinarie di una seconda casa",
+        "path": "/territori/piemonte/bardonecchia",
+        "guide": "debiti-condominiali",
+        "body": "Dividi le voci per stagione termica e per intervento. Per il tetto confronta le rate approvate con gli anticipi già versati, poi verifica in quale esercizio sono stati registrati.",
+        "photo": {
+          "slug": "bardonecchia",
+          "by": "Hairless Heart",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bardonecchia_panorama.jpg",
+          "title": "Bardonecchia panorama.jpg"
+        },
+        "scenario": "Il rendiconto del condominio a Bardonecchia somma costi del riscaldamento e lavori sul tetto?",
+        "documents": [
+          "Consuntivo del riscaldamento",
+          "Riparto del rifacimento del tetto",
+          "Ricevute degli anticipi straordinari"
+        ],
+        "cadastre": "A651",
+        "istat": "001022",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/susa",
+          "/territori/piemonte/giaveno",
+          "/territori/piemonte/pinerolo"
+        ]
+      },
+      {
+        "name": "Trofarello",
+        "title": "Rate di cartelle dopo il cambio di banca",
+        "path": "/territori/piemonte/trofarello",
+        "guide": "rateizzazione-cartelle-esattoriali",
+        "body": "Cerca il numero della rata sull’avviso e confrontalo con i movimenti dei due conti. Per le operazioni stornate indica sia il giorno dell’addebito sia quello del riaccredito.",
+        "photo": {
+          "slug": "trofarello",
+          "by": "F Ceragioli",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Trofarello_municipio.jpg",
+          "title": "Trofarello municipio.jpg"
+        },
+        "scenario": "Dopo il trasferimento del conto a Trofarello manca la conferma di una rata del piano?",
+        "documents": [
+          "Prospetto del piano in corso",
+          "Movimenti del vecchio e nuovo conto",
+          "Ricevute con identificativo della rata"
+        ],
+        "cadastre": "L445",
+        "istat": "001280",
+        "province": "Torino",
+        "capital": false,
+        "nearby": [
+          "/territori/piemonte/moncalieri",
+          "/territori/piemonte/chieri",
+          "/territori/piemonte/nichelino"
+        ]
+      }
+    ],
+    "municipalities": [
+      {
+        "name": "Torino",
+        "url": "https://www.comune.torino.it"
+      },
+      {
+        "name": "Novara",
+        "url": "https://www.comune.novara.it"
+      },
+      {
+        "name": "Alessandria",
+        "url": "https://www.comune.alessandria.it"
+      },
+      {
+        "name": "Cuneo",
+        "url": "https://www.comune.cuneo.it"
+      },
+      {
+        "name": "Asti",
+        "url": "https://www.comune.asti.it"
+      },
+      {
+        "name": "Biella",
+        "url": "https://comune.biella.it"
+      },
+      {
+        "name": "Vercelli",
+        "url": "https://www.comune.vercelli.it"
+      },
+      {
+        "name": "Verbania",
+        "url": "https://www.comune.verbania.it"
+      },
+      {
+        "name": "Moncalieri",
+        "url": "https://www.comune.moncalieri.to.it"
+      },
+      {
+        "name": "Rivoli",
+        "url": "https://www.comune.rivoli.to.it"
+      },
+      {
+        "name": "Collegno",
+        "url": "https://www.comune.collegno.to.it"
+      },
+      {
+        "name": "Nichelino",
+        "url": "https://www.comune.nichelino.to.it"
+      },
+      {
+        "name": "Settimo Torinese",
+        "url": "https://www.comune.settimo-torinese.to.it"
+      },
+      {
+        "name": "Chieri",
+        "url": "https://www.comune.chieri.to.it"
+      },
+      {
+        "name": "Pinerolo",
+        "url": "https://www.comune.pinerolo.to.it"
+      },
+      {
+        "name": "Ivrea",
+        "url": "https://www.comune.ivrea.to.it"
+      },
+      {
+        "name": "Alba",
+        "url": "https://www.comune.alba.cn.it"
+      },
+      {
+        "name": "Casale Monferrato",
+        "url": "https://www.comune.casale-monferrato.al.it"
+      },
+      {
+        "name": "Venaria Reale",
+        "url": "https://www.comune.venariareale.to.it"
+      },
+      {
+        "name": "Grugliasco",
+        "url": "https://www.comune.grugliasco.to.it"
+      },
+      {
+        "name": "Orbassano",
+        "url": "https://comune.orbassano.to.it/it"
+      },
+      {
+        "name": "Carmagnola",
+        "url": "https://www.comune.carmagnola.to.it"
+      },
+      {
+        "name": "Chivasso",
+        "url": "https://www.comune.chivasso.to.it"
+      },
+      {
+        "name": "San Mauro Torinese",
+        "url": "https://comune.sanmaurotorinese.to.it"
+      },
+      {
+        "name": "Borgaro Torinese",
+        "url": "https://www.comune.borgaro-torinese.to.it"
+      },
+      {
+        "name": "Beinasco",
+        "url": "https://www.comune.beinasco.to.it"
+      },
+      {
+        "name": "Giaveno",
+        "url": "https://www.comune.giaveno.to.it"
+      },
+      {
+        "name": "Avigliana",
+        "url": "https://www.comune.avigliana.to.it"
+      },
+      {
+        "name": "Susa",
+        "url": "https://www.comune.susa.to.it"
+      },
+      {
+        "name": "Cuorgnè",
+        "url": "https://www.comune.cuorgne.to.it"
+      },
+      {
+        "name": "Rivarolo Canavese",
+        "url": "https://www.rivarolocanavese.it"
+      },
+      {
+        "name": "Ciriè",
+        "url": "https://www.comune.cirie.to.it"
+      },
+      {
+        "name": "Volpiano",
+        "url": "https://www.comune.volpiano.to.it"
+      },
+      {
+        "name": "Caselle Torinese",
+        "url": "https://www.comune.caselle-torinese.to.it"
+      },
+      {
+        "name": "Piossasco",
+        "url": "https://www.comune.piossasco.to.it"
+      },
+      {
+        "name": "Leini",
+        "url": "https://www.comune.leini.to.it"
+      },
+      {
+        "name": "Bardonecchia",
+        "url": "https://www.comune.bardonecchia.to.it"
+      },
+      {
+        "name": "Trofarello",
+        "url": "https://www.comune.trofarello.to.it"
+      }
+    ]
+  },
+  {
+    "name": "Campania",
+    "path": "/territori/campania",
+    "title": "Cartelle, tributi locali e rate",
+    "body": "Puoi partire dalla sede di Napoli o chiedere un confronto a distanza. In caso di tributi locali, cerca sull’atto il Comune indicato e confronta l’annualità con le ricevute. Il luogo in cui vivi oggi potrebbe essere diverso.",
+    "question": "Quale ente compare nella richiesta di pagamento?",
+    "guide": "cartella-esattoriale-cosa-fare",
+    "second": "rateizzazione-cartelle-esattoriali",
+    "cities": [
+      {
+        "name": "Napoli",
+        "path": "/studio-legale-napoli",
+        "title": "Più cartelle e un piano in corso",
+        "guide": "rateizzazione-cartelle-esattoriali",
+        "body": "Confronta i numeri delle cartelle con quelli elencati nel piano. Evidenzia le rate versate e separa le richieste arrivate dopo la sua apertura.",
+        "photo": {
+          "slug": "napoli",
+          "by": "Richard Nevell",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+          "title": "Napoli - Maschio Angioino - 202209302342 3.jpg"
+        },
+        "nearby": [
+          "/territori/campania/portici",
+          "/territori/campania/casoria",
+          "/territori/campania/marano-di-napoli"
+        ],
+        "scenario": "Nel piano in corso ritrovi tutte le cartelle ricevute a Napoli o ne è arrivata una nuova?",
+        "documents": [
+          "Elenco delle cartelle nel piano",
+          "Ricevute delle rate",
+          "Nuova comunicazione completa"
+        ],
+        "cadastre": "F839",
+        "istat": "063049",
+        "province": "Napoli",
+        "capital": true,
+        "office": "Servizio Gestione Canoni e altri Tributi"
+      },
+      {
+        "name": "Salerno",
+        "path": "/territori/campania/salerno",
+        "title": "Atto di precetto",
+        "guide": "atto-di-precetto",
+        "body": "Individua il titolo indicato nel precetto e cerca la copia dell’atto precedente. Porta entrambe le notifiche e le prove dei versamenti successivi.",
+        "photo": {
+          "slug": "salerno",
+          "by": "Cabalist12",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_salerno_from_arechi.jpg",
+          "title": "Panorama of salerno from arechi.jpg"
+        },
+        "nearby": [
+          "/territori/campania/castellammare-di-stabia",
+          "/territori/campania/avellino",
+          "/territori/campania/torre-annunziata"
+        ],
+        "scenario": "Il precetto ricevuto a Salerno riporta anche un importo che avevi già versato?",
+        "documents": [
+          "Atto di precetto",
+          "Prova della data di ricezione",
+          "Bonifici al creditore"
+        ],
+        "cadastre": "H703",
+        "istat": "065116",
+        "province": "Salerno",
+        "capital": true,
+        "office": "Settore Tributi ed Entrate comunali"
+      },
+      {
+        "name": "Caserta",
+        "path": "/territori/campania/caserta",
+        "title": "Accertamento e versamenti fiscali",
+        "guide": "avviso-accertamento-opposizione",
+        "body": "Abbina l’annualità contestata alla dichiarazione e alle deleghe di pagamento. Distingui l’imposta richiesta dalle altre somme riportate nell’avviso.",
+        "photo": {
+          "slug": "caserta",
+          "by": "Carlo Pelagalli",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reggia_di_Caserta_-_panoramio.jpg",
+          "title": "Reggia di Caserta - panoramio.jpg"
+        },
+        "nearby": [
+          "/territori/campania/caivano",
+          "/territori/campania/acerra",
+          "/territori/campania/frattamaggiore"
+        ],
+        "scenario": "Il versamento che cerchi si riferisce allo stesso anno dell’accertamento?",
+        "documents": [
+          "Prospetto dell’accertamento",
+          "Modelli di pagamento",
+          "Ricevute con anno di riferimento"
+        ],
+        "cadastre": "B963",
+        "istat": "061022",
+        "province": "Caserta",
+        "capital": true
+      },
+      {
+        "name": "Avellino",
+        "path": "/territori/campania/avellino",
+        "title": "Rate e perdita di reddito",
+        "guide": "sovraindebitamento-cos-e",
+        "body": "Ricostruisci il mese in cui sono cambiate le entrate. Confronta il bilancio familiare di allora con quello attuale e indica quali scadenze sono rimaste scoperte.",
+        "photo": {
+          "slug": "avellino",
+          "by": "Costangelopacilio",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Campanile_del_Duomo_e_Torre_dell%27Orologio_al_tramonto.jpg",
+          "title": "Campanile del Duomo e Torre dell'Orologio al tramonto.jpg"
+        },
+        "nearby": [
+          "/territori/campania/nola",
+          "/territori/campania/benevento",
+          "/territori/campania/salerno"
+        ],
+        "scenario": "Dopo la fine del contratto di lavoro in Irpinia quali rate sono rimaste in sospeso?",
+        "documents": [
+          "Ultima busta paga",
+          "Data di fine contratto",
+          "Rate saltate dopo il calo di reddito"
+        ],
+        "cadastre": "A509",
+        "istat": "064008",
+        "province": "Avellino",
+        "capital": true
+      },
+      {
+        "name": "Benevento",
+        "path": "/territori/campania/benevento",
+        "title": "Debiti verso più enti",
+        "guide": "debiti-agenzia-entrate",
+        "body": "Separa le comunicazioni dell’ente che richiede il pagamento da quelle del soggetto che lo riscuote. Usa i riferimenti degli atti per collegare eventuali duplicati.",
+        "photo": {
+          "slug": "benevento",
+          "by": "Aluong at it.wikipedia",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Benevento_-_piazza_Roma_-_vista_notturna.jpg",
+          "title": "Benevento - piazza Roma - vista notturna.jpg"
+        },
+        "nearby": [
+          "/territori/campania/avellino",
+          "/territori/campania/nola",
+          "/territori/campania/caserta"
+        ],
+        "scenario": "Le richieste per l’attività nel Sannio arrivano dal Comune o da più enti?",
+        "documents": [
+          "Atti ordinati per ente",
+          "Codici delle richieste",
+          "Pagamenti divisi per anno"
+        ],
+        "cadastre": "A783",
+        "istat": "062008",
+        "province": "Benevento",
+        "capital": true,
+        "office": "Ufficio Tributi"
+      },
+      {
+        "name": "Giugliano in Campania",
+        "path": "/territori/campania/giugliano-in-campania",
+        "title": "Prestito garantito da un familiare",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Segna su ogni lettera il destinatario effettivo. Porta il contratto del prestito, la pagina con le firme e le eventuali modifiche concordate in seguito.",
+        "photo": {
+          "slug": "giugliano-in-campania",
+          "by": "Videfalco",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Annunziata_Giugliano.jpg",
+          "title": "Annunziata Giugliano.jpg"
+        },
+        "nearby": [
+          "/territori/campania/marano-di-napoli",
+          "/territori/campania/aversa",
+          "/territori/campania/frattamaggiore"
+        ],
+        "scenario": "Per il prestito di famiglia a Giugliano avete ricevuto lettere sia tu sia il garante?",
+        "documents": [
+          "Accordo di finanziamento",
+          "Firma del garante",
+          "Lettere ai due destinatari"
+        ],
+        "cadastre": "E054",
+        "istat": "063034",
+        "province": "Napoli",
+        "capital": false
+      },
+      {
+        "name": "Torre del Greco",
+        "path": "/territori/campania/torre-del-greco",
+        "title": "Conto condiviso e accrediti",
+        "guide": "pignoramento-conto-corrente",
+        "body": "Identifica la provenienza dei bonifici sul conto condiviso. Accosta alla comunicazione della banca gli estratti con i movimenti dei singoli intestatari.",
+        "photo": {
+          "slug": "torre-del-greco",
+          "by": "I, Simonedisomma",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Torre_del_greco_porto.jpg",
+          "title": "Torre del greco porto.jpg"
+        },
+        "nearby": [
+          "/territori/campania/ercolano",
+          "/territori/campania/torre-annunziata",
+          "/territori/campania/portici"
+        ],
+        "scenario": "Sul conto comune confluiscono gli incassi del negozio e la pensione di un familiare?",
+        "documents": [
+          "Intestazione del conto",
+          "Elenco degli accrediti",
+          "Prospetti della pensione"
+        ],
+        "cadastre": "L259",
+        "istat": "063084",
+        "province": "Napoli",
+        "capital": false,
+        "office": "Ufficio Tributi"
+      },
+      {
+        "name": "Pozzuoli",
+        "path": "/territori/campania/pozzuoli",
+        "title": "Rate del mutuo dopo una sospensione",
+        "guide": "mutuo-non-pagato-cosa-fare",
+        "body": "Confronta il piano originario con quello inviato alla ripresa dei pagamenti. Evidenzia la prima differenza fra gli importi previsti e quelli addebitati.",
+        "photo": {
+          "slug": "pozzuoli",
+          "by": "Kleuske",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pozzuoli.JPG",
+          "title": "Pozzuoli.JPG"
+        },
+        "nearby": [
+          "/territori/campania/quarto",
+          "/territori/campania/marano-di-napoli",
+          "/studio-legale-napoli"
+        ],
+        "scenario": "Nel nuovo piano del mutuo a Pozzuoli la prima rata è diversa da quella prima della sospensione?",
+        "documents": [
+          "Conferma della sospensione",
+          "Piano aggiornato",
+          "Primo addebito alla ripresa"
+        ],
+        "cadastre": "G964",
+        "istat": "063060",
+        "province": "Napoli",
+        "capital": false
+      },
+      {
+        "name": "Castellammare di Stabia",
+        "path": "/territori/campania/castellammare-di-stabia",
+        "title": "Scadenze con i fornitori",
+        "guide": "debiti-fornitori",
+        "body": "Collega le fatture alle consegne e alle eventuali note di credito. Evidenzia gli accordi di dilazione già accettati e le proposte ancora senza risposta.",
+        "photo": {
+          "slug": "castellammare-di-stabia",
+          "by": "Mentnafunangann",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Castellammare_di_Stabia_3.JPG",
+          "title": "Castellammare di Stabia 3.JPG"
+        },
+        "nearby": [
+          "/territori/campania/torre-annunziata",
+          "/territori/campania/sorrento",
+          "/territori/campania/torre-del-greco"
+        ],
+        "scenario": "Le fatture dei fornitori del cantiere scadono prima dell’incasso della commessa?",
+        "documents": [
+          "Scadenze dei fornitori",
+          "Acconti del cliente",
+          "Date previste per il saldo"
+        ],
+        "cadastre": "C129",
+        "istat": "063024",
+        "province": "Napoli",
+        "capital": false,
+        "office": "Regolamenti, calcolo/pagamento Tributi"
+      },
+      {
+        "name": "Aversa",
+        "path": "/territori/campania/aversa",
+        "title": "Trattenute dopo un cambio di lavoro",
+        "guide": "pignoramento-stipendio-limiti",
+        "body": "Confronta l’ultimo cedolino del vecchio datore con il primo del nuovo. Annota eventuali trattenute sul saldo finale e conserva le comunicazioni ricevute.",
+        "photo": {
+          "slug": "aversa",
+          "by": "Dinamo86",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Facciata_Duomo_di_Aversa.JPG",
+          "title": "Facciata Duomo di Aversa.JPG"
+        },
+        "nearby": [
+          "/territori/campania/giugliano-in-campania",
+          "/territori/campania/frattamaggiore",
+          "/territori/campania/caivano"
+        ],
+        "scenario": "Hai cambiato datore di lavoro tra Aversa e Napoli e trovi trattenute su entrambi i cedolini?",
+        "documents": [
+          "Cedolino di chiusura",
+          "Prima paga del nuovo lavoro",
+          "Comunicazioni sulle trattenute"
+        ],
+        "cadastre": "A512",
+        "istat": "061005",
+        "province": "Caserta",
+        "capital": false
+      },
+      {
+        "name": "Casoria",
+        "title": "Rate del furgone dopo la chiusura del deposito",
+        "path": "/territori/campania/casoria",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Confronta la data di chiusura del deposito con quella del verbale di riconsegna del mezzo. Se il conteggio comprende chilometri extra o danni, separa questi importi dai canoni già versati per il noleggio.",
+        "photo": {
+          "slug": "casoria",
+          "by": "mauro nemesio rossi at Italian Wikipedia",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Casoria.jpg",
+          "title": "Casoria.jpg"
+        },
+        "scenario": "Hai lasciato il magazzino di Casoria ma continui a ricevere addebiti per il furgone riconsegnato?",
+        "documents": [
+          "Contratto del veicolo",
+          "Verbale con chilometraggio",
+          "Addebiti dopo la riconsegna"
+        ],
+        "office": "Ragioneria - Finanze - Tributi",
+        "cadastre": "B990",
+        "istat": "063023",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/afragola",
+          "/territori/campania/frattamaggiore",
+          "/territori/campania/caivano"
+        ]
+      },
+      {
+        "name": "Afragola",
+        "title": "Spese di viaggio e rate dopo un cambio di lavoro",
+        "path": "/territori/campania/afragola",
+        "guide": "elenco-debiti-documenti-colloquio",
+        "body": "Ricostruisci tre mesi di trasferte indicando abbonamenti, parcheggio e rimborsi effettivamente ricevuti. Se l’azienda rimborsa il mese successivo, evidenzia quali scadenze cadono prima dell’accredito.",
+        "photo": {
+          "slug": "afragola",
+          "by": "Danielevincenzo",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Municipio_Afragola.jpg",
+          "title": "Municipio Afragola.jpg"
+        },
+        "scenario": "Da quando parti da Napoli Afragola per lavorare fuori regione fai fatica a coprire le rate?",
+        "documents": [
+          "Abbonamenti e biglietti del treno",
+          "Prospetti dei rimborsi aziendali",
+          "Calendario degli addebiti mensili"
+        ],
+        "cadastre": "A064",
+        "istat": "063002",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/casoria",
+          "/territori/campania/caivano",
+          "/territori/campania/frattamaggiore"
+        ]
+      },
+      {
+        "name": "Acerra",
+        "title": "Forniture agricole pagate solo in parte",
+        "path": "/territori/campania/acerra",
+        "guide": "debiti-fornitori",
+        "body": "Ordina le bolle per campagna e indica su quali ordini era previsto un anticipo. Abbina la causale del bonifico alla conferma ricevuta dal fornitore e annota come compare nel riepilogo che ti ha inviato.",
+        "photo": {
+          "slug": "acerra",
+          "by": "Original uploaded by Balzacle (Transfered by T137 )",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Acerra_aerea.jpg",
+          "title": "Acerra aerea.jpg"
+        },
+        "scenario": "Un fornitore di sementi ad Acerra ha attribuito il tuo acconto alla stagione sbagliata?",
+        "documents": [
+          "Ordini per campagna agricola",
+          "Bonifico dell’anticipo",
+          "Estratto conto del fornitore"
+        ],
+        "office": "Ufficio Unico delle Entrate",
+        "cadastre": "A024",
+        "istat": "063001",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/pomigliano-darco",
+          "/territori/campania/caivano",
+          "/territori/campania/afragola"
+        ]
+      },
+      {
+        "name": "Portici",
+        "title": "Quote del fabbricato e conguagli dell’acqua",
+        "path": "/territori/campania/portici",
+        "guide": "debiti-condominiali",
+        "body": "Affianca la lettura del contatore alla consegna delle chiavi e quella usata per il conguaglio. Distingui nel riparto le spese comuni dai consumi attribuiti all’appartamento e segnala eventuali stime.",
+        "photo": {
+          "slug": "portici",
+          "by": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "url": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Reale_di_Portici_(44358212280).jpg",
+          "title": "Palazzo Reale di Portici (44358212280).jpg"
+        },
+        "scenario": "Il rendiconto del palazzo a Portici riporta consumi anteriori al tuo ingresso in casa?",
+        "documents": [
+          "Lettura al passaggio delle chiavi",
+          "Prospetto dei consumi per interno",
+          "Ricevute degli acconti idrici"
+        ],
+        "office": "Tributi e riscossione",
+        "cadastre": "G902",
+        "istat": "063059",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/ercolano",
+          "/territori/campania/torre-del-greco",
+          "/studio-legale-napoli"
+        ]
+      },
+      {
+        "name": "Ercolano",
+        "title": "Prenotazioni cancellate e anticipo delle escursioni",
+        "path": "/territori/campania/ercolano",
+        "guide": "debiti-fornitori",
+        "body": "Per ogni uscita rinviata segna i posti prenotati, il mezzo richiesto e la data in cui hai avvisato il vettore. Confronta la sua fattura con i servizi effettivamente svolti e i crediti per viaggi successivi.",
+        "photo": {
+          "slug": "ercolano",
+          "by": "Angelo",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:VillaCamp.jpg",
+          "title": "VillaCamp.jpg"
+        },
+        "scenario": "Gestisci visite sul Vesuvio da Ercolano e hai rimborsato i clienti prima del saldo al trasportatore?",
+        "documents": [
+          "Elenco delle partenze annullate",
+          "Conferme del vettore",
+          "Prospetto dei rimborsi ai gruppi"
+        ],
+        "cadastre": "H243",
+        "istat": "063064",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/portici",
+          "/territori/campania/torre-del-greco",
+          "/studio-legale-napoli"
+        ]
+      },
+      {
+        "name": "Marano di Napoli",
+        "title": "Garanzia sul prestito di un familiare",
+        "path": "/territori/campania/marano-di-napoli",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Confronta i numeri del prestito originario e del nuovo finanziamento. Riporta quali firme compaiono sulle due pratiche e se la lettera della banca indica esplicitamente l’operazione a cui si riferisce.",
+        "photo": {
+          "slug": "marano-di-napoli",
+          "by": "Salvatore.geometra",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Arcobaleno_su_marano.jpg",
+          "title": "Arcobaleno su marano.jpg"
+        },
+        "scenario": "La banca ti ha scritto a Marano per il finanziamento di un familiare che è stato rinnovato?",
+        "documents": [
+          "Garanzia del primo prestito",
+          "Prospetto di rinnovo",
+          "Richiesta ricevuta dal garante"
+        ],
+        "office": "Settore tributi - gestione servizio idrico - economato",
+        "cadastre": "E906",
+        "istat": "063041",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/giugliano-in-campania",
+          "/territori/campania/quarto",
+          "/studio-legale-napoli"
+        ]
+      },
+      {
+        "name": "Torre Annunziata",
+        "title": "Attrezzature del laboratorio e ingiunzione",
+        "path": "/territori/campania/torre-annunziata",
+        "guide": "decreto-ingiuntivo-opposizione",
+        "body": "Per il laboratorio alimentare ricostruisci la consegna di ogni macchina usando la matricola. Evidenzia le attrezzature ritirate per sostituzione e quelle restituite definitivamente. Annota quando e come hai ricevuto il decreto.",
+        "photo": {
+          "slug": "torre-annunziata",
+          "by": "The original uploader was Attilios at English Wikipedia .",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Panorama_di_Torre_Annunziata_dal_Palazzo_delle_Catene.jpg",
+          "title": "Panorama di Torre Annunziata dal Palazzo delle Catene.jpg"
+        },
+        "scenario": "Nel decreto ricevuto a Torre Annunziata trovi anche i macchinari che il venditore ha ritirato?",
+        "documents": [
+          "Decreto e prova della ricezione",
+          "Bolle con matricole dei macchinari",
+          "Verbali di ritiro e sostituzione"
+        ],
+        "office": "Servizio tributi",
+        "cadastre": "L245",
+        "istat": "063083",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/torre-del-greco",
+          "/territori/campania/castellammare-di-stabia",
+          "/territori/campania/ercolano"
+        ]
+      },
+      {
+        "name": "Pomigliano d'Arco",
+        "title": "Cambio di turno e trattenute in fabbrica",
+        "path": "/territori/campania/pomigliano-darco",
+        "guide": "pignoramento-stipendio-limiti",
+        "body": "Prendi l’ultimo cedolino di un mese pieno e il primo con orario ridotto. Evidenzia separatamente le ore lavorate, le integrazioni accreditate e le trattenute. Segnala se alcuni importi sono arrivati con un pagamento distinto.",
+        "photo": {
+          "slug": "pomigliano-darco",
+          "by": "Lukewill",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Pomigliano1.png",
+          "title": "Pomigliano1.png"
+        },
+        "scenario": "Dopo la riduzione dei turni nello stabilimento di Pomigliano la trattenuta è rimasta uguale?",
+        "documents": [
+          "Calendario dei turni ridotti",
+          "Cedolini prima e dopo il cambio",
+          "Comunicazione relativa alla trattenuta"
+        ],
+        "cadastre": "G812",
+        "istat": "063057",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/acerra",
+          "/territori/campania/somma-vesuviana",
+          "/territori/campania/afragola"
+        ]
+      },
+      {
+        "name": "Nola",
+        "title": "Resi e fatture del commercio all’ingrosso",
+        "path": "/territori/campania/nola",
+        "guide": "debiti-fornitori",
+        "body": "Dividi le forniture per collezione e confronta i codici articolo con le distinte di reso. Per le note di credito già emesse indica se il grossista le ha scalate dal saldo o da un ordine successivo.",
+        "photo": {
+          "slug": "nola",
+          "by": "Michael LoCascio",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nola_Duomo_Church.jpg",
+          "title": "Nola Duomo Church.jpg"
+        },
+        "scenario": "Nel saldo chiesto dal grossista del CIS di Nola compaiono anche i capi restituiti a fine stagione?",
+        "documents": [
+          "Ordini per collezione",
+          "Distinte dei resi di fine stagione",
+          "Note di credito del grossista"
+        ],
+        "cadastre": "F924",
+        "istat": "063050",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/somma-vesuviana",
+          "/territori/campania/pomigliano-darco",
+          "/territori/campania/acerra"
+        ]
+      },
+      {
+        "name": "Caivano",
+        "title": "Anticipi bancari sulle commesse industriali",
+        "path": "/territori/campania/caivano",
+        "guide": "centrale-rischi-sic-confrontare-report",
+        "body": "Ricostruisci la data di consegna della commessa e quella di accredito del saldo. Confronta il mese del prospetto con il giorno in cui la banca ha chiuso l’anticipo. Tieni separati eventuali altri utilizzi della stessa linea.",
+        "photo": {
+          "slug": "caivano",
+          "by": "NCM2014",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:PIAZZA-CESARE-BATTISTI-768x432.jpg",
+          "title": "PIAZZA-CESARE-BATTISTI-768x432.jpg"
+        },
+        "scenario": "Una fattura del reparto di Pascarola compare ancora tra gli anticipi dopo il pagamento del cliente?",
+        "documents": [
+          "Distinta degli anticipi per commessa",
+          "Quietanza del cliente",
+          "Prospetto mensile della linea di credito"
+        ],
+        "cadastre": "B371",
+        "istat": "063011",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/frattamaggiore",
+          "/territori/campania/afragola",
+          "/territori/campania/casoria"
+        ]
+      },
+      {
+        "name": "Quarto",
+        "title": "Rate del mutuo e lavori imprevisti in casa",
+        "path": "/territori/campania/quarto",
+        "guide": "mutuo-non-pagato-cosa-fare",
+        "body": "Prepara una sequenza delle scadenze del mutuo e delle spese sostenute per rendere utilizzabile l’alloggio. Distingui le rate effettivamente saltate dagli addebiti ripresentati e poi andati a buon fine.",
+        "photo": {
+          "slug": "quarto",
+          "by": "Musicwalter",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_Libera_Nos_a_Scandalis_Quarto_(cropped).jpg",
+          "title": "Chiesa di Santa Maria Libera Nos a Scandalis Quarto (cropped).jpg"
+        },
+        "scenario": "Per l’appartamento a Quarto hai pagato lavori urgenti nello stesso mese di due rate arretrate?",
+        "documents": [
+          "Estratto delle rate scadute",
+          "Ricevute degli interventi urgenti",
+          "Movimenti dei tentativi di addebito"
+        ],
+        "office": "Settore tributi",
+        "cadastre": "H114",
+        "istat": "063063",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/marano-di-napoli",
+          "/territori/campania/pozzuoli",
+          "/territori/campania/giugliano-in-campania"
+        ]
+      },
+      {
+        "name": "Frattamaggiore",
+        "title": "Contributi del negozio dopo il passaggio di gestione",
+        "path": "/territori/campania/frattamaggiore",
+        "guide": "debiti-inps",
+        "body": "Dividi il periodo indicato nell’avviso tra i mesi prima e dopo il cambio di gestione. Verifica a chi sono intestate le ricevute e confronta il codice della posizione con quello riportato sui pagamenti già effettuati.",
+        "photo": {
+          "slug": "frattamaggiore",
+          "by": "Umberto Basilica",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Frattamaggiore-Panorama.jpg",
+          "title": "Frattamaggiore-Panorama.jpg"
+        },
+        "scenario": "Hai ceduto la gestione del punto vendita a Frattamaggiore e un avviso copre anche il trimestre del passaggio?",
+        "documents": [
+          "Accordo di passaggio della gestione",
+          "Avviso con codice posizione",
+          "Quietanze del trimestre interessato"
+        ],
+        "office": "Patrimonio-Tributi",
+        "cadastre": "D789",
+        "istat": "063032",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/caivano",
+          "/territori/campania/afragola",
+          "/territori/campania/casoria"
+        ]
+      },
+      {
+        "name": "Somma Vesuviana",
+        "title": "Acconti sul raccolto e debiti con i confezionatori",
+        "path": "/territori/campania/somma-vesuviana",
+        "guide": "saldo-e-stralcio-debiti",
+        "body": "Distingui le somme già incassate dalle previsioni sul raccolto. Prima del colloquio indica quanto resta dopo i costi della raccolta e quali fatture il laboratorio ha incluso nell’ultima proposta scritta.",
+        "photo": {
+          "slug": "somma-vesuviana",
+          "by": "Lusb at Italian Wikipedia",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Panorama_di_Somma_Vesuviana.jpg",
+          "title": "Panorama di Somma Vesuviana.jpg"
+        },
+        "scenario": "Dopo la vendita delle albicocche del Vesuvio vuoi proporre un saldo al laboratorio di confezionamento?",
+        "documents": [
+          "Riepilogo delle vendite di albicocche",
+          "Costi di raccolta già sostenuti",
+          "Proposta del confezionatore"
+        ],
+        "office": "P.O. N. 2 - Finanza e Tributi",
+        "cadastre": "I820",
+        "istat": "063079",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/pomigliano-darco",
+          "/territori/campania/portici",
+          "/territori/campania/ercolano"
+        ]
+      },
+      {
+        "name": "Sorrento",
+        "title": "Canoni dell’albergo nei mesi di chiusura",
+        "path": "/territori/campania/sorrento",
+        "guide": "composizione-negoziata",
+        "body": "Per ogni settimana di riapertura, separa gli incassi disponibili dalle prenotazioni ancora cancellabili. Confronta le date dei versamenti dei portali con gli anticipi richiesti per lavanderia, personale e manutenzione.",
+        "photo": {
+          "slug": "sorrento",
+          "by": "Kim Traynor",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Sorrento.jpg",
+          "title": "View of Sorrento.jpg"
+        },
+        "scenario": "La struttura a Sorrento deve pagare i fornitori prima degli accrediti dei portali di prenotazione?",
+        "documents": [
+          "Calendario dei pagamenti dei portali",
+          "Prenotazioni con cancellazione",
+          "Preventivi di riapertura della struttura"
+        ],
+        "office": "Tributi",
+        "cadastre": "I862",
+        "istat": "063080",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/castellammare-di-stabia",
+          "/territori/campania/torre-annunziata",
+          "/territori/campania/torre-del-greco"
+        ]
+      },
+      {
+        "name": "Ischia",
+        "title": "Entrate stagionali e prestiti personali",
+        "path": "/territori/campania/ischia",
+        "guide": "piano-consumatore",
+        "body": "Prepara un calendario di dodici mesi. Separa la paga ordinaria dalle competenze di fine stagione e annota le spese per il rientro sulla terraferma. Evidenzia i mesi in cui più finanziamenti scadono insieme.",
+        "photo": {
+          "slug": "ischia",
+          "by": "marktristan from Bristol, UK",
+          "license": "CC BY-SA 2.0",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ischia_-_view_from_Castello_Aragonese_(14830162242).jpg",
+          "title": "Ischia - view from Castello Aragonese (14830162242).jpg"
+        },
+        "scenario": "Lavori a Ischia da primavera a ottobre e le rate continuano anche a contratto terminato?",
+        "documents": [
+          "Contratti delle ultime due stagioni",
+          "Cedolino di fine rapporto",
+          "Piano annuale delle rate personali"
+        ],
+        "office": "Tributi locali",
+        "cadastre": "E329",
+        "istat": "063037",
+        "province": "Napoli",
+        "capital": false,
+        "nearby": [
+          "/territori/campania/pozzuoli",
+          "/territori/campania/quarto",
+          "/territori/campania/marano-di-napoli"
+        ]
+      }
+    ],
+    "municipalities": [
+      {
+        "name": "Napoli",
+        "url": "https://www.comune.napoli.it"
+      },
+      {
+        "name": "Salerno",
+        "url": "https://www.comune.salerno.it"
+      },
+      {
+        "name": "Caserta",
+        "url": "https://www.comune.caserta.it"
+      },
+      {
+        "name": "Avellino",
+        "url": "https://www.comune.avellino.it"
+      },
+      {
+        "name": "Benevento",
+        "url": "https://www.comune.benevento.it"
+      },
+      {
+        "name": "Giugliano in Campania",
+        "url": "https://www.comune.giugliano.na.it"
+      },
+      {
+        "name": "Torre del Greco",
+        "url": "https://www.comune.torredelgreco.na.it"
+      },
+      {
+        "name": "Pozzuoli",
+        "url": "https://www.comune.pozzuoli.na.it"
+      },
+      {
+        "name": "Castellammare di Stabia",
+        "url": "https://www.comune.castellammare-di-stabia.napoli.it"
+      },
+      {
+        "name": "Aversa",
+        "url": "https://www.comune.aversa.ce.it"
+      },
+      {
+        "name": "Casoria",
+        "url": "https://www.comune.casoria.na.it"
+      },
+      {
+        "name": "Afragola",
+        "url": "https://www.comune.afragola.na.it/sito"
+      },
+      {
+        "name": "Acerra",
+        "url": "https://www.comune.acerra.na.it"
+      },
+      {
+        "name": "Portici",
+        "url": "https://www.comune.portici.na.it"
+      },
+      {
+        "name": "Ercolano",
+        "url": "https://www.comune.ercolano.na.it"
+      },
+      {
+        "name": "Marano di Napoli",
+        "url": "https://www.comune.marano.na.it"
+      },
+      {
+        "name": "Torre Annunziata",
+        "url": "https://www.comune.torreannunziata.na.it"
+      },
+      {
+        "name": "Pomigliano d'Arco",
+        "url": "https://www.comune.pomiglianodarco.na.it"
+      },
+      {
+        "name": "Nola",
+        "url": "https://www.comune.nola.na.it"
+      },
+      {
+        "name": "Caivano",
+        "url": "https://www.comune.caivano.na.it"
+      },
+      {
+        "name": "Quarto",
+        "url": "https://www.comune.quarto.na.it"
+      },
+      {
+        "name": "Frattamaggiore",
+        "url": "https://www.comune.frattamaggiore.na.it"
+      },
+      {
+        "name": "Somma Vesuviana",
+        "url": "https://www.comune.sommavesuviana.na.it"
+      },
+      {
+        "name": "Sorrento",
+        "url": "https://www.comune.sorrento.na.it"
+      },
+      {
+        "name": "Ischia",
+        "url": "https://www.comune.ischia.na.it"
+      }
+    ]
+  },
+  {
+    "name": "Lombardia",
+    "path": "/territori/lombardia",
+    "title": "Debiti aziendali e garanzie personali",
+    "body": "Per il primo colloquio a distanza prepara due prospetti distinti. Nel primo riporta gli impegni dell’impresa verso banche e fornitori. Nel secondo indica garanzie, prestiti e richieste intestate direttamente ai soci.",
+    "question": "La richiesta è arrivata alla società o a una persona fisica?",
+    "guide": "composizione-negoziata",
+    "second": "fideiussione-come-liberarsi",
+    "cities": [
+      {
+        "name": "Milano",
+        "path": "/territori/lombardia/milano",
+        "title": "Crisi di liquidità dell’impresa",
+        "guide": "composizione-negoziata",
+        "body": "Prepara un prospetto di cassa per le prossime settimane. Distingui incassi confermati, ordini ancora da eseguire, affidamenti disponibili e pagamenti già sollecitati.",
+        "photo": {
+          "slug": "milano",
+          "by": "© Steffen Schmitz ( Carschten ) / Wikimedia Commons / CC BY-SA 4.0",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II,_2016.jpg",
+          "title": "Milano, Duomo with Milan Cathedral and Galleria Vittorio Emanuele II, 2016.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/corsico",
+          "/territori/lombardia/sesto-san-giovanni",
+          "/territori/lombardia/san-donato-milanese"
+        ],
+        "scenario": "Il negozio a Porta Romana deve pagare affitto e stipendi prima degli incassi confermati?",
+        "documents": [
+          "Saldo di cassa disponibile",
+          "Scadenze di affitto e paghe",
+          "Incassi con data confermata"
+        ],
+        "cadastre": "F205",
+        "istat": "015146",
+        "province": "Milano",
+        "capital": true,
+        "office": "Area Tributi"
+      },
+      {
+        "name": "Bergamo",
+        "path": "/territori/lombardia/bergamo",
+        "title": "Esposizione verso le banche",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Per ciascun istituto indica fidi, utilizzi ed eventuali richieste di rientro. Collega ogni garanzia al rapporto bancario a cui si riferisce.",
+        "photo": {
+          "slug": "bergamo",
+          "by": "Ввласенко",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg",
+          "title": "The Upper City of Bergamo. View from Via al Castello. Italy.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/lecco",
+          "/territori/lombardia/cernusco-sul-naviglio",
+          "/territori/lombardia/monza"
+        ],
+        "scenario": "La stessa fattura anticipata compare nei prospetti di due banche dell’impresa bergamasca?",
+        "documents": [
+          "Situazione di ciascuna banca",
+          "Distinte degli anticipi",
+          "Incassi delle fatture anticipate"
+        ],
+        "cadastre": "A794",
+        "istat": "016024",
+        "province": "Bergamo",
+        "capital": true,
+        "office": "Servizio tributi"
+      },
+      {
+        "name": "Brescia",
+        "path": "/territori/lombardia/brescia",
+        "title": "Continuità e impegni aziendali",
+        "guide": "concordato-preventivo",
+        "body": "Riunisci gli ultimi bilanci e l’elenco dei contratti in esecuzione. Identifica le forniture indispensabili per completare il lavoro già acquisito.",
+        "photo": {
+          "slug": "brescia",
+          "by": "Fredericks",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Brescia_city_skyline_from_the_city_castle.jpg",
+          "title": "Brescia city skyline from the city castle.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/bergamo",
+          "/territori/lombardia/cremona",
+          "/territori/lombardia/lodi"
+        ],
+        "scenario": "Quali impegni dell’officina bresciana scadono prima della prossima consegna?",
+        "documents": [
+          "Ordini in produzione",
+          "Canoni dei macchinari",
+          "Pagamenti ai fornitori essenziali"
+        ],
+        "cadastre": "B157",
+        "istat": "017029",
+        "province": "Brescia",
+        "capital": true
+      },
+      {
+        "name": "Monza",
+        "path": "/territori/lombardia/monza",
+        "title": "Debiti condominiali e lavori straordinari",
+        "guide": "debiti-condominiali",
+        "body": "Recupera le delibere che hanno approvato i lavori e i relativi riparti. Confronta gli acconti già versati con il saldo richiesto dall’amministratore.",
+        "photo": {
+          "slug": "monza",
+          "by": "Amstead23",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Monza_vista_duomo.jpg",
+          "title": "Monza vista duomo.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/cinisello-balsamo",
+          "/territori/lombardia/cologno-monzese",
+          "/territori/lombardia/sesto-san-giovanni"
+        ],
+        "scenario": "La rata straordinaria del condominio a San Biagio è già compresa nel saldo annuale?",
+        "documents": [
+          "Delibera dei lavori",
+          "Piano delle quote straordinarie",
+          "Saldo del rendiconto"
+        ],
+        "cadastre": "F704",
+        "istat": "108033",
+        "province": "Monza e della Brianza",
+        "capital": true
+      },
+      {
+        "name": "Como",
+        "path": "/territori/lombardia/como",
+        "title": "Finanziamenti con entrate variabili",
+        "guide": "piano-consumatore",
+        "body": "Riporta mese per mese le entrate effettive, separando quelle occasionali. Confrontale con le rate fisse e con le spese annuali concentrate in un solo periodo.",
+        "photo": {
+          "slug": "como",
+          "by": "Pxhere",
+          "license": "CC0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Como_and_its_lake.jpg",
+          "title": "Como and its lake.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/varese",
+          "/territori/lombardia/lecco",
+          "/territori/lombardia/paderno-dugnano"
+        ],
+        "scenario": "Come cambiano le rate sostenibili tra la stagione turistica sul lago e i mesi di chiusura?",
+        "documents": [
+          "Entrate mensili dell’ultimo anno",
+          "Piano dei finanziamenti",
+          "Costi fissi fuori stagione"
+        ],
+        "cadastre": "C933",
+        "istat": "013075",
+        "province": "Como",
+        "capital": true,
+        "office": "Tributi"
+      },
+      {
+        "name": "Varese",
+        "path": "/territori/lombardia/varese",
+        "title": "Fermo su un mezzo di lavoro",
+        "guide": "fermo-amministrativo",
+        "body": "Affianca al preavviso i documenti di acquisto o leasing del mezzo. Verifica che intestatario e targa corrispondano a quelli indicati nelle comunicazioni.",
+        "photo": {
+          "slug": "varese",
+          "by": "Vale 93 b - (Italia 150°)",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Varese_vista_aerea.jpg",
+          "title": "Varese vista aerea.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/como",
+          "/territori/lombardia/busto-arsizio",
+          "/territori/piemonte/verbania"
+        ],
+        "scenario": "L’avviso indica il furgone usato per gli interventi in provincia di Varese?",
+        "documents": [
+          "Comunicazione con targa",
+          "Documentazione del furgone",
+          "Agenda degli interventi"
+        ],
+        "cadastre": "L682",
+        "istat": "012133",
+        "province": "Varese",
+        "capital": true,
+        "office": "Attivita' Gestioni Tributarie"
+      },
+      {
+        "name": "Pavia",
+        "path": "/territori/lombardia/pavia",
+        "title": "Prima casa e creditori diversi",
+        "guide": "prima-casa-pignoramento",
+        "body": "Elenca separatamente la banca, gli enti pubblici e gli altri creditori. Per ogni richiesta indica se compare un riferimento specifico all’abitazione.",
+        "photo": {
+          "slug": "pavia",
+          "by": "Konki",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20160807-Pavia-002.jpg",
+          "title": "20160807-Pavia-002.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/rozzano",
+          "/territori/lombardia/san-giuliano-milanese",
+          "/territori/lombardia/san-donato-milanese"
+        ],
+        "scenario": "Oltre al mutuo per la casa a Pavia quali altri creditori ti hanno scritto?",
+        "documents": [
+          "Situazione del mutuo",
+          "Elenco degli altri creditori",
+          "Lettere riferite all’immobile"
+        ],
+        "cadastre": "G388",
+        "istat": "018110",
+        "province": "Pavia",
+        "capital": true,
+        "office": "Tributi"
+      },
+      {
+        "name": "Mantova",
+        "path": "/territori/lombardia/mantova",
+        "title": "Contributi e avvisi di addebito",
+        "guide": "debiti-inps",
+        "body": "Confronta la posizione previdenziale indicata nell’avviso con le ricevute dei versamenti. Segnala eventuali periodi in cui è cambiata la forma dell’attività.",
+        "photo": {
+          "slug": "mantova",
+          "by": "Tommaso Trombetta",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Veduta_di_Mantova.jpg",
+          "title": "Veduta di Mantova.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/cremona",
+          "/territori/lombardia/brescia",
+          "/territori/lombardia/lodi"
+        ],
+        "scenario": "Gli avvisi contributivi del laboratorio mantovano riguardano periodi sovrapposti?",
+        "documents": [
+          "Avvisi di addebito",
+          "Periodi contributivi indicati",
+          "Versamenti per trimestre"
+        ],
+        "cadastre": "E897",
+        "istat": "020030",
+        "province": "Mantova",
+        "capital": true,
+        "office": "Servizio Tributario"
+      },
+      {
+        "name": "Cremona",
+        "path": "/territori/lombardia/cremona",
+        "title": "Rate di cartelle già pagate",
+        "guide": "rateizzazione-cartelle-esattoriali",
+        "body": "Raggruppa le ricevute per numero di piano e rata. Evidenzia le quietanze senza un riferimento chiaro e porta l’ultimo prospetto disponibile.",
+        "photo": {
+          "slug": "cremona",
+          "by": "Bruschi alberto",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cremona_-_Comune_di_Cremona_-_2023-09-13_20-11-54_001.jpg",
+          "title": "Cremona - Comune di Cremona - 2023-09-13 20-11-54 001.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/lodi",
+          "/territori/lombardia/brescia",
+          "/territori/lombardia/mantova"
+        ],
+        "scenario": "La ricevuta della rata pagata a Cremona riporta lo stesso codice dell’avviso?",
+        "documents": [
+          "Bollettino della rata",
+          "Quietanza con codice",
+          "Estratto del piano aggiornato"
+        ],
+        "cadastre": "D150",
+        "istat": "019036",
+        "province": "Cremona",
+        "capital": true,
+        "office": "Servizio Entrate Tributarie"
+      },
+      {
+        "name": "Lecco",
+        "path": "/territori/lombardia/lecco",
+        "title": "Garanzie dei soci",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Per ogni socio indica data della firma e rapporto garantito. Se qualcuno è uscito dalla società, aggiungi le comunicazioni intercorse con la banca dopo l’uscita.",
+        "photo": {
+          "slug": "lecco",
+          "by": "Pytt (attribuzione presunta)",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Lecco_dai_Piani_d%27Erna.JPG",
+          "title": "Lecco dai Piani d'Erna.JPG"
+        },
+        "nearby": [
+          "/territori/lombardia/como",
+          "/territori/lombardia/bergamo",
+          "/territori/lombardia/monza"
+        ],
+        "scenario": "Ogni socio dell’impresa lecchese ha firmato la stessa garanzia?",
+        "documents": [
+          "Accordi firmati per socio",
+          "Importi indicati nelle garanzie",
+          "Richieste della banca ai soci"
+        ],
+        "cadastre": "E507",
+        "istat": "097042",
+        "province": "Lecco",
+        "capital": true,
+        "office": "Tributi e fiscalità"
+      },
+      {
+        "name": "Lodi",
+        "path": "/territori/lombardia/lodi",
+        "title": "Accordo con un creditore",
+        "guide": "saldo-e-stralcio-debiti",
+        "body": "Raccogli le versioni della proposta e confronta importo, scadenze e soggetto che dovrebbe ricevere il pagamento. Identifica eventuali altri debiti con lo stesso creditore.",
+        "photo": {
+          "slug": "lodi",
+          "by": "Premoli alex",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_della_Vittoria_Lodi.jpg",
+          "title": "Piazza della Vittoria Lodi.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/san-giuliano-milanese",
+          "/territori/lombardia/san-donato-milanese",
+          "/territori/lombardia/pioltello"
+        ],
+        "scenario": "L’importo concordato con il creditore comprende il pagamento già fatto a Lodi?",
+        "documents": [
+          "Proposta scritta",
+          "Risposta del creditore",
+          "Ricevuta del pagamento parziale"
+        ],
+        "cadastre": "E648",
+        "istat": "098031",
+        "province": "Lodi",
+        "capital": true
+      },
+      {
+        "name": "Sondrio",
+        "path": "/territori/lombardia/sondrio",
+        "title": "Più debiti e beni condivisi",
+        "guide": "liquidazione-controllata-sovraindebitato",
+        "body": "Prepara un elenco dei beni indicando quote e comproprietari. Separa i contratti intestati solo a te dagli impegni assunti insieme ad altre persone.",
+        "photo": {
+          "slug": "sondrio",
+          "by": "Maurizio Moro5153",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sondrio_panorama.jpg",
+          "title": "Sondrio panorama.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/lecco",
+          "/territori/lombardia/bergamo",
+          "/territori/lombardia/como"
+        ],
+        "scenario": "La casa in Valtellina è condivisa mentre il prestito è intestato a una sola persona?",
+        "documents": [
+          "Quote di proprietà",
+          "Intestatari dei prestiti",
+          "Eventuali firme di garanzia"
+        ],
+        "cadastre": "I829",
+        "istat": "014061",
+        "province": "Sondrio",
+        "capital": true
+      },
+      {
+        "name": "Busto Arsizio",
+        "path": "/territori/lombardia/busto-arsizio",
+        "title": "Fatture oggetto di ingiunzione",
+        "guide": "decreto-ingiuntivo-opposizione",
+        "body": "Abbina a ogni fattura citata gli ordini, le consegne e le contestazioni scritte. Indica le somme pagate dopo la data dell’ultimo estratto contabile.",
+        "photo": {
+          "slug": "busto-arsizio",
+          "by": "Stefanotomasini",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Santuario_di_Santa_Maria_di_Piazza_-_Busto_Arsizio.JPG",
+          "title": "Santuario di Santa Maria di Piazza - Busto Arsizio.JPG"
+        },
+        "nearby": [
+          "/territori/lombardia/legnano",
+          "/territori/lombardia/rho",
+          "/territori/lombardia/magenta"
+        ],
+        "scenario": "Quali forniture dell’opificio figurano tra le fatture richieste con l’ingiunzione?",
+        "documents": [
+          "Elenco delle fatture contestate",
+          "Bolle dell’opificio",
+          "Note di credito ricevute"
+        ],
+        "cadastre": "B300",
+        "istat": "012026",
+        "province": "Varese",
+        "capital": false,
+        "office": "Tributi"
+      },
+      {
+        "name": "Sesto San Giovanni",
+        "path": "/territori/lombardia/sesto-san-giovanni",
+        "title": "Prestiti e trattenute sulla pensione",
+        "guide": "cessione-del-quinto-problemi",
+        "body": "Confronta il prospetto della pensione con il contratto di finanziamento. Segnala la prima mensilità in cui compare ciascuna trattenuta e gli eventuali rinnovi.",
+        "photo": {
+          "slug": "sesto-san-giovanni",
+          "by": "Amstead23",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sesto_San_Giovanni_piazza.jpg",
+          "title": "Sesto San Giovanni piazza.jpg"
+        },
+        "nearby": [
+          "/territori/lombardia/cinisello-balsamo",
+          "/territori/lombardia/cologno-monzese",
+          "/territori/lombardia/monza"
+        ],
+        "scenario": "Sul cedolino della pensione ritrovi una trattenuta per un prestito che credevi chiuso?",
+        "documents": [
+          "Cedolini della pensione",
+          "Documento di chiusura del prestito",
+          "Estratto delle trattenute"
+        ],
+        "cadastre": "I690",
+        "istat": "015209",
+        "province": "Milano",
+        "capital": false,
+        "office": "Servizio Tributario"
+      },
+      {
+        "name": "Cinisello Balsamo",
+        "title": "Due prestiti dopo l’acquisto dell’auto",
+        "path": "/territori/lombardia/cinisello-balsamo",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Confronta il valore della permuta con il conteggio di chiusura del primo prestito. Recupera la conferma della concessionaria e distingui le rate del nuovo veicolo dagli addebiti per servizi accessori.",
+        "photo": {
+          "slug": "cinisello-balsamo",
+          "by": "Amstead23",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cinisello_view.jpg",
+          "title": "Cinisello view.jpg"
+        },
+        "scenario": "Hai cambiato auto a Cinisello e continui a vedere la rata del vecchio finanziamento?",
+        "documents": [
+          "Offerta di permuta",
+          "Conteggio del finanziamento precedente",
+          "Riepilogo dei servizi della nuova auto"
+        ],
+        "cadastre": "C707",
+        "istat": "015077",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/sesto-san-giovanni",
+          "/territori/lombardia/paderno-dugnano",
+          "/territori/lombardia/cologno-monzese"
+        ]
+      },
+      {
+        "name": "Legnano",
+        "title": "Garanzie dei soci di una piccola impresa",
+        "path": "/territori/lombardia/legnano",
+        "guide": "fideiussione-come-liberarsi",
+        "body": "Per ogni linea della banca annota la data di apertura e il limite indicato nei documenti firmati. Confronta la situazione alla cessione delle quote con quella descritta nell’ultima lettera.",
+        "photo": {
+          "slug": "legnano",
+          "by": "Heimdall",
+          "license": "CC BY-SA 2.5",
+          "url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Legnano_S_Magno.jpg",
+          "title": "Legnano S Magno.jpg"
+        },
+        "scenario": "Dopo la cessione delle quote dell’officina di Legnano hai ricevuto una richiesta per lo scoperto aziendale?",
+        "documents": [
+          "Accordo di vendita delle quote",
+          "Garanzie divise per linea bancaria",
+          "Situazione del conto alla cessione"
+        ],
+        "office": "ufficio tributi",
+        "cadastre": "E514",
+        "istat": "015118",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/busto-arsizio",
+          "/territori/lombardia/rho",
+          "/territori/lombardia/magenta"
+        ]
+      },
+      {
+        "name": "Rho",
+        "title": "Allestimenti fieristici e crediti da incassare",
+        "path": "/territori/lombardia/rho",
+        "guide": "debiti-fornitori",
+        "body": "Dividi le spese tra trasporto, allestimento e ritiro. Per ciascuna fase indica i servizi confermati dal cliente, le richieste extra arrivate durante la fiera e gli importi già dovuti ai subfornitori.",
+        "photo": {
+          "slug": "rho",
+          "by": "Kaosrimo",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rho_-_Piazza_San_Vittore.JPG",
+          "title": "Rho - Piazza San Vittore.JPG"
+        },
+        "scenario": "Hai anticipato i costi per uno stand a Rho e il committente non ha ancora saldato il montaggio?",
+        "documents": [
+          "Conferma dello stand",
+          "Ordini extra durante la fiera",
+          "Scadenze dei noleggi per l’allestimento"
+        ],
+        "office": "Tributi",
+        "cadastre": "H264",
+        "istat": "015182",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/bollate",
+          "/territori/lombardia/paderno-dugnano",
+          "/territori/lombardia/legnano"
+        ]
+      },
+      {
+        "name": "Cologno Monzese",
+        "title": "Compensi a progetto e rate personali",
+        "path": "/territori/lombardia/cologno-monzese",
+        "guide": "piano-consumatore",
+        "body": "Confronta il calendario delle giornate lavorate con quello dei compensi ricevuti. Per ogni incarico indica se l’importo è già liquidato o ancora da confermare e segnala le rate rinviate tra due produzioni.",
+        "photo": {
+          "slug": "cologno-monzese",
+          "by": "Arbalete",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cologno_Nord_staz_metro_panoramica.JPG",
+          "title": "Cologno Nord staz metro panoramica.JPG"
+        },
+        "scenario": "Tra una produzione televisiva a Cologno e la successiva ci sono mesi senza accrediti?",
+        "documents": [
+          "Periodi dei contratti di produzione",
+          "Date di pagamento dei compensi",
+          "Rate personali rinviate"
+        ],
+        "office": "Servizio tributi",
+        "cadastre": "C895",
+        "istat": "015081",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/sesto-san-giovanni",
+          "/territori/lombardia/cernusco-sul-naviglio",
+          "/territori/lombardia/segrate"
+        ]
+      },
+      {
+        "name": "Paderno Dugnano",
+        "title": "Tributi e cambio della sede del laboratorio",
+        "path": "/territori/lombardia/paderno-dugnano",
+        "guide": "avviso-accertamento-opposizione",
+        "body": "Ricostruisci i periodi di utilizzo dei due locali e annota quando hai riconsegnato le chiavi. Abbina a ciascun indirizzo le comunicazioni già inviate al Comune e le ricevute con il relativo protocollo.",
+        "photo": {
+          "slug": "paderno-dugnano",
+          "by": "Stefano Stabile",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiesa_Santa_Maria_Nascente_-_frazione_di_Paderno_a_Paderno_Dugnano.JPG",
+          "title": "Chiesa Santa Maria Nascente - frazione di Paderno a Paderno Dugnano.JPG"
+        },
+        "scenario": "Hai spostato il laboratorio a Paderno Dugnano e l’avviso riporta ancora la vecchia superficie?",
+        "documents": [
+          "Avviso con indirizzo e superficie",
+          "Verbali di consegna dei locali",
+          "Protocolli delle variazioni comunicate"
+        ],
+        "office": "Servizio Entrate Tributarie Catasto e Patrimonio",
+        "cadastre": "G220",
+        "istat": "015166",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/cinisello-balsamo",
+          "/territori/lombardia/bollate",
+          "/territori/lombardia/sesto-san-giovanni"
+        ]
+      },
+      {
+        "name": "Rozzano",
+        "title": "Riscaldamento e rate del condominio",
+        "path": "/territori/lombardia/rozzano",
+        "guide": "debiti-condominiali",
+        "body": "Distingui i costi della stagione appena chiusa dal preventivo della successiva. Ricopia gli importi indicati per il tuo interno e segnala separatamente i bonifici effettuati dopo la data di chiusura del bilancio.",
+        "photo": {
+          "slug": "rozzano",
+          "by": "Arbalete",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rozzano_(MI)_-_quartiere_IACP_-_viale_Don_Angelo_Lonni.jpg",
+          "title": "Rozzano (MI) - quartiere IACP - viale Don Angelo Lonni.jpg"
+        },
+        "scenario": "Nel bilancio del condominio di Rozzano il conguaglio del riscaldamento compare insieme alle rate insolute?",
+        "documents": [
+          "Riepilogo della stagione termica",
+          "Piano delle rate condominiali",
+          "Bonifici successivi alla chiusura"
+        ],
+        "cadastre": "H623",
+        "istat": "015189",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/corsico",
+          "/territori/lombardia/milano",
+          "/territori/lombardia/san-donato-milanese"
+        ]
+      },
+      {
+        "name": "San Giuliano Milanese",
+        "title": "Fermo di un mezzo per consegne refrigerate",
+        "path": "/territori/lombardia/san-giuliano-milanese",
+        "guide": "fermo-amministrativo",
+        "body": "Associa la targa alle schede dei percorsi e indica quali consegne richiedono un allestimento specifico. Se utilizzi anche mezzi presi a noleggio, separa i relativi contratti dai documenti del veicolo citato.",
+        "photo": {
+          "slug": "san-giuliano-milanese",
+          "by": "Arbalete",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:SanGiulianoMil_piazza_Vittoria.JPG",
+          "title": "SanGiulianoMil piazza Vittoria.JPG"
+        },
+        "scenario": "L’avviso arrivato a San Giuliano Milanese riguarda il veicolo refrigerato usato per il giro dei clienti?",
+        "documents": [
+          "Avviso riferito al mezzo",
+          "Scheda dell’allestimento frigorifero",
+          "Giri di consegna assegnati alla targa"
+        ],
+        "cadastre": "H930",
+        "istat": "015195",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/san-donato-milanese",
+          "/territori/lombardia/segrate",
+          "/territori/lombardia/milano"
+        ]
+      },
+      {
+        "name": "Pioltello",
+        "title": "Straordinari e trattenute nel settore logistico",
+        "path": "/territori/lombardia/pioltello",
+        "guide": "pignoramento-stipendio-limiti",
+        "body": "Allinea gli ultimi giorni di lavoro con il precedente datore e la data di inizio del nuovo contratto. Evidenzia le somme relative a ferie e straordinari arretrati, indicando il periodo a cui si riferiscono.",
+        "photo": {
+          "slug": "pioltello",
+          "by": "Arbalete",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Pioltello-Limito_staz_ferr_lato_strada.jpg",
+          "title": "Pioltello-Limito staz ferr lato strada.jpg"
+        },
+        "scenario": "Nel deposito di Pioltello hai cambiato cooperativa e trovi due trattenute nello stesso mese?",
+        "documents": [
+          "Cedolino finale della cooperativa",
+          "Primo cedolino del nuovo datore",
+          "Riepilogo delle ore arretrate"
+        ],
+        "office": "tributi",
+        "cadastre": "G686",
+        "istat": "015175",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/cernusco-sul-naviglio",
+          "/territori/lombardia/segrate",
+          "/territori/lombardia/cologno-monzese"
+        ]
+      },
+      {
+        "name": "Bollate",
+        "title": "Spese per la casa e prestiti cointestati",
+        "path": "/territori/lombardia/bollate",
+        "guide": "elenco-debiti-documenti-colloquio",
+        "body": "Su un prospetto distinto per contratto riporta i nomi dei firmatari e il conto da cui parte ogni rata. Annota i rimborsi ricevuti dall’altro intestatario e le spese sostenute per la nuova sistemazione.",
+        "photo": {
+          "slug": "bollate",
+          "by": "Arbalete",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bollate_(MI)_-_municipio.jpg",
+          "title": "Bollate (MI) - municipio.jpg"
+        },
+        "scenario": "Dopo aver lasciato la casa a Bollate paghi ancora la rata per i mobili e parte del mutuo?",
+        "documents": [
+          "Finanziamento degli arredi",
+          "Addebiti del mutuo condiviso",
+          "Rimborsi tra gli intestatari"
+        ],
+        "office": "Tributi",
+        "cadastre": "A940",
+        "istat": "015027",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/paderno-dugnano",
+          "/territori/lombardia/rho",
+          "/territori/lombardia/cinisello-balsamo"
+        ]
+      },
+      {
+        "name": "Segrate",
+        "title": "Anticipi sulle spedizioni e ritardi dei clienti",
+        "path": "/territori/lombardia/segrate",
+        "guide": "composizione-negoziata",
+        "body": "Raggruppa le spedizioni per settimana di partenza. Distingui le fatture già accettate dai clienti da quelle sospese per differenze di peso o per danni. Indica per ciascun vettore la prossima scadenza.",
+        "photo": {
+          "slug": "segrate",
+          "by": "Arbalete",
+          "license": "Public domain",
+          "url": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Segrate_(MI)_-_ex_municipio.jpg",
+          "title": "Segrate (MI) - ex municipio.jpg"
+        },
+        "scenario": "La tua impresa di spedizioni a Segrate anticipa i costi dei vettori prima di incassare dai clienti?",
+        "documents": [
+          "Distinte delle spedizioni",
+          "Contestazioni di peso o danni",
+          "Pagamenti programmati ai vettori"
+        ],
+        "cadastre": "I577",
+        "istat": "015205",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/pioltello",
+          "/territori/lombardia/cernusco-sul-naviglio",
+          "/territori/lombardia/cologno-monzese"
+        ]
+      },
+      {
+        "name": "Corsico",
+        "title": "Merce resa e somme richieste con decreto",
+        "path": "/territori/lombardia/corsico",
+        "guide": "decreto-ingiuntivo-opposizione",
+        "body": "Per ogni collo collega la foto del danno alla riserva annotata alla consegna e al successivo ritiro. Se il fornitore ha spedito un ricambio, indica con quale numero di ordine. Conserva la data di ricezione del decreto.",
+        "photo": {
+          "slug": "corsico",
+          "by": "Andrea Albini",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Corsico_-_Via_Alzaia_Trieste_-_Naviglio_Grande_-_panoramio_(2).jpg",
+          "title": "Corsico - Via Alzaia Trieste - Naviglio Grande - panoramio (2).jpg"
+        },
+        "scenario": "Il decreto ricevuto dal negozio di Corsico include mobili rientrati per difetti di trasporto?",
+        "documents": [
+          "Decreto con data di ricezione",
+          "Bolle di ritiro degli arredi",
+          "Ordini dei ricambi sostitutivi"
+        ],
+        "cadastre": "D045",
+        "istat": "015093",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/rozzano",
+          "/territori/lombardia/milano",
+          "/territori/lombardia/san-donato-milanese"
+        ]
+      },
+      {
+        "name": "Abbiategrasso",
+        "title": "Canoni dei macchinari e incassi agricoli",
+        "path": "/territori/lombardia/abbiategrasso",
+        "guide": "debiti-banche-finanziarie",
+        "body": "Prepara un prospetto per ogni macchina con canone e data di addebito. Segna gli anticipi già ricevuti sui conferimenti e il saldo ancora atteso, evitando di conteggiare due volte lo stesso incasso.",
+        "photo": {
+          "slug": "abbiategrasso",
+          "by": "Davide Papalini",
+          "license": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Abbiategrasso-castello_visconteo1.jpg",
+          "title": "Abbiategrasso-castello visconteo1.jpg"
+        },
+        "scenario": "Le rate dei macchinari dell’azienda nell’Abbiatense scadono prima dei pagamenti della cooperativa?",
+        "documents": [
+          "Contratti dei macchinari agricoli",
+          "Riepilogo dei conferimenti",
+          "Distinta degli anticipi della cooperativa"
+        ],
+        "cadastre": "A010",
+        "istat": "015002",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/magenta",
+          "/territori/lombardia/corsico",
+          "/territori/lombardia/rho"
+        ]
+      },
+      {
+        "name": "San Donato Milanese",
+        "title": "Trasferte e accrediti sul conto bloccato",
+        "path": "/territori/lombardia/san-donato-milanese",
+        "guide": "pignoramento-conto-corrente",
+        "body": "Per ciascun accredito confronta la causale bancaria con il cedolino e la nota spese corrispondente. Se l’azienda ha effettuato un unico bonifico, ricostruisci le singole componenti usando il prospetto di pagamento.",
+        "photo": {
+          "slug": "san-donato-milanese",
+          "by": "Aube insanité",
+          "license": "CC BY-SA 2.0",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Donato_Milanese.jpg",
+          "title": "San Donato Milanese.jpg"
+        },
+        "scenario": "Sul conto dove ricevi lo stipendio a San Donato sono arrivati anche rimborsi per le trasferte?",
+        "documents": [
+          "Movimenti intorno alla data del blocco",
+          "Note spese approvate",
+          "Ripartizione del bonifico aziendale"
+        ],
+        "cadastre": "H827",
+        "istat": "015192",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/san-giuliano-milanese",
+          "/territori/lombardia/milano",
+          "/territori/lombardia/segrate"
+        ]
+      },
+      {
+        "name": "Cernusco sul Naviglio",
+        "title": "Acconti per la prima casa e mutuo arretrato",
+        "path": "/territori/lombardia/cernusco-sul-naviglio",
+        "guide": "mutuo-non-pagato-cosa-fare",
+        "body": "Affianca la comunicazione della nuova rata al calendario dei saldi dell’impresa. Per ogni addebito mancato segna se hai eseguito un bonifico sostitutivo e quale rata è indicata nella causale.",
+        "photo": {
+          "slug": "cernusco-sul-naviglio",
+          "by": "Velq1958",
+          "license": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:CernuscoSN-S.MariaAssunta.jpg",
+          "title": "CernuscoSN-S.MariaAssunta.jpg"
+        },
+        "scenario": "Dopo il trasloco a Cernusco le ultime spese per i lavori hanno coinciso con l’aumento della rata?",
+        "documents": [
+          "Comunicazione della rata aggiornata",
+          "Saldi dei lavori al trasloco",
+          "Bonifici in sostituzione degli addebiti"
+        ],
+        "office": "Ufficio Gestione Entrate Tributarie",
+        "cadastre": "C523",
+        "istat": "015070",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/pioltello",
+          "/territori/lombardia/segrate",
+          "/territori/lombardia/cologno-monzese"
+        ]
+      },
+      {
+        "name": "Magenta",
+        "title": "Chiusura della partita IVA e piano di rientro",
+        "path": "/territori/lombardia/magenta",
+        "guide": "rateizzazione-cartelle-esattoriali",
+        "body": "Confronta i riferimenti della cartella con l’elenco allegato al piano iniziale. Distingui gli importi relativi agli ultimi mesi di apertura dalle vecchie posizioni e annota le ricevute che non trovi nel riepilogo.",
+        "photo": {
+          "slug": "magenta",
+          "by": "Skukifish",
+          "license": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:PanoramaMagenta(MI).jpg",
+          "title": "PanoramaMagenta(MI).jpg"
+        },
+        "scenario": "Dopo la chiusura della bottega a Magenta hai ricevuto una nuova cartella mentre paghi già un piano?",
+        "documents": [
+          "Elenco delle cartelle nel piano iniziale",
+          "Nuova cartella della bottega",
+          "Ricevute delle rate non abbinate"
+        ],
+        "cadastre": "E801",
+        "istat": "015130",
+        "province": "Milano",
+        "capital": false,
+        "nearby": [
+          "/territori/lombardia/abbiategrasso",
+          "/territori/lombardia/rho",
+          "/territori/lombardia/legnano"
+        ]
+      }
+    ],
+    "municipalities": [
+      {
+        "name": "Milano",
+        "url": "https://www.comune.milano.it"
+      },
+      {
+        "name": "Bergamo",
+        "url": "https://www.comune.bergamo.it"
+      },
+      {
+        "name": "Brescia",
+        "url": "https://www.comune.brescia.it"
+      },
+      {
+        "name": "Monza",
+        "url": "https://www.comune.monza.it"
+      },
+      {
+        "name": "Como",
+        "url": "https://www.comune.como.it"
+      },
+      {
+        "name": "Varese",
+        "url": "https://www.comune.varese.it"
+      },
+      {
+        "name": "Pavia",
+        "url": "https://www.comune.pavia.it"
+      },
+      {
+        "name": "Mantova",
+        "url": "https://www.comune.mantova.it"
+      },
+      {
+        "name": "Cremona",
+        "url": "https://www.comune.cremona.it"
+      },
+      {
+        "name": "Lecco",
+        "url": "https://www.comune.lecco.it"
+      },
+      {
+        "name": "Lodi",
+        "url": "https://www.comune.lodi.it"
+      },
+      {
+        "name": "Sondrio",
+        "url": "https://comune.sondrio.it"
+      },
+      {
+        "name": "Busto Arsizio",
+        "url": "https://www.comune.bustoarsizio.va.it"
+      },
+      {
+        "name": "Sesto San Giovanni",
+        "url": "https://www.comune.sestosangiovanni.mi.it"
+      },
+      {
+        "name": "Cinisello Balsamo",
+        "url": "https://www.comune.cinisello-balsamo.mi.it"
+      },
+      {
+        "name": "Legnano",
+        "url": "https://comune.legnano.mi.it"
+      },
+      {
+        "name": "Rho",
+        "url": "https://www.comune.rho.mi.it"
+      },
+      {
+        "name": "Cologno Monzese",
+        "url": "https://www.comune.colognomonzese.mi.it"
+      },
+      {
+        "name": "Paderno Dugnano",
+        "url": "https://www.comune.paderno-dugnano.mi.it"
+      },
+      {
+        "name": "Rozzano",
+        "url": "https://www.comune.rozzano.mi.it"
+      },
+      {
+        "name": "San Giuliano Milanese",
+        "url": "https://www.comune.sangiulianomilanese.mi.it"
+      },
+      {
+        "name": "Pioltello",
+        "url": "https://www.comune.pioltello.mi.it"
+      },
+      {
+        "name": "Bollate",
+        "url": "https://www.comune.bollate.mi.it"
+      },
+      {
+        "name": "Segrate",
+        "url": "https://www.comune.segrate.mi.it"
+      },
+      {
+        "name": "Corsico",
+        "url": "https://www.comune.corsico.mi.it"
+      },
+      {
+        "name": "Abbiategrasso",
+        "url": "https://www.comune.abbiategrasso.mi.it"
+      },
+      {
+        "name": "San Donato Milanese",
+        "url": "https://www.comune.sandonatomilanese.mi.it"
+      },
+      {
+        "name": "Cernusco sul Naviglio",
+        "url": "https://www.comune.cernuscosulnaviglio.mi.it"
+      },
+      {
+        "name": "Magenta",
+        "url": "https://www.comune.magenta.mi.it"
+      }
+    ]
+  }
+]

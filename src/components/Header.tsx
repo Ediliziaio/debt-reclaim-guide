@@ -58,7 +58,7 @@ const Header = ({ onOpenContact }: HeaderProps) => {
               alt="Tutela Debito - Studio Legale"
               loading="eager"
               decoding="async"
-              fetchPriority="high"
+              {...{ fetchpriority: "high" }}
               className="h-8 md:h-12 w-auto"
             />
           </a>

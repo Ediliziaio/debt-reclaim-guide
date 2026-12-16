@@ -1,5 +1,7 @@
+import GuideCities from "@/components/GuideCities";
+import ReadingBar from "@/components/ReadingBar";
 import { useState, useEffect, Fragment } from "react";
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useLoaderData, useParams, Link, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
 import GooglePreferiti from "@/components/GooglePreferiti";
 import TDHeader from "@/components/TDHeader";
@@ -11,7 +13,6 @@ import {
   Calendar,
   Clock,
   User,
-  ArrowLeft,
   ArrowRight,
   BookOpen,
   Info,
@@ -44,7 +45,6 @@ import {
 } from "@/data/articles";
 import { hubForCategory } from "@/data/categories";
 import { AUTO_LINKS, MAX_AUTO_LINKS } from "@/data/autoLinks";
-import { getArticleContent } from "@/data/articlesContent";
 import { getArticleSeo } from "@/data/articleSeo";
 
 /**
@@ -95,7 +95,7 @@ const renderBlock = (block: Block, i: number) => {
   switch (block.type) {
     case "h2":
       return (
-        <h2 key={i} id={block.id} className="text-2xl md:text-3xl font-bold text-navy mt-12 mb-5 leading-tight scroll-mt-24">
+        <h2 key={i} id={block.id} tabIndex={-1} className="text-2xl md:text-3xl font-bold text-navy mt-12 mb-5 leading-tight scroll-mt-36">
           {block.text}
         </h2>
       );
@@ -470,7 +470,7 @@ const Sidebar = ({ article, related, onOpenContact }: SidebarProps) => {
     (b): b is { type: "h2"; text: string; id?: string } => b.type === "h2" && !!b.id
   );
 
-  const articleUrl = typeof window !== "undefined" ? window.location.href : "";
+  const articleUrl = `${SITE}/risorse/${article.slug}`;
 
   // Scrollspy: track active section
   useEffect(() => {
@@ -507,7 +507,7 @@ const Sidebar = ({ article, related, onOpenContact }: SidebarProps) => {
   const allCategories = Array.from(new Set(articlesMeta.map((a) => a.category)));
 
   return (
-    <aside className="lg:sticky lg:top-24 space-y-5 self-start max-h-[calc(100vh-7rem)] overflow-y-auto pr-1">
+    <aside className="space-y-5 lg:max-h-[calc(100vh-10rem)] lg:overflow-y-auto pr-1">
       {/* Primary CTA card */}
       <div className="bg-gradient-to-br from-navy to-navy-light text-white rounded-2xl p-5 lg:p-6 shadow-card relative overflow-hidden">
         <div className="absolute top-0 right-0 w-24 h-24 rounded-full bg-gold/15 blur-2xl pointer-events-none" aria-hidden="true" />
@@ -736,11 +736,8 @@ const Articolo = () => {
   const [isContactOpen, setIsContactOpen] = useState(false);
   const openContact = () => setIsContactOpen(true);
 
-  if (!slug) return <Navigate to="/risorse" replace />;
-  // Full content is available synchronously so the article body is present in the
-  // prerendered static HTML (SSG) — crawlers and AI engines read it without JS.
-  const content = getArticleContent(slug);
-  if (!content) return <Navigate to="/risorse" replace />;
+  const content = useLoaderData() as Article | null;
+  if (!slug || !content) return <Navigate to="/risorse" replace />;
   // I metadati canonici sono quelli di articlesMeta (la stessa fonte che
   // alimenta liste e correlati): sovrascrivono la copia dentro il file
   // dell'articolo, così i campi AEO si scrivono in un posto solo.
@@ -800,32 +797,7 @@ const Articolo = () => {
         <main className="flex-1">
           {/* Article Hero */}
           <section className="bg-white border-b border-border">
-            <div className={`relative aspect-[40/21] overflow-hidden ${!article.coverImage ? `bg-gradient-to-br ${article.cover}` : ""}`}>
-              {cover && (
-                <img
-                  src={cover.src}
-                  srcSet={cover.srcSet}
-                  sizes="(max-width: 1024px) 100vw, 1024px"
-                  width={1200}
-                  height={630}
-                  alt={article.title}
-                  loading="eager"
-                  decoding="async"
-                  fetchPriority="high"
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-              )}
-              {!article.coverImage && (
-                <BookOpen className="w-20 h-20 text-white/40 absolute inset-0 m-auto" />
-              )}
-              <div className="absolute top-6 left-6 z-10">
-                <Link to="/risorse" className="inline-flex items-center gap-1.5 text-white hover:text-gold text-sm font-semibold bg-black/40 backdrop-blur px-3 py-1.5 rounded-full">
-                  <ArrowLeft className="w-4 h-4" /> Tutte le risorse
-                </Link>
-              </div>
-            </div>
-
-            <div className="container mx-auto px-4 py-10 lg:py-14">
+            <div className="container mx-auto px-5 py-7 lg:py-14 grid items-center gap-6 lg:gap-10 lg:grid-cols-[1.25fr_1fr]">
               <div className="max-w-4xl">
                 {/* Percorso visibile, con gli stessi passi dello schema
                     BreadcrumbList: Google chiede che il dato strutturato
@@ -857,30 +829,50 @@ const Articolo = () => {
                     // Freschezza dichiarata in chiaro: su materia giuridica in
                     // continua evoluzione è un criterio di selezione sia per
                     // Google sia per gli assistenti AI.
-                    <span className="text-sm text-gold-dark font-semibold flex items-center gap-1.5">
+                    <span className="text-sm text-navy font-semibold flex items-center gap-1.5">
                       <RefreshCw className="w-4 h-4" /> Aggiornato al{" "}
                       <time dateTime={article.updatedISO}>{updatedLabel}</time>
                     </span>
                   )}
                 </div>
-                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy leading-tight mb-5">
+                <h1 id="inizio-guida" tabIndex={-1} className="scroll-mt-28 text-3xl md:text-4xl lg:text-5xl font-bold text-navy leading-tight mb-5">
                   {article.title}
                 </h1>
-                <p className="text-xl text-foreground/75 leading-relaxed">
+                <p className="text-base lg:text-xl text-foreground/85 leading-relaxed">
                   {article.intro}
                 </p>
-                <GooglePreferiti />
               </div>
+            <div className={`scene-change relative aspect-[40/21] rounded-2xl shadow-card overflow-hidden ${!article.coverImage ? `bg-gradient-to-br ${article.cover}` : ""}`}>
+              {cover && (
+                <img
+                  src={cover.src}
+                  srcSet={cover.srcSet}
+                  sizes="(max-width: 1023px) 100vw, 570px"
+                  width={1200}
+                  height={630}
+                  alt=""
+                  loading="eager"
+                  decoding="async"
+                  {...{ fetchpriority: "high" }}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+              )}
+              {!article.coverImage && (
+                <BookOpen className="w-20 h-20 text-white/40 absolute inset-0 m-auto" />
+              )}
+            </div>
+
             </div>
           </section>
 
+          <ReadingBar key={slug} content={article.content} />
           {/* Body with sidebar */}
           <section className="py-12 lg:py-16 bg-white">
             <div className="container mx-auto px-4">
               <div className="grid lg:grid-cols-[1fr_320px] gap-8 lg:gap-12 max-w-7xl mx-auto">
                 {/* Main content */}
                 <div className="min-w-0">
-                  <article>
+                  <article data-editorial-body>
                     {/* Blocco risposta: 40-70 parole autoconsistenti in cima al
                         corpo. È il passaggio che ChatGPT, Claude, Perplexity e
                         AI Overviews estraggono e citano; senza, l'engine deve
@@ -922,6 +914,7 @@ const Articolo = () => {
                       </Fragment>
                     ))}
                   </article>
+                  <GuideCities slug={article.slug} />
 
                   {/* CTA box */}
                   <div className="mt-12 bg-navy text-white rounded-2xl p-7 lg:p-9">
@@ -944,6 +937,7 @@ const Articolo = () => {
                     </div>
                   </div>
 
+                  <GooglePreferiti />
                   {/* Disclaimer */}
                   <p className="text-xs text-foreground/50 mt-10 leading-relaxed">
                     <strong>Disclaimer.</strong> Il presente articolo ha carattere meramente informativo. Non costituisce parere legale o fiscale né sostituisce in alcun modo una consulenza personalizzata. La normativa è in costante evoluzione: per applicazioni concrete è necessario rivolgersi a un professionista abilitato.
@@ -951,7 +945,7 @@ const Articolo = () => {
                 </div>
 
                 {/* Sidebar */}
-                <Sidebar article={article} related={related} onOpenContact={openContact} />
+                <div className="lg:sticky lg:top-36 self-start"><Sidebar article={article} related={related} onOpenContact={openContact} /></div>
               </div>
             </div>
           </section>

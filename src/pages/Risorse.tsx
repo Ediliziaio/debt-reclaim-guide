@@ -1,3 +1,4 @@
+import { findGuides } from "@/lib/findGuides";
 import { useState } from "react";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
@@ -61,7 +62,10 @@ const Risorse = () => {
   const [filter, setFilter] = useState<string>("Tutti");
   const openContact = () => setIsContactOpen(true);
 
-  const filtered = filter === "Tutti" ? articles : articles.filter((a) => a.category === filter);
+  const [query, setQuery] = useState("");
+  const matches = findGuides(articles, query);
+  const filtered = filter === "Tutti" ? matches : matches.filter(a => a.category === filter);
+  const featured = filter === "Tutti" && !query.trim();
 
   return (
     <>
@@ -111,129 +115,55 @@ const Risorse = () => {
         <TDHeader onOpenContact={openContact} />
 
         <main className="flex-1">
-          {/* Hero */}
-          <section className="relative bg-navy text-white overflow-hidden border-b border-white/10 py-14 lg:py-24">
+          <section className="relative bg-navy text-white overflow-hidden py-8 lg:py-12">
             <TDHeroBackdrop />
-            <div className="container mx-auto px-4 relative">
-              <div className="max-w-3xl">
-                <p className="text-gold uppercase tracking-widest text-sm font-semibold mb-4">Risorse</p>
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 leading-tight">
-                  Approfondimenti tecnici e <span className="text-gold">guide pratiche</span>.
-                </h1>
-                <p className="text-lg text-white/80 leading-relaxed">
-                  Articoli e guide redatti dai professionisti dello studio. Contenuti di carattere informativo: non costituiscono parere legale o fiscale e non sostituiscono una consulenza personalizzata.
-                </p>
+            <div className="container mx-auto px-5 relative">
+              <p className="text-gold uppercase tracking-widest text-xs font-semibold mb-3">Risorse dello studio</p>
+              <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-5">Guide su debiti, cartelle e imprese</h1>
+              <div className="flex flex-wrap gap-4 md:gap-6 items-center">
+                <label className="w-full max-w-xl">
+                  <span className="sr-only">Cerca tra gli articoli</span>
+                  <input type="search" autoComplete="off" placeholder="Cerca, ad esempio, “conto corrente”"
+                    value={query} onChange={e => setQuery(e.target.value)}
+                    className="rounded-xl bg-white w-full h-14 px-4 text-base text-navy focus-visible:outline-gold" />
+                </label>
+                <a className="underline underline-offset-4 font-semibold py-2" href="#pdf">Vai alle guide PDF</a>
               </div>
             </div>
           </section>
-
-          {/* Guides */}
-          <section className="py-16 lg:py-20 bg-muted/40">
+          <section aria-label="Articoli" className="py-7 lg:py-10 bg-white">
             <div className="container mx-auto px-4">
-              <div className="max-w-3xl mb-10">
-                <p className="text-gold-dark uppercase tracking-widest text-sm font-semibold mb-3">Guide scaricabili</p>
-                <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-navy mb-4 leading-tight">
-                  Documenti operativi su singoli temi.
-                </h2>
-                <p className="text-foreground/70 text-lg leading-relaxed">
-                  PDF gratuiti, redatti dai professionisti dello studio. Per riceverli compila il modulo: ti vengono inviati via email entro 24 ore.
-                </p>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-5">
-                {guides.map((g) => (
-                  <article
-                    key={g.title}
-                    className="group bg-white rounded-2xl border border-border overflow-hidden flex flex-col hover:border-gold hover:shadow-card"
-                  >
-                    {/* Header */}
-                    <div className="bg-navy p-7 text-white relative">
-                      <div className="absolute top-5 right-5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-gold text-navy text-xs font-bold uppercase tracking-wider">
-                        <FileText className="w-3 h-3" />
-                        PDF · {g.pages} pag.
-                      </div>
-                      <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-5">
-                        <g.icon className="w-6 h-6 text-gold" />
-                      </div>
-                      <h3 className="text-lg font-bold leading-snug mb-1.5">{g.title}</h3>
-                      <p className="text-sm text-white/60">{g.subtitle}</p>
-                    </div>
-
-                    {/* Body */}
-                    <div className="p-6 flex-1 flex flex-col">
-                      <p className="text-sm text-foreground/70 leading-relaxed mb-5">{g.desc}</p>
-
-                      <div className="text-xs uppercase tracking-wider text-gold-dark font-semibold mb-3">Cosa trovi dentro</div>
-                      <ul className="space-y-2 mb-6 flex-1">
-                        {g.topics.map((t) => (
-                          <li key={t} className="flex items-start gap-2 text-sm text-foreground/80">
-                            <CheckCircle2 className="w-4 h-4 text-success mt-0.5 shrink-0" />
-                            <span>{t}</span>
-                          </li>
-                        ))}
-                      </ul>
-
-                      <Button
-                        onClick={openContact}
-                        className="bg-gold hover:bg-gold-dark text-navy font-semibold w-full"
-                      >
-                        <Download className="w-4 h-4 mr-2" />
-                        Richiedi la guida gratuita
-                      </Button>
-                      <p className="text-xs text-center text-foreground/50 mt-3">
-                        🔒 Riservato · Senza impegno
-                      </p>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          {/* Blog */}
-          <section className="py-16 lg:py-20 bg-white">
-            <div className="container mx-auto px-4">
-              <div className="max-w-3xl mx-auto text-center mb-10">
-                <p className="text-gold-dark uppercase tracking-widest text-sm font-semibold mb-3">Blog</p>
-                <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-navy mb-4 leading-tight">
-                  Articoli e approfondimenti.
-                </h2>
-                <p className="text-foreground/70 text-lg leading-relaxed">
-                  Aggiornamenti normativi, analisi di istituti, casi pratici e note operative.
-                </p>
-              </div>
-
               <div className="grid lg:grid-cols-[1fr_300px] gap-8 lg:gap-10 max-w-7xl mx-auto">
                 {/* Articles column */}
                 <div className="min-w-0">
-                  {/* Filters */}
+                  <h2 className="font-bold text-lg text-navy mb-4" role="status">{filtered.length === 1 ? "Un articolo" : filtered.length + " articoli"}</h2>
                   <div className="flex flex-wrap gap-2 mb-8">
                     {categories.map((c) => (
                       <button
                         key={c}
-                        onClick={() => setFilter(c)}
+                        aria-pressed={filter === c} onClick={() => setFilter(c)}
                         className={`px-4 py-2 rounded-full text-sm font-semibold transition-colors ${
                           filter === c
                             ? "bg-navy text-white"
                             : "bg-muted text-navy hover:bg-gold/15"
                         }`}
                       >
-                        {c} <span className="text-xs opacity-70 ml-1">({c === "Tutti" ? articles.length : articles.filter((a) => a.category === c).length})</span>
+                        {c} <span className="text-xs opacity-70 ml-1">({c === "Tutti" ? matches.length : matches.filter((a) => a.category === c).length})</span>
                       </button>
                     ))}
                   </div>
 
                   {/* Featured article — first one bigger */}
-                  {filtered.length > 0 && filter === "Tutti" && (
+                  {filtered.length > 0 && featured && (
                     <Link
                       to={`/risorse/${filtered[0].slug}`}
                       className="group block bg-white rounded-2xl overflow-hidden border border-border hover:border-gold hover:shadow-card mb-6"
                     >
-                      <div className="grid sm:grid-cols-[1fr_1.3fr] gap-0">
-                        <div className={`aspect-video sm:aspect-[3/4] relative overflow-hidden ${!filtered[0].coverImage ? `bg-gradient-to-br ${filtered[0].cover}` : ""}`}>
+                      <div className="grid sm:grid-cols-[1fr_1.3fr] gap-0 sm:pl-4">
+                        <div className={`aspect-[40/21] sm:self-center relative overflow-hidden ${!filtered[0].coverImage ? `bg-gradient-to-br ${filtered[0].cover}` : ""}`}>
                           {filtered[0].coverImage ? (
                             <>
-                              <img src={coverSources(filtered[0].coverImage)?.src} srcSet={coverSources(filtered[0].coverImage)?.srcSet} sizes="(max-width: 640px) 100vw, 640px" alt={filtered[0].title} loading="eager" decoding="async" fetchPriority="high" width={1200} height={630} className="absolute inset-0 w-full h-full object-cover" />
+                              <img src={coverSources(filtered[0].coverImage)?.src} srcSet={coverSources(filtered[0].coverImage)?.srcSet} sizes="(max-width: 640px) 100vw, 640px" alt={filtered[0].title} loading="eager" decoding="async" {...{ fetchpriority: "high" }} width={1200} height={630} className="absolute inset-0 w-full h-full object-cover" />
                             </>
                           ) : (
                             <BookOpen className="w-12 h-12 text-white/70 absolute inset-0 m-auto" />
@@ -262,13 +192,13 @@ const Risorse = () => {
 
                   {/* Articles grid */}
                   <div className="grid md:grid-cols-2 gap-5">
-                    {(filter === "Tutti" ? filtered.slice(1) : filtered).map((a) => (
+                    {(featured ? filtered.slice(1) : filtered).map((a) => (
                       <Link
                         key={a.slug}
                         to={`/risorse/${a.slug}`}
                         className="group bg-white rounded-2xl overflow-hidden border border-border hover:border-gold hover:shadow-card flex flex-col"
                       >
-                        <div className={`aspect-[16/9] relative overflow-hidden ${!a.coverImage ? `bg-gradient-to-br ${a.cover}` : ""}`}>
+                        <div className={`aspect-[40/21] relative overflow-hidden ${!a.coverImage ? `bg-gradient-to-br ${a.cover}` : ""}`}>
                           {a.coverImage ? (
                             <>
                               <img src={coverSources(a.coverImage)?.card} alt={a.title} loading="lazy" decoding="async" width={600} height={315} className="absolute inset-0 w-full h-full object-cover" />
@@ -276,12 +206,10 @@ const Risorse = () => {
                           ) : (
                             <BookOpen className="w-12 h-12 text-white/70 absolute inset-0 m-auto" />
                           )}
-                          <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-navy text-xs font-semibold z-10">
-                            {a.category}
-                          </span>
                         </div>
                         <div className="p-5 flex-1 flex flex-col">
-                          <div className="flex items-center gap-3 text-xs text-foreground/60 mb-2">
+                          <div className="flex items-center flex-wrap gap-3 text-xs text-foreground/75 mb-2">
+                            <span className="font-semibold text-navy">{a.category}</span>
                             <span className="flex items-center gap-1"><Calendar className="w-3 h-3" /> {a.date}</span>
                             <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {a.readTime}</span>
                           </div>
@@ -301,12 +229,12 @@ const Risorse = () => {
                   </div>
 
                   {filtered.length === 0 && (
-                    <p className="text-center text-foreground/60 py-12">Nessun articolo in questa categoria.</p>
+                    <p className="text-center text-foreground/60 py-12">Nessun risultato. <button className="text-navy underline" onClick={() => {setQuery(""); setFilter("Tutti");}}>Azzera ricerca e filtri</button></p>
                   )}
                 </div>
 
                 {/* Sidebar */}
-                <aside className="lg:sticky lg:top-24 space-y-5 self-start max-h-[calc(100vh-7rem)] overflow-y-auto pr-1">
+                <aside className="lg:sticky lg:top-24 space-y-5 self-start lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto pr-1">
                   {/* CTA card */}
                   <div className="bg-gradient-to-br from-navy to-navy-light text-white rounded-2xl p-5 lg:p-6 shadow-card relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-24 h-24 rounded-full bg-gold/15 blur-2xl pointer-events-none" aria-hidden="true" />
@@ -341,21 +269,19 @@ const Risorse = () => {
                     <p className="text-xs text-foreground/75 leading-relaxed mb-3">
                       Posso accedere a una procedura di esdebitazione? Scoprilo in 2 minuti, 6 domande.
                     </p>
-                    <Link to="/quiz">
-                      <Button
+                    <Button asChild
                         variant="outline"
                         className="w-full border-navy text-navy hover:bg-navy hover:text-white font-semibold text-xs h-9"
                       >
-                        Fai il test <ArrowRight className="ml-1.5 w-3 h-3" />
-                      </Button>
-                    </Link>
+                        <Link to="/quiz">Fai il test <ArrowRight className="ml-1.5 w-3 h-3" /></Link>
+                    </Button>
                   </div>
 
                   {/* Most read */}
                   <div className="bg-white border border-border rounded-2xl p-5">
                     <div className="flex items-center gap-2 mb-4">
                       <TrendingUp className="w-4 h-4 text-gold-dark" />
-                      <h3 className="font-bold text-navy text-sm">Più letti</h3>
+                      <h3 className="font-bold text-navy text-sm">Articoli recenti</h3>
                     </div>
                     <ol className="space-y-3">
                       {articles.slice(0, 4).map((a, i) => (
@@ -389,7 +315,7 @@ const Risorse = () => {
                     </div>
                     <ul className="space-y-1">
                       {categories.filter((c) => c !== "Tutti").map((cat) => {
-                        const count = articles.filter((a) => a.category === cat).length;
+                        const count = matches.filter((a) => a.category === cat).length;
                         const isActive = filter === cat;
                         return (
                           <li key={cat}>
@@ -456,6 +382,69 @@ const Risorse = () => {
                     </p>
                   </div>
                 </aside>
+              </div>
+            </div>
+          </section>
+
+          {/* Guides */}
+          <section id="pdf" className="scroll-mt-24 py-16 lg:py-20 bg-muted/40">
+            <div className="container mx-auto px-4">
+              <div className="max-w-3xl mb-10">
+                <p className="text-gold-dark uppercase tracking-widest text-sm font-semibold mb-3">Guide scaricabili</p>
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-navy mb-4 leading-tight">
+                  Documenti operativi su singoli temi.
+                </h2>
+                <p className="text-foreground/70 text-lg leading-relaxed">
+                  PDF gratuiti, redatti dai professionisti dello studio. Per riceverli compila il modulo: ti vengono inviati via email entro 24 ore.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-3 gap-5">
+                {guides.map((g) => (
+                  <article
+                    key={g.title}
+                    className="group bg-white rounded-2xl border border-border overflow-hidden flex flex-col hover:border-gold hover:shadow-card"
+                  >
+                    {/* Header */}
+                    <div className="bg-navy p-7 text-white relative">
+                      <div className="absolute top-5 right-5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-gold text-navy text-xs font-bold uppercase tracking-wider">
+                        <FileText className="w-3 h-3" />
+                        PDF · {g.pages} pag.
+                      </div>
+                      <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-5">
+                        <g.icon className="w-6 h-6 text-gold" />
+                      </div>
+                      <h3 className="text-lg font-bold leading-snug mb-1.5">{g.title}</h3>
+                      <p className="text-sm text-white/60">{g.subtitle}</p>
+                    </div>
+
+                    {/* Body */}
+                    <div className="p-6 flex-1 flex flex-col">
+                      <p className="text-sm text-foreground/70 leading-relaxed mb-5">{g.desc}</p>
+
+                      <div className="text-xs uppercase tracking-wider text-gold-dark font-semibold mb-3">Cosa trovi dentro</div>
+                      <ul className="space-y-2 mb-6 flex-1">
+                        {g.topics.map((t) => (
+                          <li key={t} className="flex items-start gap-2 text-sm text-foreground/80">
+                            <CheckCircle2 className="w-4 h-4 text-success mt-0.5 shrink-0" />
+                            <span>{t}</span>
+                          </li>
+                        ))}
+                      </ul>
+
+                      <Button
+                        onClick={openContact}
+                        className="bg-gold hover:bg-gold-dark text-navy font-semibold w-full"
+                      >
+                        <Download className="w-4 h-4 mr-2" />
+                        Richiedi la guida gratuita
+                      </Button>
+                      <p className="text-xs text-center text-foreground/50 mt-3">
+                        🔒 Riservato · Senza impegno
+                      </p>
+                    </div>
+                  </article>
+                ))}
               </div>
             </div>
           </section>

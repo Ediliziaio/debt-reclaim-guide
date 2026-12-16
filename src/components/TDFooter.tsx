@@ -65,6 +65,7 @@ const TDFooter = () => {
               <li><Link to="/metodo" className="text-white/70 hover:text-gold">Il nostro metodo</Link></li>
               <li><Link to="/servizi" className="text-white/70 hover:text-gold">Servizi</Link></li>
               <li><Link to="/casi-risolti" className="text-white/70 hover:text-gold">Casi seguiti</Link></li>
+              <li><Link to="/territori" className="text-white/90 hover:text-gold">Assistenza per regione</Link></li>
               <li><Link to="/risorse" className="text-white/70 hover:text-gold">Risorse e blog</Link></li>
               <li><Link to="/glossario" className="text-white/70 hover:text-gold">Glossario del debito</Link></li>
             </ul>

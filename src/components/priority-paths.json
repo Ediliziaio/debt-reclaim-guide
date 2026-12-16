@@ -1,21 +1,50 @@
 {
-  "title": "Debiti e atti ricevuti: da dove iniziare",
-  "intro": "Per preparare una valutazione occorrono riferimenti leggibili: atto ricevuto, date, soggetti e documenti disponibili. Le risorse aiutano a organizzare le domande, senza anticipare l’esito del singolo caso.",
+  "title": "Quali documenti preparare?",
+  "intro": "Scegli la tua situazione e spunta quello che hai già. Le spunte restano su questa pagina e non vengono inviate allo studio.",
   "links": [
     {
-      "href": "/risorse/cartella-esattoriale-cosa-fare",
-      "title": "Leggi la guida sulla cartella",
-      "description": "Identifica gli argomenti da discutere a partire dall’atto effettivamente ricevuto."
+      "title": "Ho ricevuto una cartella",
+      "description": "Parti dalla data di ricezione e dal nome dell’ente indicato.",
+      "items": [
+        "Cartella completa di allegati",
+        "Busta o ricevute PEC",
+        "Avvisi precedenti e ricevute di pagamento"
+      ],
+      "action": "Guida alla cartella esattoriale",
+      "href": "/risorse/cartella-esattoriale-cosa-fare"
     },
     {
-      "href": "/risorse/pignoramento-stipendio-limiti",
-      "title": "Approfondisci il pignoramento dello stipendio",
-      "description": "Confronta il quadro informativo con documenti e condizioni della situazione concreta."
+      "title": "Ho un pignoramento sullo stipendio",
+      "description": "Separa le trattenute già presenti da quelle più recenti.",
+      "items": [
+        "Atto di pignoramento",
+        "Ultime buste paga",
+        "Documenti su altre trattenute"
+      ],
+      "action": "Guida al pignoramento dello stipendio",
+      "href": "/risorse/pignoramento-stipendio-limiti"
     },
     {
-      "href": "/contatti",
-      "title": "Prepara il primo confronto",
-      "description": "Indica il problema e i riferimenti disponibili, senza inviare dati non necessari."
+      "title": "Fatico a pagare le rate",
+      "description": "Prepara un quadro delle entrate e degli impegni mensili.",
+      "items": [
+        "Elenco dei creditori e importi residui",
+        "Piani di rimborso e rate arretrate",
+        "Entrate mensili e spese ricorrenti"
+      ],
+      "action": "Contatta lo studio",
+      "href": "/contatti"
+    },
+    {
+      "title": "La mia impresa ha debiti",
+      "description": "Raggruppa le scadenze per banca, fornitore ed ente.",
+      "items": [
+        "Ultimi bilanci disponibili",
+        "Elenco delle fatture da pagare e da incassare",
+        "Accordi con banche e creditori"
+      ],
+      "action": "Guida alla composizione negoziata",
+      "href": "/risorse/composizione-negoziata"
     }
   ]
 }

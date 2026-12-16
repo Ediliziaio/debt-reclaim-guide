@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Building2, Navigation, ShieldCheck } from "lucide-react";
 
 const studios = [
@@ -31,6 +32,12 @@ const TDCoverage = () => {
             <p className="text-foreground/70 text-lg leading-relaxed mb-6">
               Quando occorre la presenza fisica per udienze, atti notarili o depositi in cancelleria, utilizziamo gli studi locali o ci coordiniamo con corrispondenti di fiducia, in modo da ridurre al minimo gli spostamenti del cliente.
             </p>
+            <nav aria-label="Assistenza sul territorio" className="flex flex-wrap gap-3 mb-6 text-navy font-semibold underline underline-offset-4">
+              <Link to="/studio-legale-torino">Sede di Torino</Link>
+              <Link to="/territori/piemonte">Piemonte</Link>
+              <Link to="/territori/campania">Campania</Link>
+              <Link to="/territori/lombardia">Lombardia</Link>
+            </nav>
             <div className="grid grid-cols-2 gap-4 max-w-md">
               <div className="bg-white rounded-xl p-4 border border-border">
                 <div className="text-3xl font-bold text-gold-dark mb-1">2</div>

@@ -16,8 +16,8 @@ interface RevealProps {
 
 const directionInitial: Record<Direction, string> = {
   up: "opacity-0 translate-y-8",
-  left: "opacity-0 -translate-x-8",
-  right: "opacity-0 translate-x-8",
+  left: "opacity-0 -translate-x-3",
+  right: "opacity-0 translate-x-3",
   scale: "opacity-0 scale-95",
   fade: "opacity-0",
 };
@@ -34,42 +34,47 @@ const Reveal = ({
   threshold = 0.15,
 }: RevealProps) => {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
 
-    // Respect user's reduced-motion preference
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) {
-      setVisible(true);
-      return;
+    if (!("IntersectionObserver" in window)) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let observer: IntersectionObserver | undefined;
+    function sync() {
+      observer?.disconnect();
+      if (reduced.matches || (!repeat && el.getBoundingClientRect().top < window.innerHeight)) {
+        setVisible(true);
+        return;
+      }
+      setVisible(false);
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setVisible(true);
+            if (!repeat) observer?.disconnect();
+          } else if (repeat) setVisible(false);
+        },
+        { threshold, rootMargin: "0px 0px 24px 0px" },
+      );
+      observer.observe(el);
     }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          if (!repeat) observer.disconnect();
-        } else if (repeat) {
-          setVisible(false);
-        }
-      },
-      { threshold, rootMargin: "0px 0px -50px 0px" }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
+    sync();
+    reduced.addEventListener("change", sync);
+    return () => {
+      reduced.removeEventListener("change", sync);
+      observer?.disconnect();
+    };
   }, [repeat, threshold]);
 
   return (
     <div
       ref={ref}
-      className={`will-change-[transform,opacity] transition-all ease-out ${
-        visible ? directionFinal : directionInitial[direction]
-      } ${className}`}
+      className={`el-reveal ease-out ${visible ? directionFinal : directionInitial[direction]} ${className}`}
       style={{
+        transitionProperty: visible ? "transform, opacity" : "none",
         transitionDelay: `${delay}ms`,
         transitionDuration: `${duration}ms`,
       }}

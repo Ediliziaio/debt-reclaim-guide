@@ -1,66 +1,109 @@
-import { Search, FileText, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
+import { useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import Reveal from "./Reveal";
+import signature from "@/assets/authority-legal.jpg";
 
 const steps = [
-  { icon: Search, n: "01", title: "Diagnosi", duration: "48 ore", desc: "Analisi documentale gratuita della tua posizione." },
-  { icon: FileText, n: "02", title: "Strategia", duration: "1-2 settimane", desc: "Scelta dello strumento normativo e preventivo scritto." },
-  { icon: ShieldCheck, n: "03", title: "Deposito", duration: "Dalla firma", desc: "Atti depositati in Tribunale, effetti previsti dalla legge." },
-  { icon: Sparkles, n: "04", title: "Esdebitazione", duration: "Variabile", desc: "Esecuzione del piano fino alla chiusura della procedura." },
+  {
+    title: "La prima diagnosi",
+    desc: "Partiamo dagli atti ricevuti e dai pagamenti già fatti. Ricostruiamo insieme quanto devi, a chi e quali scadenze hai davanti.",
+    photo: "/covers/elenco-debiti-documenti-colloquio.webp",
+  },
+  {
+    title: "Il confronto tra le opzioni",
+    desc: "Mettiamo a confronto entrate, spese e rate. Ti spieghiamo le alternative da valutare, i costi e i documenti ancora da recuperare.",
+    photo: "/covers/centrale-rischi-sic-confrontare-report.webp",
+  },
+  {
+    title: "L’incarico",
+    desc: "Se decidi di procedere, definiamo insieme le attività da svolgere. Prepariamo le comunicazioni e gli eventuali atti da depositare.",
+    photo: signature,
+  },
+  {
+    title: "Il seguito della pratica",
+    desc: "Ti aggiorniamo sulle risposte ricevute e sugli impegni previsti. Se c’è un piano di pagamento, rivediamo con te importi e scadenze.",
+    photo: "/covers/nuovo-iban-sollecito-verifica-beneficiario.webp",
+  },
 ];
 
-const TDProcessFlow = () => {
+export default function TDProcessFlow() {
+  const [index, setIndex] = useState(0);
+  const step = steps[index];
+  const [lastPhoto, setLastPhoto] = useState(steps[0].photo);
   return (
-    <section className="py-16 lg:py-20 bg-white">
-      <div className="container mx-auto px-4">
+    <section className="process-story bg-[#102339] py-12 md:py-20 text-white" aria-label="Come lavoriamo">
+      <div className="mx-auto max-w-6xl px-5">
         <Reveal>
-          <div className="max-w-3xl mb-12">
-            <p className="text-gold-dark uppercase tracking-widest text-sm font-semibold mb-3">Il percorso in quattro fasi</p>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-navy mb-4 leading-tight">
-              Dalla prima telefonata alla chiusura della procedura.
-            </h2>
-            <p className="text-foreground/70 text-lg leading-relaxed">
-              Ogni fase ha obiettivi, documenti e tempi definiti. Nessun passaggio è lasciato all'improvvisazione.
-            </p>
-          </div>
+          <p className="text-xs font-bold tracking-[.18em] uppercase text-gold">Il metodo dello studio</p>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4 mb-8">
+            Dal primo colloquio alla gestione del debito.
+          </h2>
         </Reveal>
-
-        <div className="relative">
-          {/* Connecting line (desktop) */}
-          <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-gold via-gold-dark to-gold" aria-hidden="true" />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-3 relative">
-            {steps.map((s, i) => (
-              <Reveal key={s.n} delay={i * 150} direction="up">
-              <div className="relative group">
-                {/* Step circle with icon */}
-                <div className="flex flex-col items-center text-center">
-                  <div className="relative z-10 w-24 h-24 rounded-full bg-white border-4 border-gold flex items-center justify-center shadow-card mb-5 group-hover:scale-110 group-hover:shadow-gold transition-all duration-300">
-                    <s.icon className="w-10 h-10 text-navy" />
-                    <div className="absolute -top-1 -right-1 w-9 h-9 rounded-full bg-navy text-gold text-sm font-bold flex items-center justify-center shadow-card">
-                      {s.n}
-                    </div>
-                  </div>
-                  <div className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-gold/15 text-navy mb-3">
-                    {s.duration}
-                  </div>
-                  <h3 className="text-xl font-bold text-navy mb-2">{s.title}</h3>
-                  <p className="text-sm text-foreground/70 leading-relaxed max-w-[260px]">{s.desc}</p>
-                </div>
-
-                {/* Arrow on mobile between steps */}
-                {i < steps.length - 1 && (
-                  <div className="md:hidden flex justify-center mt-6 mb-0">
-                    <ArrowRight className="w-6 h-6 text-gold-dark rotate-90" />
-                  </div>
-                )}
+        <div className="grid gap-6 lg:grid-cols-[1.05fr_1fr] lg:gap-14 items-center">
+          <div className="step-photo relative overflow-hidden rounded-xl bg-navy aspect-[2/1] lg:aspect-[5/4]">
+            {/* Keep the last frame visible until the incoming photo has decoded. */}
+            {lastPhoto && lastPhoto !== step.photo && (
+              <img src={lastPhoto} alt="" className="absolute inset-0 size-full object-cover" />
+            )}
+            <img
+              key={step.photo}
+              onAnimationEnd={() => setLastPhoto(step.photo)}
+              src={step.photo}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              className="relative size-full object-cover"
+              onLoad={(event) => event.currentTarget.classList.add("scene-change")}
+            />
+            <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/80 to-transparent p-4 md:p-6 pt-10">
+              <span className="text-sm tracking-widest tabular-nums" aria-hidden>
+                0{index + 1} / 04
+              </span>
+              <div className="flex gap-2">
+                {[-1, 1].map((delta) => (
+                  <button
+                    key={delta}
+                    type="button"
+                    className="grid place-items-center size-11 bg-white text-navy rounded-full hover:bg-gold focus-visible:ring-4 ring-gold"
+                    aria-label={delta < 0 ? "Fase precedente" : "Fase successiva"}
+                    onClick={() => setIndex((i) => (i + delta + steps.length) % steps.length)}
+                  >
+                    {delta < 0 ? <ChevronLeft /> : <ChevronRight />}
+                  </button>
+                ))}
               </div>
-              </Reveal>
+            </div>
+            <div aria-hidden className="absolute bottom-0 inset-x-0 h-1 bg-white/25">
+              <div
+                className="h-full origin-left bg-gold motion-safe:transition-transform duration-500"
+                style={{ transform: `scaleX(${(index + 1) / steps.length})` }}
+              />
+            </div>
+          </div>
+          <div>
+            {steps.map((s, i) => (
+              <div key={s.title} className="border-t border-white/20 last:border-b">
+                <h3>
+                  <button
+                    type="button"
+                    aria-pressed={i === index}
+                    onClick={() => setIndex(i)}
+                    className="flex w-full items-center gap-4 py-4 text-left text-lg md:text-xl font-bold hover:text-gold aria-pressed:text-gold"
+                  >
+                    <span className="text-sm tabular-nums font-normal">0{i + 1}</span> {s.title}
+                  </button>
+                </h3>
+                <p hidden={i !== index} className="step-body pl-8 pb-5 text-white/85 leading-relaxed">
+                  {s.desc}
+                </p>
+              </div>
             ))}
+            <span className="sr-only" aria-live="polite">
+              {step.title}. {step.desc}
+            </span>
           </div>
         </div>
       </div>
     </section>
   );
-};
-
-export default TDProcessFlow;
+}

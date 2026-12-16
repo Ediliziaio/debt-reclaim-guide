@@ -1,3 +1,4 @@
+import GuideSearch from "./GuideSearch";
 import { useState, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -29,7 +30,7 @@ const TDHeader = ({ onOpenContact }: TDHeaderProps) => {
   return (
     <>
       {/* Top bar */}
-      <div className="hidden lg:block bg-navy text-white text-sm">
+      <div className="hidden xl:block bg-navy text-white text-sm">
         <div className="container mx-auto px-4 flex items-center justify-between h-9">
           <div className="flex items-center gap-6 text-white/80">
             <span>Studio legale e fiscale per esdebitazione e crisi d'impresa</span>
@@ -43,12 +44,12 @@ const TDHeader = ({ onOpenContact }: TDHeaderProps) => {
 
       <header className="sticky top-0 z-50 bg-white border-b border-border">
         <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between h-20 lg:h-24">
-            <Link to="/" className="flex items-center shrink-0" aria-label="Tutela Debito - Home">
-              <img src={logoTD} alt="Tutela Debito" width="200" height="80" loading="eager" decoding="async" fetchPriority="high" className="h-20 md:h-28 w-auto -my-4" />
+          <div className="flex items-center justify-between h-16 xl:h-20">
+            <Link to="/" className="flex items-center justify-center shrink-0 overflow-hidden w-32 h-16 xl:h-20" aria-label="Tutela Debito - Home">
+              <img src={logoTD} alt="Tutela Debito" width="500" height="500" loading="eager" decoding="async" {...{ fetchpriority: "high" }} className="size-44 max-w-none shrink-0" />
             </Link>
 
-            <nav className="hidden lg:flex items-center gap-1">
+            <nav className="hidden xl:flex items-center gap-1">
               {navItems.map((item) => (
                 <NavLink
                   key={item.to}
@@ -67,7 +68,8 @@ const TDHeader = ({ onOpenContact }: TDHeaderProps) => {
               ))}
             </nav>
 
-            <div className="hidden lg:flex items-center gap-3">
+            <GuideSearch />
+            <div className="hidden xl:flex items-center gap-3">
               <Link
                 to="/quiz"
                 className="text-sm font-semibold text-navy hover:text-gold-dark"
@@ -83,9 +85,9 @@ const TDHeader = ({ onOpenContact }: TDHeaderProps) => {
             </div>
 
             <button
-              className="lg:hidden p-2 relative w-11 h-11 flex items-center justify-center text-navy touch-target"
+              className="xl:hidden p-2 relative w-11 h-11 flex items-center justify-center text-navy touch-target"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              aria-label="Apri menu"
+              aria-label={isMobileMenuOpen ? "Chiudi menu" : "Apri menu"}
               aria-expanded={isMobileMenuOpen}
             >
               <span className={`absolute w-6 h-0.5 bg-current ${isMobileMenuOpen ? "rotate-45" : "-translate-y-2"}`} />
@@ -95,7 +97,7 @@ const TDHeader = ({ onOpenContact }: TDHeaderProps) => {
           </div>
 
           {isMobileMenuOpen && (
-            <nav className="lg:hidden py-4 border-t border-border bg-white">
+            <nav className="xl:hidden max-h-[calc(100dvh-4rem)] overflow-y-auto py-4 border-t border-border bg-white">
               <div className="flex flex-col gap-1">
                 {navItems.map((item) => (
                   <NavLink

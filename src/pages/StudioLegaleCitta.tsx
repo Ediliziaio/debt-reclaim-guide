@@ -1,3 +1,7 @@
+import { cityImage } from "@/data/cityImages";
+import {CityHero,Nearby} from "@/components/CityViews";
+import regions from "@/data/territori.json";
+import { CityCase, Municipalities, MetroIndex } from "./Territori";
 import { useState } from "react";
 import { Link, useLocation, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
@@ -39,8 +43,9 @@ const SERVICES = [
   { title: "Contenzioso tributario", desc: "Ricorsi contro accertamenti e cartelle davanti alla Corte di Giustizia Tributaria.", to: "/risorse/contenzioso-tributario-riforma" },
 ];
 
-const buildSchemas = (city: City) => {
+const buildSchemas = (city: City, image?: ReturnType<typeof cityImage>) => {
   const url = `${SITE}/studio-legale-${city.slug}`;
+  const region = regions.find(r => r.name === city.region);
   const telephone = [PHONE_MAIN, PHONE_MOBILE];
 
   const legalService = {
@@ -50,7 +55,7 @@ const buildSchemas = (city: City) => {
     "name": `Tutela Debito — Studio legale a ${city.name}`,
     "alternateName": "Studio Legale Avv. Armando Rossi",
     "url": url,
-    "image": `${SITE}/og-image.png`,
+    "image": image ?? `${SITE}/og-image.png`,
     "logo": `${SITE}/logo-tutela-debito.png`,
     "description": `Studio legale a ${city.name} specializzato in esdebitazione, sovraindebitamento, crisi d'impresa e contenzioso tributario.`,
     "priceRange": "€€",
@@ -102,7 +107,9 @@ const buildSchemas = (city: City) => {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE}/` },
-      { "@type": "ListItem", "position": 2, "name": `Studio legale ${city.name}`, "item": url },
+      { "@type": "ListItem", "position": 2, "name": "Territori", "item": SITE + "/territori" },
+      ...(region ? [{ "@type": "ListItem", "position": 3, "name": region.name, "item": SITE + region.path }] : []),
+      { "@type": "ListItem", "position": region ? 4 : 3, "name": `Studio legale ${city.name}`, "item": url },
     ],
   };
 
@@ -133,6 +140,9 @@ const StudioLegaleCitta = () => {
   const slug = slugFromPath(pathname);
   if (!slug) return <Navigate to="/contatti" replace />;
   const city = CITIES[slug];
+  const region = regions.find(r => r.name === city.region);
+  const localCase = region?.cities.find(c => c.name === city.name);
+  const image = localCase ? cityImage(SITE,localCase) : undefined;
 
   const url = `${SITE}/studio-legale-${city.slug}`;
   const title = `Studio legale debiti a ${city.name} | Tutela Debito`;
@@ -146,7 +156,7 @@ const StudioLegaleCitta = () => {
         description={description}
         keywords={`studio legale ${city.name}, avvocato debiti ${city.name}, esdebitazione ${city.name}, sovraindebitamento ${city.name}, cartella esattoriale ${city.name}, pignoramento ${city.name}, crisi d'impresa ${city.name}, avvocato ${city.name}`}
         canonical={url}
-        jsonLd={buildSchemas(city)}
+        image={image?.contentUrl} jsonLd={buildSchemas(city,image)}
       />
 
       <div className="min-h-screen bg-background flex flex-col">
@@ -154,13 +164,13 @@ const StudioLegaleCitta = () => {
 
         <main className="flex-1">
           {/* Hero */}
-          <section className="relative bg-navy text-white overflow-hidden border-b border-white/10 py-14 lg:py-20">
-            <div className="absolute top-0 right-0 w-72 h-72 rounded-full bg-gold/10 blur-3xl pointer-events-none" aria-hidden="true" />
-            <div className="container mx-auto px-4 relative">
-              <nav aria-label="breadcrumb" className="text-sm text-white/60 mb-5">
+          <CityHero key={city.slug} place={localCase}><nav aria-label="breadcrumb" className="text-sm text-white/90 mb-5">
                 <Link to="/" className="hover:text-gold">Home</Link>
                 <span className="mx-2">/</span>
-                <span className="text-white/90">Studio legale {city.name}</span>
+                <Link to="/territori" className="hover:text-gold">Territori</Link>
+                <span className="mx-2">/</span>
+                {region && <><Link to={region.path} className="hover:text-gold">{region.name}</Link><span className="mx-2">/</span></>}
+                <span aria-current="page">{city.name}</span>
               </nav>
               <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-gold/15 text-gold rounded-full text-xs font-bold uppercase tracking-wider mb-5 border border-gold/30">
                 <MapPin className="w-3.5 h-3.5" /> {city.name} · {city.region}
@@ -168,24 +178,27 @@ const StudioLegaleCitta = () => {
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-5 max-w-3xl">
                 Studio legale a {city.name} per debiti, esdebitazione e crisi d'impresa
               </h1>
-              <p className="text-lg text-white/80 leading-relaxed max-w-2xl mb-8">{city.intro}</p>
-              <div className="flex flex-col sm:flex-row gap-3">
+              <p className="text-lg text-white/80 leading-relaxed max-w-2xl mb-8">{localCase?.scenario} <span className="mt-2 block text-base">Primo colloquio in sede a {city.name} o a distanza.</span></p>
+              <div className="flex flex-wrap gap-3">
                 <Button onClick={openContact} className="bg-gold hover:bg-gold-dark text-navy font-bold">
                   Richiedi la diagnosi gratuita <ArrowRight className="ml-2 w-4 h-4" />
                 </Button>
-                <a href={`tel:${PHONE_MAIN.replace(/[^+\d]/g, "")}`}>
-                  <Button variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-navy font-semibold w-full sm:w-auto">
-                    <Phone className="mr-2 w-4 h-4" /> {PHONE_MAIN.replace("+39-", "")}
-                  </Button>
-                </a>
-              </div>
-            </div>
-          </section>
-
+                <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-navy font-semibold"><a href={`tel:${PHONE_MAIN.replace(/[^+\d]/g, "")}`}><Phone className="mr-2 w-4 h-4" /> {PHONE_MAIN.replace("+39-", "")}
+                  </a></Button></div></CityHero>
           <div className="container mx-auto px-4 py-12 lg:py-16">
             <div className="grid lg:grid-cols-[1fr_340px] gap-10 max-w-6xl mx-auto">
               {/* Main */}
               <div className="min-w-0 space-y-12" data-speakable="intro">
+                {region && localCase && <><CityCase region={region} city={localCase} /><Municipalities region={region} city={localCase}/></>}
+                {city.slug === "torino" && (
+                  <section className="rounded-xl bg-muted p-6 space-y-4">
+                    <h2 className="text-2xl font-bold text-navy">Dalla cintura torinese allo studio</h2>
+                    <p>Puoi scegliere un incontro in sede o una videochiamata. Se in famiglia ci sono più finanziamenti, prepara un elenco separato per ciascun intestatario. Segna a parte le rate per cui hai firmato come garante.</p>
+                    <Link className="block font-semibold underline" to="/risorse/elenco-debiti-documenti-colloquio">Come preparare il prospetto dei debiti</Link>
+                    <MetroIndex province="Torino" includeCapital={false}/>
+                  </section>
+                )}
+                {city.slug==="napoli" && <MetroIndex province="Napoli" includeCapital={false}/> }
                 {/* Servizi */}
                 <section>
                   <h2 className="text-2xl md:text-3xl font-bold text-navy mb-6 flex items-center gap-2">
@@ -367,6 +380,7 @@ const StudioLegaleCitta = () => {
               </aside>
             </div>
           </div>
+        {localCase && <div className="max-w-6xl px-5 mx-auto pb-10"><Nearby city={localCase}/></div>}
         </main>
 
         <TDFooter />

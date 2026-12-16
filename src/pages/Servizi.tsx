@@ -121,10 +121,10 @@ const Servizi = () => {
   const location = useLocation();
 
   useEffect(() => {
-    if (location.hash) {
-      const el = document.querySelector(location.hash);
-      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 100);
-    }
+    const section = document.getElementById(location.hash.slice(1));
+    if (!section) return;
+    const frame = requestAnimationFrame(() => section.scrollIntoView({ behavior: "instant" }));
+    return () => cancelAnimationFrame(frame);
   }, [location]);
 
   return (

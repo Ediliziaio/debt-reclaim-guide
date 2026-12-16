@@ -10,7 +10,7 @@
 // Entrambi sono rigenerati dalle stesse fonti del sito, quindi non possono
 // raccontare una versione diversa da quella pubblicata.
 
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { loadArticles, loadArticleContent, loadCategoryHubs, loadGlossary } from "./load-article-data.mjs";
@@ -97,7 +97,23 @@ const footer = `
 - Sitemap: ${BASE}/sitemap.xml
 `;
 
-writeFileSync(join(root, "public/llms.txt"), `${header}${guideSections}${footer}`, "utf-8");
+const regions = JSON.parse(readFileSync(join(root, "src/data/territori.json"), "utf8"));
+// Keep the full municipal data and photo credits out of the article bundle.
+const casesByGuide = {};
+for (const region of regions) {
+  for (const { guide, name, path, title } of region.cities) {
+    (casesByGuide[guide] ??= []).push({ name, path, title });
+  }
+}
+writeFileSync(join(root, "src/data/casesByGuide.json"), JSON.stringify(casesByGuide, null, 2) + "\n", "utf-8");
+
+const areas = ["", "## Assistenza sul territorio", "", `[Cerca per Comune](${BASE}/territori)`];
+for (const region of regions) {
+  areas.push("", `### [${region.name}](${BASE}${region.path})`, "");
+  for (const city of region.cities) areas.push(`- [${city.name}](${BASE}${city.path}) — ${city.title}. ${city.scenario}`);
+}
+areas.push("");
+writeFileSync(join(root, "public/llms.txt"), `${header}${guideSections}${areas.join("\n")}${footer}`, "utf-8");
 
 // ----------------------------------------------------------- llms-full.txt --
 
