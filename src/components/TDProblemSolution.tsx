@@ -62,7 +62,7 @@ const TDProblemSolution = () => {
           </div>
 
           {/* Image */}
-          <div className="hidden lg:block">
+          <div className="w-full max-lg:aspect-[2/1] max-lg:max-w-xl max-lg:mx-auto">
             <img
               src={authorityImg}
               alt="Analisi documentale"

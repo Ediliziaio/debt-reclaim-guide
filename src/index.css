@@ -602,14 +602,19 @@
 .justice-photo img { width: 100%; height: 100%; object-fit: cover; }
 .justice-photo svg { position: absolute; width: 110%; height: 112%; left: -5%; bottom: -1%; color: #ae7f24; }
 .ink-line { position: absolute; width: 100%; height: .27em; left: 0; bottom: -.14em; color: #dda72a; }
-@media (max-width: 1023px) {
-  .justice-photo { position: absolute; inset: 0 0 auto auto; width: 80%; height: 23rem; margin: 0; z-index: -1; }
-  .justice-photo picture {
-    border-radius: 0;
-    mask-image: linear-gradient(to right, transparent, #0005), linear-gradient(#000 12%, transparent 92%);
-    mask-composite: intersect;
+@media (max-width: 767px) {
+  .justice-layout > :first-child { display: contents; }
+  .justice-layout > :first-child > :nth-child(n + 3) { order: 2; }
+  .justice-photo {
+    order: 1;
+    margin: 1.75rem 4% 0;
+    height: clamp(165px, 51vw, 280px);
+    aspect-ratio: auto;
   }
-  .justice-photo svg { display: none; }
+  .justice-photo img { object-position: center 22%; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .justice-photo { aspect-ratio: 1 / 1; margin: 0 3%; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .justice-photo img { animation: photo-arrival 3.5s ease-out; }

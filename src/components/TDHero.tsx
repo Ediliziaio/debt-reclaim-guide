@@ -13,7 +13,7 @@ export default function TDHero({ onOpenContact }: { onOpenContact: () => void })
   return (
     <section className="justice-scene text-navy">
       <div className="container mx-auto px-5 py-8 md:py-14">
-        <div className="grid items-center lg:grid-cols-[1.3fr_1fr] lg:gap-10">
+        <div className="justice-layout grid items-center md:grid-cols-[1.2fr_1fr] md:gap-6 lg:grid-cols-[1.3fr_1fr] lg:gap-10">
           <div>
             <p className="flex gap-3 items-center text-xs uppercase tracking-[.14em] font-bold">
               <span className="gold-stroke h-0.5 w-9 bg-gold-dark" /> Assistenza in tutta Italia
@@ -56,10 +56,6 @@ export default function TDHero({ onOpenContact }: { onOpenContact: () => void })
           </div>
           <div className="justice-photo" aria-hidden>
             <picture>
-              <source
-                media="(max-width: 1023px)"
-                srcSet="/covers/elenco-debiti-documenti-colloquio-600.webp"
-              />
               <img src={heroImage} alt="" {...{ fetchpriority: "high" }} />
             </picture>
             <svg viewBox="0 0 500 420" preserveAspectRatio="none" fill="none" stroke="currentColor">

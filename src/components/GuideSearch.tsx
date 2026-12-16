@@ -121,7 +121,7 @@ export default function GuideSearch() {
             >
               <img
                 src={"/covers/" + a.slug + "-600.webp"}
-                className="hidden sm:block w-24 aspect-[40/21] rounded-md object-cover shrink-0"
+                className="w-14 sm:w-24 aspect-square sm:aspect-[40/21] rounded-md object-cover shrink-0"
                 loading="lazy"
                 alt=""
               />

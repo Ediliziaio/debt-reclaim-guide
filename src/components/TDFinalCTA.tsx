@@ -53,13 +53,13 @@ const TDFinalCTA = ({ onOpenContact }: TDFinalCTAProps) => {
             </p>
           </div>
 
-          <div className="hidden lg:block">
+          <div className="w-full max-lg:aspect-[2/1] max-lg:max-w-xl max-lg:mx-auto">
             <img
               src={handshakeImg}
               alt="Consulenza professionale"
               loading="lazy"
               decoding="async"
-              className="rounded-2xl w-full aspect-[4/3] object-cover shadow-soft"
+              className="rounded-2xl w-full max-lg:h-full lg:aspect-[4/3] object-cover shadow-soft"
             />
           </div>
         </div>
