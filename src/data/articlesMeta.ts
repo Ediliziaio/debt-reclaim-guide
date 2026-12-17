@@ -5,6 +5,46 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "sollecito-fattura-gia-pagata-verifica",
+    "title": "Sollecito per una fattura già pagata: come verificare il pagamento",
+    "excerpt": "Ricevuto un sollecito per una fattura che risulta pagata? Confronta fattura, movimento bancario e saldo richiesto per capire quale dato manca.",
+    "category": "Privati",
+    "date": "2026-12-17",
+    "updatedISO": "2026-12-17",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/sollecito-fattura-gia-pagata-verifica.webp",
+    "intro": "Un sollecito può arrivare anche quando hai già disposto un bonifico. Per capire se la richiesta riguarda un movimento non trovato, un versamento assegnato a un’altra fattura o una voce distinta, parti dagli identificativi dei documenti.",
+    "keywords": [
+      "sollecito fattura già pagata",
+      "verificare pagamento fattura",
+      "ricevuta bonifico e quietanza"
+    ],
+    "answer": "Per verificare un sollecito su una fattura che ritieni già pagata, confronta numero e anno della fattura, movimento bancario effettivo e prospetto del creditore. Controlla se coincidono beneficiario, importo e riferimento. Se il movimento risulta eseguito ma resta aperta la fattura, chiedi il dettaglio del saldo e a quale fattura sia stato attribuito il pagamento.",
+    "takeaways": [
+      "Un ordine di bonifico non dimostra da solo l’arrivo del denaro.",
+      "La quietanza si distingue dalla ricevuta dell’intermediario bancario.",
+      "Con più fatture, verifica a quale voce è stato attribuito il movimento.",
+      "Tieni separate la fattura e le altre voci del sollecito."
+    ],
+    "entities": [
+      "Sollecito di pagamento",
+      "Bonifico",
+      "Quietanza",
+      "Imputazione del pagamento"
+    ],
+    "laws": [
+      "Codice civile, articolo 1193",
+      "Codice civile, articolo 1195",
+      "Codice civile, articolo 1199"
+    ],
+    "related": [
+      "nuovo-iban-sollecito-verifica-beneficiario",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "nuovo-iban-sollecito-verifica-beneficiario",
     "title": "Nuovo IBAN in un sollecito di pagamento: cosa verificare prima del bonifico",
     "excerpt": "Un IBAN corrispondente al nome non prova il diritto a incassare. Come confrontare sollecito, contratto e dati del beneficiario prima del bonifico.",
