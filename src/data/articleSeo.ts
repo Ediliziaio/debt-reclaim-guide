@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "sollecito-fattura-gia-pagata-verifica": {"seoTitle": "Fattura già pagata? Come verificare il sollecito", "metaDescription": "Hai ricevuto un sollecito per una fattura già pagata? Verifica il bonifico, distingui ricevuta e quietanza e controlla a quale fattura è attribuito."},
   "elenco-debiti-documenti-colloquio": {
     "seoTitle": "Elenco dei debiti: come prepararlo per un colloquio",
     "metaDescription": "Come ricostruire l’elenco dei debiti prima di un colloquio: organizza contratti e avvisi, separa saldi e rate ed evita di contare due volte gli importi."
