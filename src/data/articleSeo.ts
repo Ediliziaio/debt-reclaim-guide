@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "stesso-debito-cessione-credito-incarico-recupero": {"seoTitle": "Due richieste per lo stesso debito: cessione o incarico?", "metaDescription": "Testo generato con IA. Due soggetti chiedono lo stesso debito? Verifica riferimenti, ruolo del mittente e differenza tra cessione e incarico di recupero."},
   "sollecito-fattura-gia-pagata-verifica": {"seoTitle": "Fattura già pagata? Come verificare il sollecito", "metaDescription": "Hai ricevuto un sollecito per una fattura già pagata? Verifica il bonifico, distingui ricevuta e quietanza e controlla a quale fattura è attribuito."},
   "elenco-debiti-documenti-colloquio": {
     "seoTitle": "Elenco dei debiti: come prepararlo per un colloquio",

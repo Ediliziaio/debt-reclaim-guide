@@ -5,6 +5,48 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "stesso-debito-cessione-credito-incarico-recupero",
+    "title": "Due richieste per lo stesso debito: è una cessione o un incarico di recupero?",
+    "excerpt": "Testo generato con IA. Due soggetti scrivono per la stessa posizione? Come distinguere una cessione del credito da un incarico di recupero.",
+    "category": "Privati",
+    "date": "2026-12-18",
+    "updatedISO": "2026-12-18",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/stesso-debito-cessione-credito-incarico-recupero.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Due mittenti possono parlare dello stesso debito senza avere lo stesso ruolo. Confronta chi si dichiara titolare, chi scrive per conto di altri e quali documenti collegano la richiesta alla tua posizione.",
+    "keywords": [
+      "due richieste stesso debito",
+      "cessione credito o incarico recupero",
+      "chi è il creditore dopo la cessione"
+    ],
+    "answer": "Per distinguere una cessione del credito da un incarico di recupero, allinea i riferimenti del debito e annota per ogni lettera chi si dichiara creditore, chi scrive e chi viene indicato per l’incasso. Cerca il collegamento tra il ruolo dichiarato e la posizione specifica. Una nuova intestazione o un importo identico non bastano a dimostrare il trasferimento.",
+    "takeaways": [
+      "Una società di recupero può scrivere senza essere diventata titolare del credito.",
+      "La stessa posizione può avere riferimenti diversi nei sistemi dei due mittenti.",
+      "L’eventuale trasferimento e il saldo richiesto sono verifiche distinte.",
+      "Chiedere chiarimenti non va considerato da solo una sospensione dei termini di un atto formale."
+    ],
+    "entities": [
+      "Cessione del credito",
+      "Incarico di recupero",
+      "Cedente",
+      "Cessionario",
+      "Destinatario del pagamento"
+    ],
+    "laws": [
+      "Codice civile, articolo 1260",
+      "Codice civile, articolo 1264",
+      "Codice civile, articolo 1188"
+    ],
+    "related": [
+      "nuovo-iban-sollecito-verifica-beneficiario",
+      "sollecito-fattura-gia-pagata-verifica",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "sollecito-fattura-gia-pagata-verifica",
     "title": "Sollecito per una fattura già pagata: come verificare il pagamento",
     "excerpt": "Ricevuto un sollecito per una fattura che risulta pagata? Confronta fattura, movimento bancario e saldo richiesto per capire quale dato manca.",
