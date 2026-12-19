@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "pagamento-parziale-debito-capitale-residuo": {"seoTitle":"Pagamento parziale del debito e capitale residuo","metaDescription":"Testo generato con IA. Perché il capitale residuo scende meno del pagamento? Leggi il riparto tra interessi e capitale con un esempio di verifica."},
   "stesso-debito-cessione-credito-incarico-recupero": {"seoTitle": "Due richieste per lo stesso debito: cessione o incarico?", "metaDescription": "Testo generato con IA. Due soggetti chiedono lo stesso debito? Verifica riferimenti, ruolo del mittente e differenza tra cessione e incarico di recupero."},
   "sollecito-fattura-gia-pagata-verifica": {"seoTitle": "Fattura già pagata? Come verificare il sollecito", "metaDescription": "Hai ricevuto un sollecito per una fattura già pagata? Verifica il bonifico, distingui ricevuta e quietanza e controlla a quale fattura è attribuito."},
   "elenco-debiti-documenti-colloquio": {

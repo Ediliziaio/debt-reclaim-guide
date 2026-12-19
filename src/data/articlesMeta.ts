@@ -5,6 +5,48 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "pagamento-parziale-debito-capitale-residuo",
+    "title": "Pagamento parziale di un debito: perché il capitale residuo scende meno del versamento?",
+    "excerpt": "Testo generato con IA. Come leggere il pagamento parziale di un debito, distinguere capitale e interessi e verificare il saldo nel prospetto.",
+    "category": "Privati",
+    "date": "2026-12-19",
+    "updatedISO": "2026-12-19",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/pagamento-parziale-debito-capitale-residuo.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Un pagamento di 300 euro può risultare interamente registrato mentre il capitale scende di meno. Per capire la differenza, confronta il riparto del movimento e il capitale residuo riferito alla stessa posizione.",
+    "keywords": [
+      "pagamento parziale debito capitale residuo",
+      "imputazione pagamento capitale interessi",
+      "perché il capitale residuo scende meno del versamento"
+    ],
+    "answer": "Con un pagamento parziale, l’intero importo può risultare incassato senza finire interamente a riduzione del capitale. Il prospetto deve distinguere tra importo del movimento, quote attribuite alle singole voci e capitale dopo la registrazione. Confronta la stessa posizione e le date dei documenti; se il riparto non è esposto, non ricavare le spese o gli interessi per semplice differenza.",
+    "takeaways": [
+      "Capitale residuo e totale dovuto non sono necessariamente la stessa colonna.",
+      "L’articolo 1194 disciplina l’imputazione agli interessi, ma non prova che una singola voce richiesta sia dovuta.",
+      "Una registrazione dell’incasso non spiega da sola come sia stato attribuito.",
+      "Nel confronto documentale separa l’importo non esposto dallo zero indicato."
+    ],
+    "entities": [
+      "Imputazione del pagamento",
+      "Capitale residuo",
+      "Interessi",
+      "Quietanza",
+      "Pagamento parziale"
+    ],
+    "laws": [
+      "Codice civile, articolo 1194",
+      "Codice civile, articolo 1193",
+      "Codice civile, articolo 1199"
+    ],
+    "related": [
+      "sollecito-fattura-gia-pagata-verifica",
+      "elenco-debiti-documenti-colloquio",
+      "stesso-debito-cessione-credito-incarico-recupero"
+    ]
+  },
+  {
     "slug": "stesso-debito-cessione-credito-incarico-recupero",
     "title": "Due richieste per lo stesso debito: è una cessione o un incarico di recupero?",
     "excerpt": "Testo generato con IA. Due soggetti scrivono per la stessa posizione? Come distinguere una cessione del credito da un incarico di recupero.",
