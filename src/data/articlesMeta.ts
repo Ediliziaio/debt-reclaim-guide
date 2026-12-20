@@ -5,6 +5,43 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "ripresa-rate-mutuo-dopo-sospensione",
+    "title": "Ripresa delle rate del mutuo dopo la sospensione: come leggere il nuovo piano",
+    "excerpt": "Testo generato con IA. Come verificare la prima scadenza, la rata ordinaria e la quota legata alla sospensione del mutuo.",
+    "category": "Privati",
+    "date": "2026-12-20",
+    "updatedISO": "2026-12-20",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/ripresa-rate-mutuo-dopo-sospensione.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Alla ripresa del mutuo, una rata ordinaria invariata non significa che l’addebito sarà uguale a quello di prima. Ecco come distinguere il nuovo calendario da eventuali importi legati alla sospensione, senza confondere le condizioni del Fondo Gasparrini con altre misure.",
+    "keywords": [
+      "ripresa rate mutuo dopo sospensione",
+      "nuovo piano mutuo dopo sospensione",
+      "prima rata dopo sospensione mutuo"
+    ],
+    "answer": "Dopo una sospensione già concessa, confronta la comunicazione di fine pausa e il nuovo piano del mutuo. Individua la prima rata ordinaria, verifica se l’addebito comprende una quota per gli interessi della sospensione e controlla la nuova scadenza finale. Se il mutuo è rientrato nel Fondo Gasparrini, la copertura del Fondo non equivale al dimezzamento della rata.",
+    "takeaways": [
+      "La prima scadenza ordinaria e la data di addebito possono essere informazioni diverse.",
+      "Il Fondo Gasparrini copre il 50% degli interessi compensativi maturati sul debito residuo durante la sospensione, non metà della rata.",
+      "Una voce non riportata non equivale a zero: chiedi il dettaglio del movimento.",
+      "Conserva i due piani e la conferma della pausa per capire da quale documento nasce ogni cifra."
+    ],
+    "entities": [
+      "Fondo Gasparrini",
+      "Sospensione del mutuo prima casa",
+      "Piano di ammortamento",
+      "Interessi compensativi",
+      "Rata ordinaria"
+    ],
+    "related": [
+      "mutuo-non-pagato-cosa-fare",
+      "elenco-debiti-documenti-colloquio",
+      "pagamento-parziale-debito-capitale-residuo"
+    ]
+  },
+  {
     "slug": "pagamento-parziale-debito-capitale-residuo",
     "title": "Pagamento parziale di un debito: perché il capitale residuo scende meno del versamento?",
     "excerpt": "Testo generato con IA. Come leggere il pagamento parziale di un debito, distinguere capitale e interessi e verificare il saldo nel prospetto.",
