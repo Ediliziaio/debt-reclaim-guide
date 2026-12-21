@@ -5,6 +5,46 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "quietanza-saldo-stralcio-ultima-rata",
+    "title": "Saldo e stralcio: come verificare la quietanza dopo l’ultima rata",
+    "excerpt": "Testo generato con IA. Hai pagato l’ultima rata del saldo e stralcio? Confronta accordo, ricevute e quietanza per capire che cosa è stato confermato.",
+    "category": "Privati",
+    "date": "2026-12-21",
+    "updatedISO": "2026-12-21",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/quietanza-saldo-stralcio-ultima-rata.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Dopo l’ultimo bonifico di un saldo e stralcio, una conferma d’incasso non spiega sempre quale posizione è chiusa. Ecco come confrontare l’accordo, i movimenti e il riscontro del creditore.",
+    "keywords": [
+      "quietanza saldo e stralcio",
+      "quietanza dopo ultima rata saldo e stralcio",
+      "conferma chiusura posizione saldo e stralcio"
+    ],
+    "answer": "Dopo l’ultima rata del saldo e stralcio, confronta l’accordo accettato, le prove dei versamenti e la risposta finale del creditore. Cerca il numero della pratica, il richiamo all’accordo e una conferma su eventuali importi residui. Se il documento attesta soltanto l’ultimo pagamento, chiedi che venga precisato a quale posizione si riferisce e che cosa risulta ancora da pagare in base all’accordo.",
+    "takeaways": [
+      "Tieni separati accordo accettato, contabili e quietanza.",
+      "Una conferma dell’ultimo incasso non dice sempre a quale posizione si riferisca.",
+      "Riconcilia le rate con l’importo concordato, non con il debito originario.",
+      "Non dare per aggiornate garanzie o segnalazioni sulla base del solo pagamento."
+    ],
+    "entities": [
+      "Saldo e stralcio",
+      "Quietanza",
+      "Ultima rata",
+      "Accordo transattivo"
+    ],
+    "laws": [
+      "Art. 1199 c.c.",
+      "Art. 1965 c.c."
+    ],
+    "related": [
+      "saldo-e-stralcio-debiti",
+      "pagamento-parziale-debito-capitale-residuo",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "ripresa-rate-mutuo-dopo-sospensione",
     "title": "Ripresa delle rate del mutuo dopo la sospensione: come leggere il nuovo piano",
     "excerpt": "Testo generato con IA. Come verificare la prima scadenza, la rata ordinaria e la quota legata alla sospensione del mutuo.",
