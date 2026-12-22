@@ -5,6 +5,48 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "rata-mutuo-variabile-aumentata-documenti",
+    "title": "Mutuo a tasso variabile: quale documento controllare se aumenta la rata?",
+    "excerpt": "Testo generato con IA. Se la rata del mutuo aumenta, verifica parametro, data di rilevazione, spread e importo addebitato prima di chiedere chiarimenti.",
+    "category": "Privati",
+    "date": "2026-12-22",
+    "updatedISO": "2026-12-22",
+    "readTime": "12 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/rata-mutuo-variabile-aumentata-documenti.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Come distinguere l’aggiornamento ordinario del tasso, la sostituzione dell’indice e una voce di costo ancora da spiegare.",
+    "keywords": [
+      "rata mutuo variabile aumentata come controllare",
+      "parametro indicizzazione data rilevazione mutuo",
+      "spread mutuo tasso variabile"
+    ],
+    "answer": "Se aumenta la rata di un mutuo a tasso variabile, confronta il contratto con il documento di calcolo della rata. Verifica quale indice è previsto, quando viene rilevato, lo spread, il TAN applicato e le eventuali spese. Una normale oscillazione dell’indice non equivale a una sua modifica sostanziale o cessazione; per quest’ultima cerca la comunicazione specifica.",
+    "takeaways": [
+      "Confronta il valore dell’indice nel periodo previsto dal contratto, non la quotazione di oggi.",
+      "Una comunicazione sulla sostituzione del parametro non coincide con ogni ricalcolo ordinario.",
+      "Distingui quota capitale, interessi e altre voci dell’addebito.",
+      "Se manca un dato, chiedi un dettaglio scritto; una richiesta non sospende automaticamente il pagamento."
+    ],
+    "entities": [
+      "Mutuo a tasso variabile",
+      "Indice di riferimento",
+      "Spread",
+      "TAN",
+      "Ammortamento",
+      "PIES"
+    ],
+    "laws": [
+      "Art. 118-bis TUB",
+      "Banca d’Italia, Trasparenza, Sezione VI-bis §7"
+    ],
+    "related": [
+      "ripresa-rate-mutuo-dopo-sospensione",
+      "mutuo-non-pagato-cosa-fare",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "quietanza-saldo-stralcio-ultima-rata",
     "title": "Saldo e stralcio: come verificare la quietanza dopo l’ultima rata",
     "excerpt": "Testo generato con IA. Hai pagato l’ultima rata del saldo e stralcio? Confronta accordo, ricevute e quietanza per capire che cosa è stato confermato.",
