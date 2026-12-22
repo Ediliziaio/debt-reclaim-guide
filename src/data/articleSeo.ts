@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "rata-mutuo-variabile-aumentata-documenti": {"seoTitle": "Rata mutuo variabile aumentata: cosa controllare", "metaDescription": "Testo generato con IA. Rata del mutuo variabile aumentata? Verifica indice, data, spread, TAN e addebito. Distingui ricalcolo e sostituzione del parametro."},
   "quietanza-saldo-stralcio-ultima-rata": {"seoTitle":"Quietanza saldo e stralcio: verifica dopo l’ultima rata","metaDescription":"Testo generato con IA. Dopo l’ultima rata del saldo e stralcio, confronta accordo, quietanza e pagamenti. Verifica pratica, importo e residuo."},
   "ripresa-rate-mutuo-dopo-sospensione": {"seoTitle": "Ripresa rate mutuo dopo la sospensione: cosa controllare", "metaDescription": "Testo generato con IA. Verifica prima rata, interessi della sospensione e nuova scadenza del mutuo. Con esempio numerico e fonti Consap e Banca d’Italia."},
   "pagamento-parziale-debito-capitale-residuo": {"seoTitle":"Pagamento parziale del debito e capitale residuo","metaDescription":"Testo generato con IA. Perché il capitale residuo scende meno del pagamento? Leggi il riparto tra interessi e capitale con un esempio di verifica."},
