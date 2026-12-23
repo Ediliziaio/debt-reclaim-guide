@@ -5,6 +5,46 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "conteggio-estintivo-prestito-verifica",
+    "title": "Estinzione anticipata di un prestito: come leggere il conteggio estintivo",
+    "excerpt": "Testo generato con IA. Leggi il conteggio estintivo del prestito: capitale residuo, rate, costi e data di validità. Esempio di confronto e verifiche.",
+    "category": "Privati",
+    "date": "2026-12-23",
+    "updatedISO": "2026-12-23",
+    "readTime": "12 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/conteggio-estintivo-prestito-verifica.webp",
+    "intro": "Testo di questa guida generato con intelligenza artificiale. Come confrontare le voci del conteggio di chiusura del prestito, i pagamenti e la riduzione dei costi senza conteggiarli due volte.",
+    "keywords": [
+      "conteggio estintivo prestito",
+      "estinzione anticipata prestito capitale residuo",
+      "come leggere conteggio estintivo"
+    ],
+    "answer": "Il conteggio estintivo di un prestito indica la somma necessaria per chiudere il finanziamento alla data considerata. Verifica capitale residuo, pagamenti già contabilizzati, interessi, riduzioni di costo ed eventuali oneri. Confronta il prospetto con il contratto e il piano di rimborso aggiornato; un importo riferito a un'altra data potrebbe non essere più valido.",
+    "takeaways": [
+      "La somma delle rate future non coincide necessariamente con il capitale residuo.",
+      "Allinea data di riferimento, ultima rata contabilizzata e data prevista per l'estinzione.",
+      "Chiarisci il metodo di riduzione dei costi e il regime applicabile al contratto.",
+      "Un conteggio ricevuto non dimostra che il rapporto sia già estinto."
+    ],
+    "entities": [
+      "Conteggio estintivo",
+      "Credito ai consumatori",
+      "Capitale residuo",
+      "Rimborso anticipato"
+    ],
+    "laws": [
+      "Art. 125-sexies TUB",
+      "D.Lgs. 212/2025, art. 6"
+    ],
+    "related": [
+      "pagamento-parziale-debito-capitale-residuo",
+      "elenco-debiti-documenti-colloquio",
+      "nuovo-iban-sollecito-verifica-beneficiario"
+    ]
+  },
+  {
     "slug": "rata-mutuo-variabile-aumentata-documenti",
     "title": "Mutuo a tasso variabile: quale documento controllare se aumenta la rata?",
     "excerpt": "Testo generato con IA. Se la rata del mutuo aumenta, verifica parametro, data di rilevazione, spread e importo addebitato prima di chiedere chiarimenti.",
