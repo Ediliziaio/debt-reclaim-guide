@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "conteggio-estintivo-prestito-verifica": {"seoTitle": "Conteggio estintivo prestito: come leggerlo", "metaDescription": "Testo generato con IA. Verifica capitale residuo, rate, riduzioni e oneri nel conteggio estintivo del prestito. Esempio e confronto dei documenti."},
   "rata-mutuo-variabile-aumentata-documenti": {"seoTitle": "Rata mutuo variabile aumentata: cosa controllare", "metaDescription": "Testo generato con IA. Rata del mutuo variabile aumentata? Verifica indice, data, spread, TAN e addebito. Distingui ricalcolo e sostituzione del parametro."},
   "quietanza-saldo-stralcio-ultima-rata": {"seoTitle":"Quietanza saldo e stralcio: verifica dopo l’ultima rata","metaDescription":"Testo generato con IA. Dopo l’ultima rata del saldo e stralcio, confronta accordo, quietanza e pagamenti. Verifica pratica, importo e residuo."},
   "ripresa-rate-mutuo-dopo-sospensione": {"seoTitle": "Ripresa rate mutuo dopo la sospensione: cosa controllare", "metaDescription": "Testo generato con IA. Verifica prima rata, interessi della sospensione e nuova scadenza del mutuo. Con esempio numerico e fonti Consap e Banca d’Italia."},
