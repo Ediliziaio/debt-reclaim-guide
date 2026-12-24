@@ -9,6 +9,7 @@ import Footer from "@/components/TDFooter";
 import Contact from "@/components/TDContactModal";
 import { articlesMeta } from "@/data/articlesMeta";
 import regions from "@/data/territori.json";
+import cittaIndicizzabili from "@/data/cittaIndicizzabili.json";
 import NotFound from "./NotFound";
 
 const site = "https://www.tuteladebito.it";
@@ -311,6 +312,10 @@ export default function Territori() {
   if (region) crumbs.push(region);
   if (city) crumbs.push(city);
   const canonical = site + path;
+  // Le schede città hanno poche righe proprie e Google non le mostrava: restano
+  // online e collegate, ma si indicizzano solo quelle in cittaIndicizzabili.json
+  // (lo stesso elenco decide la sitemap). Per riaprirne una, prima un testo locale.
+  const soloConsultazione = !!city && !(cittaIndicizzabili as string[]).includes(city.path);
   const schema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -327,6 +332,7 @@ export default function Territori() {
         title={heading + " | " + label}
         description={description}
         canonical={canonical}
+        robots={soloConsultazione ? "noindex, follow" : undefined}
         image={image?.contentUrl}
         jsonLd={[
           schema,

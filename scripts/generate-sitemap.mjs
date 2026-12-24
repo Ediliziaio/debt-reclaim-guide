@@ -91,8 +91,9 @@ for (const region of regions) {
   }
   cityImages.set(region.path, cityImages.get(region.cities[0].path));
 }
-const territories = ["/territori", ...regions.flatMap(r => [r.path, ...r.cities.map(c => c.path)])]
-  .filter(path => path.startsWith("/territori"));
+// Le altre città hanno noindex (vedi src/pages/Territori.tsx): in sitemap ci sta solo ciò che si indicizza.
+const cittaIndicizzabili = JSON.parse(readFileSync(join(root, "src/data/cittaIndicizzabili.json"), "utf8"));
+const territories = ["/territori", ...regions.map(r => r.path), ...cittaIndicizzabili];
 const localDate = gitDate("src/pages/Territori.tsx", "src/data/territori.json");
 const staticPages = [
   ...territories.map(path => [path, "monthly", "0.7", "2026-12-16"]),
