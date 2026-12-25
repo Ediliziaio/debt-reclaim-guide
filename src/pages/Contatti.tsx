@@ -18,7 +18,7 @@ const Contatti = () => {
   return (
     <>
       <SEO
-        title="Contatti | Tutela Debito — Napoli e Torino"
+        title="Tutela Debito a Napoli e Torino | Contatti e primo colloquio"
         description="Contatta Tutela Debito per una diagnosi riservata della tua posizione. Telefono, email, WhatsApp o modulo di contatto. Sedi a Napoli e Torino."
         keywords="contatti studio legale debiti, avvocato esdebitazione contatti, Napoli Torino"
         robots="index, follow, max-image-preview:large"
@@ -104,8 +104,10 @@ const Contatti = () => {
                 <div className="bg-white rounded-2xl p-7 lg:p-10 shadow-card border border-border">
                   <h2 className="text-2xl lg:text-3xl font-black text-navy mb-2">Richiedi la diagnosi gratuita</h2>
                   <p className="text-foreground/70 mb-7">
-                    Compila il modulo: la richiesta arriva direttamente allo studio e ti
-                    ricontattiamo con una prima valutazione. Tutto riservato.
+                    Per il primo colloquio indica se hai difficoltà con una rata, con più pagamenti nello stesso mese o con una comunicazione appena ricevuta. Puoi descrivere il problema in poche righe.
+                  </p>
+                  <p className="text-foreground/80 mb-6">
+                    Se hai ricevuto una lettera, annota per te il mittente, la data di ricezione e la voce che vuoi chiarire. Evita di riportare nel messaggio codici di accesso, numeri di conto o dati di altre persone.
                   </p>
 
                   <EicLeadForm title="Richiedi la diagnosi gratuita del tuo debito" />
