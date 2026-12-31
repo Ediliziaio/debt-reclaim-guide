@@ -15,6 +15,7 @@ export type ArticleSeo = {
 };
 
 export const ARTICLE_SEO: Record<string, ArticleSeo> = {
+  "definizione-agevolata-controversie-tributarie-2027": {"seoTitle": "Definizione agevolata liti tributarie 2027: guida", "metaDescription": "Definizione agevolata delle liti tributarie 2027: scopri quali controversie, aliquote, esclusioni IVA e scadenza del 16 settembre prevede la legge."},
   "conteggio-estintivo-prestito-verifica": {"seoTitle": "Conteggio estintivo prestito: come leggerlo", "metaDescription": "Testo generato con IA. Verifica capitale residuo, rate, riduzioni e oneri nel conteggio estintivo del prestito. Esempio e confronto dei documenti."},
   "rata-mutuo-variabile-aumentata-documenti": {"seoTitle": "Rata mutuo variabile aumentata: cosa controllare", "metaDescription": "Testo generato con IA. Rata del mutuo variabile aumentata? Verifica indice, data, spread, TAN e addebito. Distingui ricalcolo e sostituzione del parametro."},
   "quietanza-saldo-stralcio-ultima-rata": {"seoTitle":"Quietanza saldo e stralcio: verifica dopo l’ultima rata","metaDescription":"Testo generato con IA. Dopo l’ultima rata del saldo e stralcio, confronta accordo, quietanza e pagamenti. Verifica pratica, importo e residuo."},
