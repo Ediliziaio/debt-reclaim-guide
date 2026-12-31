@@ -5,6 +5,49 @@ import type { ArticleMeta } from "./articles";
 
 export const articlesMeta: ArticleMeta[] = [
   {
+    "slug": "definizione-agevolata-controversie-tributarie-2027",
+    "title": "Definizione agevolata delle controversie tributarie 2027: quali liti, date e documenti controllare",
+    "excerpt": "Legge di bilancio 2027: verifica delle liti tributarie pendenti, valore della controversia, aliquote, esclusioni IVA e termine del 16 settembre.",
+    "category": "Tributario",
+    "date": "2026-12-31",
+    "updatedISO": "2026-12-31",
+    "readTime": "13 min",
+    "author": "Studio Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/covers/definizione-agevolata-controversie-tributarie-2027.webp",
+    "intro": "Testo generato con IA. La legge 30 dicembre 2026 n. 242, efficace dal 1° gennaio 2027, introduce una definizione agevolata per determinate controversie tributarie pendenti. Il 16 settembre è la data prevista per domanda e pagamento o prima rata. Prima di calcolare l’importo bisogna verificare l’atto, le parti, lo stato della lite e le esclusioni.",
+    "keywords": [
+      "definizione agevolata liti fiscali 2027",
+      "controversie tributarie legge bilancio 2027",
+      "domanda 16 settembre 2027",
+      "definizione liti pendenti 2027"
+    ],
+    "answer": "La definizione agevolata delle controversie tributarie 2027, prevista dall’articolo 1, commi 35–54, della legge 242/2026, riguarda determinate liti già pendenti all’entrata in vigore, il 1° gennaio. Il termine previsto per domanda e pagamento è il 16 settembre 2027. Importi, esclusioni e possibilità di rateazione dipendono dagli atti e dall’esito del giudizio; non è una rottamazione delle cartelle.",
+    "takeaways": [
+      "La controversia deve essere pendente al 1° gennaio 2027, con ricorso di primo grado notificato entro tale data e senza pronuncia definitiva alla domanda.",
+      "Il valore della lite è distinto dal totale richiesto: la base ordinaria è il tributo contestato, al netto di interessi e sanzioni.",
+      "Le percentuali cambiano con l’esito e il grado del giudizio; le controversie IVA sono escluse salvo la particolare disciplina delle liti miste non relative all’IVA all’importazione.",
+      "Domanda e pagamento o prima rata entro il 16 settembre 2027 per ciascun atto, salvo importo nullo; il processo non si sospende automaticamente.",
+      "Le modalità operative saranno definite con provvedimenti delle Agenzie competenti; nessuna adesione a un ente territoriale si presume."
+    ],
+    "entities": [
+      "Controversie tributarie pendenti",
+      "Agenzia delle Entrate",
+      "Agenzia delle Dogane e dei Monopoli",
+      "Corte di giustizia tributaria",
+      "Definizione agevolata"
+    ],
+    "laws": [
+      "Legge 30 dicembre 2026 n. 242, art. 1 commi 35–54",
+      "D.Lgs. 14 novembre 2024 n. 175, art. 57 comma 2"
+    ],
+    "related": [
+      "contenzioso-tributario-riforma",
+      "avviso-accertamento-opposizione",
+      "elenco-debiti-documenti-colloquio"
+    ]
+  },
+  {
     "slug": "conteggio-estintivo-prestito-verifica",
     "title": "Estinzione anticipata di un prestito: come leggere il conteggio estintivo",
     "excerpt": "Testo generato con IA. Leggi il conteggio estintivo del prestito: capitale residuo, rate, costi e data di validità. Esempio di confronto e verifiche.",
